@@ -1,0 +1,31 @@
+/* World-context lanes match the horizontal coordinate system of the native AI chart. */
+.world-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem .85rem;padding:.7rem .85rem;margin:.2rem 0 .3rem;background:var(--surface-2);border:1px solid var(--border);border-radius:10px}
+.world-controls>.chip-toggle{white-space:nowrap}
+.world-controls .world-intro{flex:1 1 16rem;font-size:.82rem;margin:0;color:var(--text-2)}
+.world-track{background:var(--surface-2);color:var(--text);margin:.25rem 0 .65rem;border-radius:8px;padding:.22rem 0 .42rem}
+.world-track-title{font-weight:700;font-size:.84rem;margin:.3rem .65rem .45rem;color:var(--text)}
+.world-track-plot{position:relative;width:100%;isolation:isolate}
+.world-track-guide{position:absolute;inset-block:0;border-left:1px solid var(--border);z-index:-1;pointer-events:none}
+.world-lane{position:relative;min-height:var(--world-lane-size);border-top:1px solid var(--border)}
+.world-lane:last-child{border-bottom:1px solid var(--border)}
+.world-civics{--world-ink:#f7bd79}
+.world-science{--world-ink:#88dfc3}
+.world-culture{--world-ink:#e0b3ff}
+.world-lane-label{position:absolute;color:var(--text-2);font-size:.68rem;line-height:1;left:.45rem;bottom:0;pointer-events:none}
+.world-marker{position:absolute;transform:translateX(-50%);display:grid;place-items:center;width:26px;height:23px;padding:0;line-height:1;font:inherit;font-size:.85rem;color:#1d2229;background:var(--world-ink);border:1px solid #24212b;border-radius:7px;cursor:pointer;z-index:1}
+.world-marker:hover,.world-marker[aria-pressed=true]{outline:2px solid var(--text);z-index:2}
+.world-marker:focus-visible,.world-index button:focus-visible{outline:2px solid var(--text);outline-offset:2px;z-index:3}
+.world-range{position:absolute;height:3px;background:var(--world-ink);border-block:1px solid color-mix(in srgb, var(--text) 25%,transparent);border-radius:4px;pointer-events:none}
+.world-detail,.world-index{padding:.45rem .65rem .1rem}
+.world-detail p{margin:.25rem 0;font-size:.84rem;line-height:1.38}
+.world-detail h3{font-size:1rem;margin:.22rem 0}
+.world-detail-date{font-weight:700;color:var(--text-2)}
+.world-sources,.world-index ul{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem .6rem;padding:0;margin:.3rem 0 .15rem}
+.world-sources a{font-size:.78rem}
+.world-index{font-size:.8rem}
+.world-index summary{cursor:pointer;width:fit-content}
+.world-index button{color:var(--text);text-align:left;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:.3rem .48rem;font:inherit;cursor:pointer}
+.world-index button[aria-pressed=true]{border-color:var(--text);font-weight:700}
+.world-track-overview .world-detail,.world-track-overview .world-index{position:sticky;left:0;width:min(100%, var(--world-visible-width, 780px));box-sizing:border-box}
+@media(max-width:800px){.world-track-overview .world-detail,.world-track-overview .world-index{width:min(100%, calc(100vw - 3rem))}}
+@media(max-width:420px){.world-controls{padding:.6rem}.world-marker{height:25px}.world-lane-label{font-size:.61rem}}
