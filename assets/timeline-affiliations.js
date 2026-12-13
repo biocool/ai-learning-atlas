@@ -115,7 +115,27 @@
       add('app','Application',item.application);
       add('impact','Impact',item.impact);
       const orgs = [...new Set((item.institutions||[]).map(o=>o.name).filter(Boolean))];
-      if (orgs.length) add('org','Institutions',orgs.join('; '),displayName(orgs[0])+(orgs.length>1?' +'+(orgs.length-1):''));
+      if (orgs.length===1) add('org','Institution',orgs[0],displayName(orgs[0]));
+      if (orgs.length>1) {
+        const disclosure=make('details','atlas-aff-org-disclosure');
+        const trigger=make('summary','atlas-aff-chip atlas-aff-org',displayName(orgs[0])+' +'+(orgs.length-1));
+        trigger.setAttribute('aria-label','Show all '+orgs.length+' institutions for this event');
+        const list=make('ul','atlas-aff-org-list');
+        for (const name of orgs) {
+          const o=item.institutions.find(x=>x.name===name);
+          list.append(make('li','',name+(o.country?' · '+o.country:'')));
+        }
+        disclosure.addEventListener('keydown',ev=>{
+          if(ev.key==='Escape'&&disclosure.open){
+            ev.stopPropagation();
+            disclosure.open=false;
+            trigger.focus();
+          }
+        });
+        disclosure.append(trigger,list);
+        tags.append(disclosure);
+      }
+      if (!orgs.length) add('org','Institution','No institutional affiliation verified');
       this.replaceChildren(tags);
     }
   }
