@@ -46,7 +46,7 @@
       });
       const visualType = examples[0].steps[0].visual?.type;
       const hasVisual = examples.some(item=>item.steps.some(step=>step.visual));
-      const zoom = visualType === "distillation" ? window.AtlasDistillationZoom?.build() : visualType === "batchnorm" ? window.AtlasBatchZoom?.build() : hasVisual ? window.AtlasWeightZoom?.build() : null;
+      const zoom = visualType === "resnetZoom" ? window.AtlasResNetZoom?.build() : visualType === "distillation" ? window.AtlasDistillationZoom?.build() : visualType === "batchnorm" ? window.AtlasBatchZoom?.build() : hasVisual ? window.AtlasWeightZoom?.build() : null;
       const stage = make('div', 'aw-stage');
       stage.setAttribute('role', 'status');
       stage.setAttribute('aria-live', 'polite');
