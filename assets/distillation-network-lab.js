@@ -5,8 +5,8 @@
   const definitions=[
     {title:'A handwritten 7 that resembles a 1',kind:'Numeric',input:'Classroom drawing of the digit 7',labels:['7','1','3'],q:[.88,.11,.01],p:[.50,.40,.10],digit:true,why:'Both networks already rank 7 first, but the student assigns far more probability to 1.'},
     {title:'A conversational sentence with two plausible intents',kind:'Everyday text',input:'“Thanks. Can we talk tomorrow?”',labels:['Request','Thanks','Other'],q:[.71,.26,.03],p:[.41,.47,.12],why:'The teacher treats a request as more likely, but it preserves the hint of thanks.'},
-    {title:'An invented DNA string, three token-count bins',kind:'Biology',input:'ACGT',labels:['2 G/C','1 G/C','Other'],q:[.83,.12,.05],p:[.50,.31,.19],why:'These are synthetic scores for a four-character counting exercise, not predictions of genomic function.'},
-    {title:'An invented amino-acid string, three token-count bins',kind:'Biology',input:'AGSTK',labels:['2 S/T','1 S/T','Other'],q:[.78,.16,.06],p:[.45,.37,.18],why:'The labels only describe letter counts in a classroom string; they do not predict properties of a protein.'},
+    {title:'An invented DNA string, three token-count bins',kind:'Biology',input:'ACGT',labels:['2 G/C','1 G/C','Other'],mark:'GC',why:'The probabilities are from an explicit classroom count rule, not predictions of genomic function.'},
+    {title:'An invented amino-acid string, three token-count bins',kind:'Biology',input:'AGSTK',labels:['2 S/T','1 S/T','Other'],mark:'ST',why:'The labels only describe letter counts in a classroom string; they do not predict properties of a protein.'},
     {title:'See how a mistaken teacher can pass on its mistake',kind:'Applied',input:'Classroom drawing of a 7, verified label: 7',labels:['7','1','3'],q:[.38,.59,.03],p:[.51,.40,.09],digit:true,why:'The teacher is wrong on this input. Matching it is not the same as matching the verified label.'}
   ];
   const fmt=x=>String(Number(x.toFixed(3))), percent=x=>(100*x).toFixed(1)+'%';
@@ -16,8 +16,10 @@
   const cross=(q,p)=>-q.reduce((s,x,i)=>s+x*Math.log(p[i]),0);
   function update(z,q){const p=softmax(z);return z.map((x,i)=>x-eta*(p[i]-q[i]))}
   function exercise(c){
+    let sequence;
+    if(c.mark){const count=[...c.input].filter(ch=>c.mark.includes(ch)).length;const correct=count===2?0:count===1?1:2;const tw=c.labels.map((_,i)=>i===correct?5:1),sw=c.labels.map((_,i)=>i===correct?3:2);sequence={seq:c.input,groups:[c.mark],count,correct,tw,sw};c={...c,q:tw.map(w=>w/7),p:sw.map(w=>w/7)};}
     const z0=c.p.map(Math.log),z1=update(z0,c.q),z2=update(z1,c.q),p1=softmax(z1),p2=softmax(z2);
-    const s=(phase,label,state,note,p,base,after)=>({label,state,note,visual:{type:'distillation',phase,p,q:c.q,labels:c.labels,input:c.input,digit:c.digit,base,after}});
+    const s=(phase,label,state,note,p,base,after)=>({label,state,note,visual:{type:'distillation',phase,p,q:c.q,labels:c.labels,input:c.input,digit:c.digit,base,after,sequence}});
     return {title:c.title,kind:c.kind,steps:[
       s(0,'One input goes to two different networks',c.input+'\nTeacher: already trained. Student: a smaller network.','This diagram is schematic. In the arithmetic below, only the student’s three output biases are updated.',c.p),
       s(1,'Read the frozen Teacher’s soft targets','Teacher: '+c.labels.map((x,i)=>x+' '+percent(c.q[i])).join(' · '),c.why+' The teacher is frozen throughout.',c.p),

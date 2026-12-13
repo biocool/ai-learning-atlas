@@ -35,7 +35,7 @@
     },
     {
       title: 'Compare toy DNA token-count features', kind: 'Biology',
-      batch: ['AAAT', 'ACGT', 'CCGC'],
+      batch: ['AAAT', 'ACGT', 'CCGC'], sequenceMode:'dna',
       a: [0, 2, 4], b: [0, 4, 8],
       input: 'Three invented four-letter classroom strings. Layer 1 counts G or C tokens; version B doubles that count. No function is assigned to a string.',
       clue: 'AAAT has 0 G/C tokens, ACGT has 2, and CCGC has 4. Which example will be centered at zero?',
@@ -43,7 +43,7 @@
     },
     {
       title: 'Normalize toy amino-acid token counts', kind: 'Biology',
-      batch: ['STST', 'AGST', 'AAAA'],
+      batch: ['STST', 'AGST', 'AAAA'], sequenceMode:'protein',
       a: [0, 2, 4], b: [4, 2, 0],
       input: 'Three invented four-letter classroom token strings. Layer 1A counts A/G; layer 1B counts S/T. The labels are symbolic and establish no protein function.',
       clue: 'Each row has four tokens, so B = 4 − A. Predict how this reversal changes the signs after normalization.',
@@ -63,7 +63,7 @@
     const step = (phase, label, state, note) => ({
       label, state, note,
       visual: {
-        type: 'batchnorm', phase, batch: spec.batch, a, b, g: gamma, h: beta,
+        type: 'batchnorm', phase, batch: spec.batch, sequenceMode:spec.sequenceMode, a, b, g: gamma, h: beta,
         weight, bias, epsilon,
       },
     });

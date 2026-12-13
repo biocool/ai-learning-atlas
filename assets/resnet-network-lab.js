@@ -6,17 +6,18 @@
     ['Computer vision','Image patch: two edge-strength features',[4,2],[1,-1],'A local correction strengthens one edge feature and softens the other. These are features, not pixels or class probabilities.'],
     ['Numeric','Toy block: pass two numbers through unchanged',[3,-2],[0,0],'When the learned correction is zero, the skip path preserves both features at the addition.'],
     ['Everyday text','“Can we move the meeting?”',[1,3],[2,-1],'These are fictional text features. This example illustrates the shortcut idea, not the original ResNet image experiment.'],
-    ['Biology · DNA','Invented DNA classroom string: ACGTAC',[2,1],[-1,2],'The inputs count A and G in an invented string. The correction is made up; it is not a biological prediction.'],
-    ['Biology · Protein','Invented short amino-acid string: ASGSTA',[2,1],[0,2],'The inputs count S and T in an invented string. The toy output does not predict structure or function.']
+    ['Biology · DNA','Invented DNA classroom string: ACGTAC',null,null,'The inputs count A and G in an invented string. The two layers use fixed classroom weights, not biology.',{seq:'ACGTAC',groups:['A','G'],scale:-1}],
+    ['Biology · Protein','Invented short amino-acid string: ASGSTA',null,null,'The inputs count S and T in an invented string. The toy output does not predict structure or function.',{seq:'ASGSTA',groups:['S','T'],scale:0}]
   ];
   const vec = x => '['+x.join(', ')+']';
-  const examples = cases.map(([kind,input,x,f,why])=>{
+  const examples = cases.map(([kind,input,x,f,why,sequence])=>{
+    if(sequence){x=sequence.groups.map(g=>[...sequence.seq].filter(c=>g.includes(c)).length);const h=[x[1],x[0]];f=[sequence.scale*h[0],h[1]];}
     const y=x.map((v,i)=>v+f[i]);
-    const step=(phase,label,state,note)=>({label,state,note,visual:{type:'resnetZoom',phase,x,f,y,input}});
+    const step=(phase,label,state,note)=>({label,state,note,visual:{type:'resnetZoom',phase,x,f,y,input,sequence}});
     return {title:input,kind,steps:[
       step(0,'Find one block inside the network','Input → stem → several blocks → prediction.','This is a schematic of a much deeper network. The dashed box identifies the block we will zoom into.'),
       step(1,'Zoom in: the input splits','Both paths receive x = '+vec(x)+'.','The shortcut is an identity path: it passes the values through unchanged.'),
-      step(2,'Watch the layers compute a correction','Learned branch: F(x) = '+vec(f)+'. Shortcut: x = '+vec(x)+'.','In this toy block the correction is given, so we can focus on the addition. In a real block, trained layers compute it.'),
+      step(2,'Watch the layers compute a correction','Learned branch: F(x) = '+vec(f)+'. Shortcut: x = '+vec(x)+'.',sequence?'Layer 1 swaps the two inputs. Layer 2 multiplies the first swapped value by '+sequence.scale+' and keeps the second. These fixed weights are for teaching.':'In this toy block the correction is given, so we can focus on the addition. In a real block, trained layers compute it.'),
       step(3,'Add the paths, element by element','x + F(x) = '+vec(x)+' + '+vec(f)+' = '+vec(y)+'.',why),
       step(4,'Turn the shortcut off to compare','With the shortcut: '+vec(y)+'. Without it: '+vec(f)+'.','The two branches use the same given F(x) here. A separately trained plain network could learn a different transformation. We are looking at the sum before any following activation.')
     ]};
