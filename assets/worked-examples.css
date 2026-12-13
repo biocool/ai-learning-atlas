@@ -23,3 +23,31 @@ atlas-worked-examples {display:block;min-width:0;margin:1rem 0}
 .aw-link {width:fit-content;font-size:.9rem}
 .aw-panel :focus-visible {outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:450px) {.aw-body{padding-inline:.6rem}.aw-stage{padding:.6rem}.aw-controls{gap:.35rem}.aw-button,.aw-pace{font-size:.85rem}}
+
+/* Adam schematic. Keep numbers and controls usable at narrow widths and high zoom. */
+.az-figure{margin:0;display:grid;gap:.6rem;min-width:0}
+.az-caption,.az-table-caption{font-size:.83rem;font-weight:680;color:var(--text);text-align:start}
+.az-views{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.45rem}
+.az-panel{border:1px solid var(--border);border-radius:.5rem;background:var(--bg);padding:.45rem .5rem;min-width:0}
+.az-panel svg{display:block;width:100%;height:auto;max-height:155px}
+.az-label{margin:0;font-size:.73rem;font-weight:650;color:var(--accent)}
+.az-context-edge{stroke:var(--border-strong);stroke-width:1;opacity:.42}
+.az-context-node{fill:var(--surface);stroke:var(--border-strong);stroke-width:1.25}
+.az-focus-node{fill:var(--surface);stroke:var(--accent);stroke-width:2}
+.az-lens{fill:none;stroke:var(--accent-fill);stroke-width:1.5;stroke-dasharray:5 4}
+.az-backbone-edge,.az-weight-edge{stroke:var(--accent);stroke-width:2.2}
+.az-focus-text,.az-value{fill:var(--text);font:700 14px system-ui,sans-serif}
+.az-value{font-family:ui-monospace,monospace;font-size:12px}
+.az-figure[data-phase="overview"] .az-close{opacity:.86}
+.az-figure[data-phase="update"] .az-weight-edge{stroke-width:3.7}
+.az-figure[data-phase="update"] .az-value{fill:var(--accent)}
+.az-input{display:flex;gap:.35rem .6rem;flex-wrap:wrap;align-items:center;margin:0;font-size:.83rem}
+.az-features{flex-basis:100%;font-size:.78rem}
+.az-sequence{display:inline-flex;gap:.12rem;flex-wrap:wrap}
+.az-token{padding:.07rem .18rem;border:1px solid var(--border-strong);border-radius:.2rem}
+.az-token.az-mark{font-weight:750;background:var(--accent-soft);border-color:var(--accent)}
+.az-table{width:100%;table-layout:fixed;border-collapse:collapse;margin:0;font-size:.79rem}
+.az-table td,.az-table th{padding:.35rem .35rem;text-align:start;vertical-align:top;border-bottom:1px solid var(--border);overflow-wrap:anywhere}
+.az-table td small{display:block}.az-table td strong{font-variant-numeric:tabular-nums;font-weight:670}
+.az-table .az-updated{background:var(--accent-soft)}.az-sgd strong,.az-adam strong{color:var(--text)}
+@media(max-width:370px){.az-label{font-size:.64rem}.az-table td,.az-table th{padding:.28rem .25rem;font-size:.72rem}}

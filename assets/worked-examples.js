@@ -44,6 +44,7 @@
         const o = make('option', '', (i + 1) + '. ' + e.title + ' [' + e.kind + ']');
         o.value = String(i); selector.append(o);
       });
+      const zoom = examples.some(item=>item.steps.some(step=>step.visual)) ? window.AtlasWeightZoom?.build() : null;
       const stage = make('div', 'aw-stage');
       stage.setAttribute('role', 'status');
       stage.setAttribute('aria-live', 'polite');
@@ -75,6 +76,7 @@
         const e = examples[choice], count = e.steps.length, s = e.steps[frame];
         eyebrow.textContent = e.kind + ' · Step ' + (frame + 1) + ' of ' + count;
         title.textContent = s.label; state.textContent = s.state; note.textContent = s.note;
+        zoom?.render(s.visual);
         progress.max = count; progress.value = frame + 1;
         prev.disabled = frame === 0; next.disabled = frame === count - 1;
         playLabel();
@@ -110,7 +112,9 @@
       reduced.addEventListener('change', updateMotion);
       document.addEventListener('visibilitychange', visibility);
       controls.append(play, prev, next, reset, pace);
-      box.append(intro, selectorLabel, selector, stage, controls, progress, reducedNote);
+      box.append(intro, selectorLabel, selector);
+      if (zoom) box.append(zoom.fig);
+      box.append(stage, controls, progress, reducedNote);
       if (related[topic]) {
         const [label, href] = related[topic];
         const link = make('a', 'aw-link', label); link.href = href; box.append(link);
