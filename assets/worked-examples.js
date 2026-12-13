@@ -44,7 +44,9 @@
         const o = make('option', '', (i + 1) + '. ' + e.title + ' [' + e.kind + ']');
         o.value = String(i); selector.append(o);
       });
-      const zoom = examples.some(item=>item.steps.some(step=>step.visual)) ? window.AtlasWeightZoom?.build() : null;
+      const visualType = examples[0].steps[0].visual?.type;
+      const hasVisual = examples.some(item=>item.steps.some(step=>step.visual));
+      const zoom = visualType === "batchnorm" ? window.AtlasBatchZoom?.build() : hasVisual ? window.AtlasWeightZoom?.build() : null;
       const stage = make('div', 'aw-stage');
       stage.setAttribute('role', 'status');
       stage.setAttribute('aria-live', 'polite');
