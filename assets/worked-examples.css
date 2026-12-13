@@ -68,3 +68,21 @@ atlas-worked-examples {display:block;min-width:0;margin:1rem 0}
 .bz-table th:first-child{width:24%}
 .bz-table th,.bz-table td{border-bottom:1px solid var(--border);padding:.3rem .33rem;text-align:start;vertical-align:top;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .bz-table td.bz-on{background:var(--accent-soft)}
+
+/* Distillation: frozen teacher versus student, including the deployment state. */
+.kd-figure{margin:0;display:grid;gap:.45rem;min-width:0}
+.kd-figure [hidden]{display:none!important}
+.kd-caption,.kd-table caption{font-size:.83rem;font-weight:680;text-align:start}
+.kd-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem}
+.kd-panel{min-width:0;padding:.45rem;border:1px solid var(--border);border-radius:.5rem;background:var(--bg);font-size:.83rem}
+.kd-panel svg{display:block;width:100%;height:auto;max-height:135px}
+.kd-edge,.kd-output-edge{stroke:var(--border-strong);stroke-width:1.1;opacity:.56}
+.kd-node,.kd-output-node{fill:var(--surface);stroke:var(--accent);stroke-width:1.5}
+.kd-focus{fill:none;stroke:var(--accent-fill);stroke-dasharray:4 3;opacity:.7}
+.kd-state,.kd-input,.kd-biases{margin:0;font-size:.79rem;overflow-wrap:anywhere}
+.kd-digit{display:inline-block;padding:0 .4rem;margin-inline-end:.4rem;border:1px solid var(--border-strong);border-radius:.25rem;font:bold 1.05rem Georgia,serif;transform:rotate(-7deg)}
+.kd-figure[data-phase="3"] .kd-student .kd-output-edge{stroke:var(--accent);stroke-width:3;opacity:1}
+.kd-figure[data-phase="4"] .kd-teacher svg{opacity:.37}
+.kd-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:.81rem;font-variant-numeric:tabular-nums}
+.kd-table td,.kd-table th{padding:.33rem .28rem;text-align:start;border-bottom:1px solid var(--border);overflow-wrap:anywhere;vertical-align:top}
+.kd-figure[data-phase="3"] .kd-p,.kd-figure[data-phase="4"] .kd-p{background:var(--accent-soft)}

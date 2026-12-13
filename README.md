@@ -36,3 +36,5 @@ The example data lives in `assets/worked-example-data.js`; the dependency-free p
 Adam and SGD have five network-to-neuron diagrams. The two active weights are computed for two real toy update steps, not animated placeholders. Short DNA and amino-acid strings are invented examples of feature extraction, not functional predictions. The diagram is also available on the Gradient descent and Optimiser concept cards.
 
 The Batch Normalization timeline card has five zoom-in exercises with forward-pass numbers. The first shows a tenfold activation-scale change, then compares the same downstream layer with and without BatchNorm. DNA and protein-letter examples are synthetic feature-extraction lessons, not functional predictions.
+
+The Knowledge Distillation card compares a frozen teacher with a smaller student in five diagrammed examples. The student’s output biases are updated by two explicit soft-target cross-entropy steps; only the student runs in the deployment frame. All inputs and predictions are synthetic.
