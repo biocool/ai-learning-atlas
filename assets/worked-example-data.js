@@ -1192,132 +1192,132 @@
   ],
   "adam-optimizer-2014": [
     {
-      "title": "Bias correction on the first update",
+      "title": "First step: one gradient scale or two?",
       "kind": "Numeric",
       "steps": [
         {
-          "label": "Set up",
-          "state": "θ=1; g=2; β₁=.9, β₂=.999; η=.1",
-          "note": "Both moment estimates start at zero."
+          "label": "Start with two weights",
+          "state": "Weights = [1, 1]; same mini-batch gradients g = [4, 1]; learning rate = .01.",
+          "note": "Keep the starting weights and gradient identical for both optimizers."
         },
         {
-          "label": "Accumulate",
-          "state": "m=.2; v=.004",
-          "note": "Average the gradient and its square separately."
+          "label": "Plain SGD",
+          "state": "Updates: −.01 × [4, 1] = [−.04, −.01].",
+          "note": "SGD applies the same learning-rate multiplier to both gradients."
         },
         {
-          "label": "Correct",
-          "state": "m̂=.2/.1=2; v̂=.004/.001=4",
-          "note": "Remove first-step shrinkage caused by zero initialization."
-        },
-        {
-          "label": "Update",
-          "state": "θ≈1−.1×2/√4=.9",
-          "note": "Ignore tiny ε in the displayed rounding."
-        }
-      ]
-    },
-    {
-      "title": "Adjust a message-ranking score",
-      "kind": "Everyday text",
-      "steps": [
-        {
-          "label": "Read",
-          "state": "Example: “Sounds good, thanks!”",
-          "note": "A toy classifier rates the message as less friendly than its label."
-        },
-        {
-          "label": "Measure",
-          "state": "One weight has gradient −.4",
-          "note": "The negative derivative says increasing this weight lowers immediate loss."
-        },
-        {
-          "label": "Scale",
-          "state": "First-step m̂=−.4; v̂=.16",
-          "note": "The corrected squared moment gives a denominator of about .4."
-        },
-        {
-          "label": "Update",
-          "state": "w=.30−.02×(−.4/.4)≈.32",
-          "note": "This updates one parameter, not the message text itself."
-        }
-      ]
-    },
-    {
-      "title": "Normalize a clover height feature’s update",
-      "kind": "Biology",
-      "steps": [
-        {
-          "label": "Observe",
-          "state": "Toy heights: 3 cm and 7 cm",
-          "note": "Fit a harmless model to predict leaf counts from height."
+          "label": "Adam",
+          "state": "First-step corrected m̂ = [4, 1]; √v̂ = [4, 1]. Updates ≈ −.01 × [4/4, 1/1].",
+          "note": "Starting from zero moments, bias correction removes their initial shrinkage. A tiny ε is ignored in this rounding."
         },
         {
           "label": "Compare",
-          "state": "First gradients for height and intercept: 20, 2",
-          "note": "Feature scales can cause very different gradient magnitudes."
-        },
-        {
-          "label": "Correct",
-          "state": "m̂=[20,2]; √v̂=[20,2]",
-          "note": "With zero history, first-step normalization cancels these positive magnitudes."
-        },
-        {
-          "label": "Move",
-          "state": "[.5,.5] → approximately [.49,.49]",
-          "note": "Use η=.01; later moment histories can make updates unequal."
+          "state": "SGD weights → [.96, .99]. Adam weights → approximately [.99, .99].",
+          "note": "The first Adam step normalizes the two gradient magnitudes. After more steps the histories can differ."
         }
       ]
     },
     {
-      "title": "What happens when the sign flips?",
-      "kind": "Applied",
+      "title": "Rank an everyday reply",
+      "kind": "Everyday text",
       "steps": [
         {
-          "label": "Start",
-          "state": "g₁=2; β₁=β₂=.5; m₀=v₀=0",
-          "note": "Use enlarged decay changes to make arithmetic visible."
+          "label": "Read the practice reply",
+          "state": "Reply: “Sounds good, thanks!” Starting score weight = .30.",
+          "note": "Treat a negative training gradient as a signal to raise the weight; this is a toy score."
         },
         {
-          "label": "Take step one",
-          "state": "m₁=1; v₁=2; m̂₁=2; v̂₁=4",
-          "note": "First direction is positive, so the parameter decreases."
+          "label": "Score the same mini-batch",
+          "state": "Gradient of loss = −.4; learning rate = .02 for both methods.",
+          "note": "Predict which update has larger magnitude before you continue."
         },
         {
-          "label": "Flip gradient",
-          "state": "g₂=−1; m₂=0; v₂=1.5",
-          "note": "The momentum exactly cancels despite a negative current gradient."
+          "label": "Plain SGD",
+          "state": "w = .30 − .02 × (−.4) = .308.",
+          "note": "Only the current gradient determines this update."
         },
         {
-          "label": "Read update",
-          "state": "m̂₂=0; v̂₂=2; Δθ₂=0",
-          "note": "Adam uses history, not just the latest gradient."
+          "label": "Adam",
+          "state": "First-step m̂ = −.4; √v̂ = .4. w ≈ .30 − .02 × (−.4/.4) = .32.",
+          "note": "The first Adam update uses the normalized scale. This says nothing about which reply ranker generalizes better."
         }
       ]
     },
     {
-      "title": "Epsilon dominates a tiny gradient",
+      "title": "Fit a toy clover-height model",
+      "kind": "Biology",
+      "steps": [
+        {
+          "label": "Set up a plant measurement example",
+          "state": "Toy clover heights: 3 cm and 7 cm. Model weights [slope, intercept] = [.5, .5].",
+          "note": "Numbers are invented for teaching, not biological findings."
+        },
+        {
+          "label": "Share one gradient",
+          "state": "Illustrative mini-batch gradient [20, 2]; learning rate .01.",
+          "note": "The feature's gradient is ten times larger than the intercept gradient."
+        },
+        {
+          "label": "Plain SGD",
+          "state": "New weights = [.5−.2, .5−.02] = [.30, .48].",
+          "note": "The unequal gradients directly produce unequal moves."
+        },
+        {
+          "label": "Adam",
+          "state": "First-step m̂ = [20, 2], √v̂ = [20, 2]; new weights ≈ [.49, .49].",
+          "note": "Equal first-step magnitudes illustrate scale normalization, not which fitted model is better."
+        }
+      ]
+    },
+    {
+      "title": "When the next gradient flips sign",
       "kind": "Applied",
       "steps": [
         {
-          "label": "Start",
-          "state": "g=.00000001; η=.1; ε=.00000001",
-          "note": "Use the first step so corrected moments are easy to inspect."
+          "label": "Set the comparison",
+          "state": "Start θ = 1. Fixed toy gradients g₁ = 2, g₂ = −1; η = .1; Adam β₁ = β₂ = .5.",
+          "note": "The two algorithms receive the same illustrative gradients, regardless of their weights. The β values are chosen for easy arithmetic."
         },
         {
-          "label": "Compute",
-          "state": "m̂=10⁻⁸; v̂=10⁻¹⁶",
-          "note": "The square root term is also 10⁻⁸."
+          "label": "First step",
+          "state": "SGD θ₁ = .8. Adam m₁=1, v₁=2; corrected m̂₁=2, √v̂₁=2; θ₁≈.9.",
+          "note": "Both steps move down, with different magnitudes."
         },
         {
-          "label": "Divide",
-          "state": "m̂/(√v̂+ε)=10⁻⁸/(2×10⁻⁸)=.5",
-          "note": "Epsilon avoids division by zero and matters at tiny scale."
+          "label": "Second step with plain SGD",
+          "state": "θ₂ = .8 − .1 × (−1) = .9.",
+          "note": "SGD follows the newest gradient immediately and moves back up."
         },
         {
-          "label": "Move",
-          "state": "θ=1 → .95",
-          "note": "Without epsilon this first-step toy update would be .1 rather than .05."
+          "label": "Second step with Adam",
+          "state": "m₂=.5×1+.5×(−1)=0. Corrected m̂₂=0, v̂₂=2, so Adam stays at θ≈.9.",
+          "note": "Its rolling direction cancels in this toy case. Same final weight here, different route."
+        }
+      ]
+    },
+    {
+      "title": "See what epsilon changes",
+      "kind": "Applied",
+      "steps": [
+        {
+          "label": "A tiny gradient",
+          "state": "Start θ=1; first gradient = 10⁻⁸; η=.1; Adam ε=10⁻⁸.",
+          "note": "Epsilon is a small denominator term in Adam, not an SGD setting."
+        },
+        {
+          "label": "Plain SGD",
+          "state": "θ = 1 − .1×10⁻⁸ = .999999999.",
+          "note": "The absolute change is one billionth."
+        },
+        {
+          "label": "Adam scale",
+          "state": "First-step m̂=10⁻⁸; v̂=10⁻¹⁶; √v̂+ε=2×10⁻⁸.",
+          "note": "Here ε is as large as the square-root term, so it materially affects the result."
+        },
+        {
+          "label": "Compare",
+          "state": "Adam θ = 1 − .1×(1/2) = .95, versus SGD θ = .999999999.",
+          "note": "This intentionally extreme first step is a teaching contrast, not a recommendation about optimizer or learning rate."
         }
       ]
     }
@@ -3963,7 +3963,7 @@
     }
   ]
 };
-  const aliases={"generative-adversarial-network":"gan-2014","adversarial-example":"adversarial-examples-2013","sequence-to-sequence":"seq2seq-2014","attention-mechanism":"attention-translation-2014","transformer":"transformer-paper-2017","dropout":"dropout-2012","variational-autoencoder":"vae-2013","knowledge-distillation":"distillation-2015","diffusion-model":"diffusion-models-2015","federated-learning":"federated-learning-2016","layer-normalization":"layer-normalization-2016"};
+  const aliases={"generative-adversarial-network":"gan-2014","adversarial-example":"adversarial-examples-2013","sequence-to-sequence":"seq2seq-2014","attention-mechanism":"attention-translation-2014","transformer":"transformer-paper-2017","dropout":"dropout-2012","variational-autoencoder":"vae-2013","knowledge-distillation":"distillation-2015","diffusion-model":"diffusion-models-2015","federated-learning":"federated-learning-2016","layer-normalization":"layer-normalization-2016","gradient-descent":"adam-optimizer-2014","optimizer":"adam-optimizer-2014"};
   for(const [id,target] of Object.entries(aliases)) examples[id]=examples[target];
   window.AtlasWorkedExamples=Object.freeze(examples);
 })();
