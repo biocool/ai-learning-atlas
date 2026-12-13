@@ -26,3 +26,9 @@ This repository is configured to publish from the `main` branch through GitHub P
 Open the Timeline and expand a supported event. Play shows the sequence once; Previous and Next step through it manually. Reduced-motion settings disable autoplay and transitions without hiding the content.
 
 The review is limited to selected events from 1750 through the modern assistant and agent era. Scene definitions and sources are in `assets/motion-roots.js`, `assets/motion-early.js`, `assets/motion-statistical.js`, and `assets/motion-modern.js`; archival credits and license notes live beside their assets. The controller and its styles are separate from the core timeline bundle. No build or dependency is needed.
+
+## Worked examples
+
+Open an event in the 2012–2016 deep-learning era and expand **Worked examples**. Each event has five synthetic demonstrations with four steps: at least one numeric example, one everyday-text example, and one benign biology example. The Transformer event and dedicated Self-attention, CNN, RNN, and LSTM entries also have five examples. Select an example, then use Play, Previous, Next, or Reset. With reduced motion enabled, manual controls remain available. The exercises illustrate methods with toy values, not results from real models or datasets.
+
+The example data lives in `assets/worked-example-data.js`; the dependency-free player and scoped styles are separate. Related concept and timeline cards reuse the same examples rather than duplicating data. No build step is needed.
