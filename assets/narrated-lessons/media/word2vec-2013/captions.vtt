@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.458
+Words used in similar contexts often acquire similar vectors during training.
+
+00:00:07.220 --> 00:00:11.098
+Skip-gram uses the current word to predict nearby words in text.
+
+00:00:14.220 --> 00:00:17.796
+With a one-token window, drink and each are the neighbors of tea.
+
+00:00:21.220 --> 00:00:25.098
+Each neighbor forms its own positive training pair with the center word.
+
+00:00:28.220 --> 00:00:32.144
+The model sees many such pairs, not a dictionary definition of tea.
+
+00:00:40.220 --> 00:00:44.376
+Similar usage can bring vectors closer without making the words interchangeable.

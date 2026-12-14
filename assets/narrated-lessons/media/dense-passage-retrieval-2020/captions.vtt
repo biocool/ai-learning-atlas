@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.063
+A question about where otters sleep may be answered using different words.
+
+00:00:07.220 --> 00:00:12.595
+Dense Passage Retrieval encodes questions and passages separately into a shared comparison space.
+
+00:00:14.220 --> 00:00:19.328
+The system scores candidate passages by dot product, not by matching exact phrases.
+
+00:00:21.220 --> 00:00:25.585
+Two toy passage vectors give us a small, concrete ranking to compute.
+
+00:00:28.220 --> 00:00:33.537
+The resting-habitat passage scores six, while the comparison passage scores only three.
+
+00:00:40.220 --> 00:00:44.968
+Dense retrieval finds evidence candidates; another component can use them to answer.

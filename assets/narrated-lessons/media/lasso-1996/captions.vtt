@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.574
+Our toy regression has one large coefficient and one much smaller coefficient.
+
+00:00:07.220 --> 00:00:11.899
+Lasso adds a cost proportional to the absolute sizes of the fitted coefficients.
+
+00:00:14.220 --> 00:00:20.745
+With orthonormal features, each unpenalized coefficient can be adjusted independently by soft thresholding.
+
+00:00:21.220 --> 00:00:25.539
+Three shrinks to two, while the smaller coefficient lands exactly at zero.
+
+00:00:28.220 --> 00:00:33.119
+After counting both the fit and penalty, the shrunk coefficients give a lower objective.
+
+00:00:40.220 --> 00:00:45.398
+Choose the penalty using validation, and do not confuse selected predictors with causes.

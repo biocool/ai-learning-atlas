@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.852
+Could a model classify a photo using descriptions rather than a fixed classifier?
+
+00:00:07.220 --> 00:00:11.829
+CLIP learns to place matching images and text near each other in representation space.
+
+00:00:14.220 --> 00:00:18.539
+During training, paired captions are encouraged to match better than other batch captions.
+
+00:00:21.220 --> 00:00:26.294
+With unit-length vectors, cosine similarity is simply the dot product in this example.
+
+00:00:28.220 --> 00:00:32.411
+The mug prompt scores point eight, higher than the book prompt's zero.
+
+00:00:40.220 --> 00:00:45.282
+This is a relative classification choice, not a calibrated guarantee about every image.

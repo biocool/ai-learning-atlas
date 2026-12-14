@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.574
+Should repeating a query word endlessly make a document rank endlessly higher?
+
+00:00:07.220 --> 00:00:11.852
+BM25 combines how rare a word is with how it appears in each document.
+
+00:00:14.220 --> 00:00:17.784
+A match for the rarer word kayak can contribute more than blue.
+
+00:00:21.220 --> 00:00:25.841
+With equal average-length documents, isolate the effect of repeating one matching word.
+
+00:00:28.220 --> 00:00:32.446
+Three hits score one point five, not three, before multiplying by rarity.
+
+00:00:40.220 --> 00:00:44.574
+BM25 ranks exact term matches without requiring a model of meaning.

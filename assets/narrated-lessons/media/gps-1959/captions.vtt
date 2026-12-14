@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.700
+Means–ends analysis starts by asking what is different between the current state and the goal.
+
+00:00:07.220 --> 00:00:09.960
+Our goal is a lit lamp. The current lamp is off.
+
+00:00:14.220 --> 00:00:17.773
+Pressing the switch would help, but the lamp has to be plugged in first.
+
+00:00:21.220 --> 00:00:24.599
+Treat plugging in the lamp as its own goal and solve that first.
+
+00:00:28.220 --> 00:00:32.156
+With power available, press the switch and check whether the light comes on.
+
+00:00:40.220 --> 00:00:44.968
+The strategy is general, but it still depends on how well the problem has been represented.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.794
+A deep Q-network learns action values directly from a stack of game frames.
+
+00:00:07.220 --> 00:00:10.587
+The agent stores each transition and later samples it for training.
+
+00:00:14.220 --> 00:00:17.993
+The stored reward is one, and the best next-state value is four.
+
+00:00:21.220 --> 00:00:25.005
+Discount four by point nine, then add one to get four point six.
+
+00:00:28.220 --> 00:00:32.086
+A prediction of three sits one point six below this training target.
+
+00:00:40.220 --> 00:00:44.876
+Replay and a separate target network help stabilize training across many transitions.

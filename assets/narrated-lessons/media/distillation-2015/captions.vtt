@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.290
+A small model can learn from a larger one without copying any of its weights.
+
+00:00:07.250 --> 00:00:12.800
+Both networks see the same handwritten digit. The teacher is already trained, and stays fixed.
+
+00:00:14.250 --> 00:00:19.602
+Both favor seven. The teacher is more confident; the student is more torn between seven and one.
+
+00:00:21.250 --> 00:00:25.882
+The student learns from the whole pattern of probabilities, not just the top answer.
+
+00:00:28.250 --> 00:00:32.441
+The mismatch gives us a training loss. Only the student’s weights change.
+
+00:00:35.250 --> 00:00:40.266
+At deployment, the smaller student runs on its own. The teacher was needed for training.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.154
+Two groups have different outcomes, but we will start by predicting one value everywhere.
+
+00:00:07.220 --> 00:00:11.527
+For squared error, the mean is the best starting constant for these observations.
+
+00:00:14.220 --> 00:00:18.179
+Subtract each prediction from its target to find what the current model missed.
+
+00:00:21.220 --> 00:00:25.632
+A tiny regression tree learns a negative correction for A and positive for B.
+
+00:00:28.220 --> 00:00:32.260
+With a learning rate of one half, group predictions move to four and six.
+
+00:00:40.220 --> 00:00:44.574
+Repeat with fresh errors; other loss functions lead to different gradient targets.

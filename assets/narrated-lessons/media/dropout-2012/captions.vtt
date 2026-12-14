@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.224
+Three hidden units produce activations, but training will not always use all three.
+
+00:00:07.220 --> 00:00:12.294
+This mask independently keeps units A and C, and temporarily disables unit B.
+
+00:00:14.220 --> 00:00:18.620
+Multiply by the mask, and the middle unit contributes nothing on this pass.
+
+00:00:21.220 --> 00:00:27.397
+In inverted dropout, doubling kept activations preserves their expected magnitude over many masks.
+
+00:00:28.220 --> 00:00:33.166
+Across many masks, the first unit averages two, matching its original activation.
+
+00:00:40.220 --> 00:00:45.514
+At inference, inverted dropout uses every unit without sampling another random training mask.

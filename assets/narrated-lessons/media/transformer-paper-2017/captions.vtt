@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.622
+How does a Transformer tell a river bank from a financial bank?
+
+00:00:07.220 --> 00:00:12.038
+The model combines token representations and position information before applying attention.
+
+00:00:14.220 --> 00:00:18.040
+The query for bank scores candidate keys, including river and the.
+
+00:00:21.220 --> 00:00:25.365
+These illustrative scores become three and one after taking their exponentials.
+
+00:00:28.220 --> 00:00:31.854
+Three quarters of the first value and one quarter of the second combine.
+
+00:00:40.220 --> 00:00:45.119
+Many heads and layers repeat this pattern, building richer representations of tokens.

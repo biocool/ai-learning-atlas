@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.376
+Suppose three readings vary, and we need one constant to summarize them.
+
+00:00:07.220 --> 00:00:10.866
+Try three first, and calculate the signed difference for each of the readings.
+
+00:00:14.220 --> 00:00:18.760
+Squaring makes each contribution positive and penalizes the largest error more heavily.
+
+00:00:21.220 --> 00:00:24.715
+Four fits the middle reading and gives a smaller total squared error.
+
+00:00:28.220 --> 00:00:32.968
+For a constant model, the mean always minimizes the sum of squared residuals.
+
+00:00:40.220 --> 00:00:45.119
+Least squares extends beyond constants, but large outliers can still pull the fit.

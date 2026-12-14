@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.481
+A checkers program can look ahead, but it still needs a way to score positions.
+
+00:00:07.220 --> 00:00:11.655
+In a toy evaluation, give a piece lead weight one and a king lead weight two.
+
+00:00:14.220 --> 00:00:19.828
+Two extra pieces score two. One extra king also scores two, so the toy evaluator ties.
+
+00:00:21.220 --> 00:00:25.167
+A deeper search can suggest that the king position deserves a better score.
+
+00:00:28.220 --> 00:00:32.527
+If the king weight becomes three, the same positions are ranked differently.
+
+00:00:40.220 --> 00:00:46.327
+Samuel explored learning from play. The key is that past evaluations can improve future move choices.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.494
+A model card says what a model does and who it is meant to help.
+
+00:00:07.220 --> 00:00:11.551
+Name tempting uses where the model has not been assessed or should not guide decisions.
+
+00:00:14.220 --> 00:00:19.050
+The card describes the data, test conditions, and which groups or settings were measured.
+
+00:00:21.220 --> 00:00:26.108
+Overall accuracy is seventy five percent, but shade performance is only sixty percent.
+
+00:00:28.220 --> 00:00:33.317
+A small test leaves uncertainty, and untested species should be listed explicitly.
+
+00:00:40.220 --> 00:00:44.968
+Update the card when the model, evidence, or intended deployment conditions change.

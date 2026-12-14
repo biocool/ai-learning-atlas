@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.342
+Resolution combines clauses by canceling opposite versions of a statement.
+
+00:00:07.220 --> 00:00:11.609
+If someone is registered, they have a badge. Write that as not P or Q.
+
+00:00:14.220 --> 00:00:19.282
+Now we also know P is true. Look at P and not P across the two clauses.
+
+00:00:21.220 --> 00:00:26.421
+Resolve the clauses on P. Remove the complementary pair, and Q is what remains.
+
+00:00:28.220 --> 00:00:32.945
+If P is true, not P cannot satisfy that rule. So Q must be true.
+
+00:00:40.220 --> 00:00:46.431
+Robinson’s broader method applies the inference repeatedly and can also handle variables through unification.

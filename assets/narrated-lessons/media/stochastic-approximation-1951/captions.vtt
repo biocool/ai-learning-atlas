@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.237
+Robbins and Monro studied how to find a target when each measurement is noisy.
+
+00:00:07.220 --> 00:00:11.283
+Suppose readings tend to rise when we raise the setting. Start at four.
+
+00:00:14.220 --> 00:00:19.340
+We observe six. The reading falls short by four, but that gap contains noise.
+
+00:00:21.220 --> 00:00:24.285
+With a gain of one half, we add two and reach six.
+
+00:00:28.220 --> 00:00:32.481
+The next reading is eight. A gain of one quarter moves us by just half a unit.
+
+00:00:40.220 --> 00:00:46.350
+The method repeats small corrections. Suitable conditions and gain choices determine whether those corrections converge.

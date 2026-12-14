@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.922
+Logic Theorist searched for valid steps connecting known statements to a target theorem.
+
+00:00:07.220 --> 00:00:13.397
+The program used heuristics to prioritize useful branches rather than testing all possibilities equally.
+
+00:00:14.220 --> 00:00:19.131
+In a toy example, proving R first requires Q, which follows from P.
+
+00:00:21.220 --> 00:00:25.028
+Apply the first implication to the known fact P and derive Q.
+
+00:00:28.220 --> 00:00:32.330
+A second valid inference derives R, completing a proof that can be checked.
+
+00:00:40.220 --> 00:00:45.386
+Heuristics decide where to look, while logical inference determines whether the proof works.

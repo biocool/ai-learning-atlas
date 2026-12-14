@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.388
+A boosted tree learns a correction using the current model's loss derivatives.
+
+00:00:07.220 --> 00:00:11.353
+A candidate split separates records whose gradients point in opposite directions.
+
+00:00:14.220 --> 00:00:18.968
+XGBoost evaluates whether the better fit justifies the penalty for adding a split.
+
+00:00:21.220 --> 00:00:26.166
+The gain is positive, so this split improves the regularized objective locally.
+
+00:00:28.220 --> 00:00:32.446
+Each leaf gets a weighted correction, then the learning rate scales the whole tree.
+
+00:00:40.220 --> 00:00:45.688
+After updating the ensemble, recalculate gradients and monitor a held out validation set.

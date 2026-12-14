@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.096
+How can researchers compare recognition systems using a common set of labeled images?
+
+00:00:07.220 --> 00:00:12.862
+ImageNet organized images by WordNet concepts and used people to verify candidate images.
+
+00:00:14.220 --> 00:00:18.481
+A bicycle may appear from different viewpoints but still match the same category.
+
+00:00:21.220 --> 00:00:26.270
+For this toy category, reviewers accept nine candidate images and reject three.
+
+00:00:28.220 --> 00:00:33.677
+Seventy-five percent is the example curation acceptance rate, not a classifier’s accuracy.
+
+00:00:40.220 --> 00:00:44.945
+Shared labels support comparisons when models use the same evaluation setup.

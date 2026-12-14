@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.003
+GLUE asks whether a model can handle different language tasks, rather than one alone.
+
+00:00:07.220 --> 00:00:12.340
+For sentiment, identify whether a short review expresses a positive or negative opinion.
+
+00:00:14.220 --> 00:00:19.212
+For paraphrase detection, judge whether two differently worded questions ask the same thing.
+
+00:00:21.220 --> 00:00:25.109
+For entailment, decide whether the second statement follows from the first.
+
+00:00:28.220 --> 00:00:31.831
+A summary can hide that this example model does worse on entailment.
+
+00:00:40.220 --> 00:00:44.492
+Look at the task breakdown before deciding which language abilities a model has.

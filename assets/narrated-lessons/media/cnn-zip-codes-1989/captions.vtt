@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.317
+Handwritten digits vary, but their local strokes still contain clues a network can learn.
+
+00:00:07.220 --> 00:00:11.609
+A convolution uses the same filter at many positions in a small image.
+
+00:00:14.220 --> 00:00:18.458
+This simple two pixel filter responds strongly when both pixels are bright.
+
+00:00:21.220 --> 00:00:24.854
+Move the same filter one position and the response drops to one.
+
+00:00:28.220 --> 00:00:32.620
+The feature map records these responses at their original positions in the scan.
+
+00:00:40.220 --> 00:00:45.189
+The real network learned many filters and combined local patterns to recognize digits.

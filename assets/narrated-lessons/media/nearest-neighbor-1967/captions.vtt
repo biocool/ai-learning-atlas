@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.572
+Nearest-neighbor classification predicts using examples already labeled in the feature space.
+
+00:00:07.220 --> 00:00:11.957
+A distance rule tells the classifier which labeled example looks most like the query.
+
+00:00:14.220 --> 00:00:18.086
+The blue example is five units away under the Euclidean distance rule.
+
+00:00:21.220 --> 00:00:24.970
+The gold example is one unit away, making it the nearer candidate.
+
+00:00:28.220 --> 00:00:33.003
+Because gold is closest, the one-nearest-neighbor rule predicts gold for the query.
+
+00:00:40.220 --> 00:00:44.643
+The result depends on how you represent, scale, and compare the input features.

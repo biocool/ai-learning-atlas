@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.887
+Shannon separated the uncertainty of messages from the noise of a communication channel.
+
+00:00:07.220 --> 00:00:11.725
+A source that always emits the same symbol has no uncertainty about its output.
+
+00:00:14.220 --> 00:00:18.760
+Observing either symbol gives one bit of information when both are equally likely.
+
+00:00:21.220 --> 00:00:25.585
+Add both probability-weighted surprises to get an entropy of one bit per symbol.
+
+00:00:28.220 --> 00:00:33.027
+Four equally likely symbols carry two bits of uncertainty per symbol, not four.
+
+00:00:40.220 --> 00:00:45.259
+These measures help describe how tightly messages can be encoded and transmitted reliably.

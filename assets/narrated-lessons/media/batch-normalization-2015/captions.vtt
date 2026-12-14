@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.131
+The first layer makes three numbers. The next layer takes those numbers as input.
+
+00:00:07.220 --> 00:00:12.305
+Imagine the first layer outputs ten, twenty and thirty, then scales them tenfold.
+
+00:00:14.220 --> 00:00:18.980
+Without batch normalization, the next layer receives numbers ten times as large.
+
+00:00:21.220 --> 00:00:26.549
+With batch normalization, subtract the mean, then divide by the batch standard deviation.
+
+00:00:28.220 --> 00:00:32.922
+Both batches give about minus one point two, zero, and plus one point two.
+
+00:00:40.220 --> 00:00:46.013
+The next layer sees normalized inputs. Batch normalization does not directly replace its weights.

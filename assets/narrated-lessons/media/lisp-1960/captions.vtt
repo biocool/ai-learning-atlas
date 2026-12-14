@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.688
+McCarthy used symbolic expressions to give both structures and operations a compact representation.
+
+00:00:07.220 --> 00:00:11.446
+In this list, A is the first element. The whole B C list is the second.
+
+00:00:14.220 --> 00:00:17.982
+The operation called car returns the first element, which is A.
+
+00:00:21.220 --> 00:00:25.783
+Cudder returns the rest. It is a one-element list containing the nested B C list.
+
+00:00:28.220 --> 00:00:32.667
+Take the rest, and then take its first element. That extracts the B C list.
+
+00:00:40.220 --> 00:00:44.481
+Because a sublist is also a list, the same operations work at every level.

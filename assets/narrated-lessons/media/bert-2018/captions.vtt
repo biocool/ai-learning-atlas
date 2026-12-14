@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.645
+What word might fit between drank and the phrase with lemon?
+
+00:00:07.220 --> 00:00:11.179
+BERT builds representations using words on both sides of the mask.
+
+00:00:14.220 --> 00:00:18.469
+Drank suggests a beverage, while lemon helps narrow the likely choices.
+
+00:00:21.220 --> 00:00:25.469
+In this illustration, tea has the highest predicted probability of the three.
+
+00:00:28.220 --> 00:00:32.609
+Training penalizes the model when it assigns low probability to the original word.
+
+00:00:40.220 --> 00:00:45.816
+Masked prediction teaches contextual representations that can transfer to other language tasks.

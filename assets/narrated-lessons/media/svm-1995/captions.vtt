@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.249
+Put two examples of each class on a line, with a gap between classes.
+
+00:00:07.220 --> 00:00:11.806
+All three boundaries classify these examples, but their margins are not equally large.
+
+00:00:14.220 --> 00:00:19.143
+The closest observations, two and six, constrain how wide the margin can be.
+
+00:00:21.220 --> 00:00:25.887
+Threshold four is two units from each closest point, maximizing the minimum distance.
+
+00:00:28.220 --> 00:00:31.924
+A test point at five is one unit on the positive side of the boundary.
+
+00:00:40.220 --> 00:00:45.920
+The same margin idea extends to more dimensions, overlap, and nonlinear kernel boundaries.

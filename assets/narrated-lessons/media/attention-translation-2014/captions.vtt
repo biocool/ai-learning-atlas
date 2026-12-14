@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.993
+When translating tea, which part of the French sentence deserves attention?
+
+00:00:07.220 --> 00:00:12.201
+The encoder gives the decoder several source annotations rather than one fixed summary.
+
+00:00:14.220 --> 00:00:18.295
+An alignment model scores how useful each source annotation is right now.
+
+00:00:21.220 --> 00:00:24.807
+Softmax puts most of the weight on the annotation for the tea phrase.
+
+00:00:28.220 --> 00:00:32.098
+Those weights yield a context value of one point seven in this example.
+
+00:00:40.220 --> 00:00:44.202
+For every output step, the decoder gets a fresh weighted view of the source.

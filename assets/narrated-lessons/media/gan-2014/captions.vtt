@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:06.148
+A GAN trains two networks together. One makes samples. The other tries to spot the fakes.
+
+00:00:07.250 --> 00:00:13.566
+First, the generator turns random numbers into a drawing. Early drawings may barely resemble circles.
+
+00:00:14.250 --> 00:00:20.159
+Mix real and generated drawings. Teach the discriminator which are which, while keeping the generator fixed.
+
+00:00:21.250 --> 00:00:26.765
+Now freeze the discriminator’s weights. Its feedback tells the generator how to change its own weights.
+
+00:00:28.250 --> 00:00:34.299
+Repeat both updates. Generated drawings can improve, but training can also stall or lose variety.
+
+00:00:35.250 --> 00:00:40.416
+When you’re ready to generate, keep only the generator. Give it new noise to get new drawings.

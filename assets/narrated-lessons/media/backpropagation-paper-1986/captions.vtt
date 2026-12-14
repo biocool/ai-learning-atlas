@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.947
+The model predicts three, but the target is four in this toy network.
+
+00:00:07.220 --> 00:00:11.144
+The forward pass multiplies the input by the weight and stores its result.
+
+00:00:14.220 --> 00:00:18.063
+The squared loss gives a local slope of minus one at this prediction.
+
+00:00:21.220 --> 00:00:24.842
+Multiply the loss slope by the output slope to get the weight gradient.
+
+00:00:28.220 --> 00:00:32.458
+A separate optimization step uses that gradient to move the prediction closer.
+
+00:00:40.220 --> 00:00:45.561
+In a deep network, backpropagation repeats the chain rule through many connected operations.

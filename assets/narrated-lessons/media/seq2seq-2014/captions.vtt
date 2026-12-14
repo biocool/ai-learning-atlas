@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.738
+One French word can map to two English words in a translation.
+
+00:00:07.220 --> 00:00:11.400
+An encoder reads the source and hands its final representation to the decoder.
+
+00:00:14.220 --> 00:00:18.307
+The decoder starts with a special token and the encoded source information.
+
+00:00:21.220 --> 00:00:26.108
+Here good has the highest first step probability, so greedy decoding selects it.
+
+00:00:28.220 --> 00:00:32.423
+The model continues one token at a time, then stops at the end token.
+
+00:00:40.220 --> 00:00:44.260
+The fixed vector can be a bottleneck when a long sentence has many details.

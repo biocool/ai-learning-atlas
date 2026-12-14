@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.108
+A Q-learning agent improves action values using the transitions it actually observes.
+
+00:00:07.220 --> 00:00:11.934
+The target combines the observed reward with the best estimated future action value.
+
+00:00:14.220 --> 00:00:18.922
+The best next action has value four, even if the agent explores another action.
+
+00:00:21.220 --> 00:00:24.320
+Discount four to two and add the immediate reward of one.
+
+00:00:28.220 --> 00:00:32.167
+A learning rate of one quarter moves the old value to one point five.
+
+00:00:40.220 --> 00:00:44.760
+Q-learning improves action values without needing a map of all possible transitions.

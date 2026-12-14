@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.899
+Diffusion gradually corrupts training examples by adding noise in many small steps.
+
+00:00:07.220 --> 00:00:11.585
+The trained reverse process estimates a slightly cleaner state from a noisy one.
+
+00:00:14.220 --> 00:00:18.005
+For one scalar example, mix a clean value and a noise draw.
+
+00:00:21.220 --> 00:00:25.551
+The signal contributes one point six and the noise contributes point six.
+
+00:00:28.220 --> 00:00:32.434
+Different clean and noise pairs can produce exactly the same noisy value.
+
+00:00:40.220 --> 00:00:45.050
+For generation, start with noise and repeatedly apply the learned reverse process.

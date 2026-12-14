@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.970
+AlphaGo looks ahead instead of merely picking a legal move at random.
+
+00:00:07.220 --> 00:00:13.048
+Policy prioritizes moves, while value estimates and rollouts help evaluate future positions.
+
+00:00:14.220 --> 00:00:17.796
+A prior of point six can guide search without deciding the move.
+
+00:00:21.220 --> 00:00:25.899
+Two illustrative evaluations send point seven and point five back along the branch.
+
+00:00:28.220 --> 00:00:32.109
+In this toy tree, A receives twelve visits and B receives eight.
+
+00:00:40.220 --> 00:00:45.584
+Search can revise what the policy initially preferred by evaluating plausible continuations.

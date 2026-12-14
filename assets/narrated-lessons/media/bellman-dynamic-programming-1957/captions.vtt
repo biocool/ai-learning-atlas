@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.456
+Dynamic programming breaks a big decision into smaller stages whose results can be reused.
+
+00:00:07.220 --> 00:00:11.121
+Work backward from the goal and record each stop’s best remaining cost.
+
+00:00:14.220 --> 00:00:18.051
+Starting through A costs one now and four later, for a total of five.
+
+00:00:21.220 --> 00:00:24.715
+Starting through B costs two now and two later, for a total of four.
+
+00:00:28.220 --> 00:00:32.249
+The best total is four, even though the first step through B costs more.
+
+00:00:40.220 --> 00:00:44.643
+Reuse the best remaining cost from each state instead of recomputing it from scratch.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.549
+Take one linear threshold unit and ask it to identify when exactly one input is on.
+
+00:00:07.220 --> 00:00:12.352
+One-zero and zero-one are positive cases. They sit at opposite corners of a square.
+
+00:00:14.220 --> 00:00:17.610
+Both off and both on are negative cases, on the other diagonal.
+
+00:00:21.220 --> 00:00:26.143
+The two diagonals have the same midpoint, so one straight boundary cannot separate them.
+
+00:00:28.220 --> 00:00:32.818
+Split the question into two parts: at least one input is on, but not both.
+
+00:00:40.220 --> 00:00:44.794
+A limit on these restricted units does not establish a limit on every neural network.

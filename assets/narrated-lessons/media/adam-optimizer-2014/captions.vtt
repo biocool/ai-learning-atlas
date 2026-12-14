@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.289
+Adam adjusts each weight using its own history. Let’s zoom in on two connections.
+
+00:00:07.250 --> 00:00:12.509
+Both weights start at zero point five. They share a learning rate of zero point zero one.
+
+00:00:14.250 --> 00:00:19.324
+This batch gives gradients of plus four and plus one. Those are slopes, not weights.
+
+00:00:21.250 --> 00:00:27.067
+Adam tracks the average gradient and the average squared gradient. It corrects both for a cold start.
+
+00:00:28.250 --> 00:00:34.427
+At step one, each gradient is divided by its own size. Both weights land near zero point four nine.
+
+00:00:35.250 --> 00:00:41.276
+On the second batch, the gradients swap. Adam still remembers the first batch, so the two steps differ.

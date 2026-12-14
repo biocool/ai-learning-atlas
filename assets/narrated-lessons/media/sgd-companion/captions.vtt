@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.254
+In stochastic gradient descent, each training step uses a sample or a small batch.
+
+00:00:07.250 --> 00:00:12.033
+Zoom in on two weights. Both start at zero point five, with the same learning rate.
+
+00:00:14.250 --> 00:00:19.440
+This mini-batch gives gradients of plus four and plus one. The gradients are not the weights.
+
+00:00:21.250 --> 00:00:26.405
+Multiply each gradient by the learning rate. The first step is four times as large.
+
+00:00:28.250 --> 00:00:33.602
+Subtract the steps. The first weight is now point four six. The second is point four nine.
+
+00:00:35.250 --> 00:00:41.519
+On the next batch, the gradients swap. The larger step switches sides. Both weights end at point four five.

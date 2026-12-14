@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.794
+Shakey combined sensing, planning, and movement in a structured indoor environment.
+
+00:00:07.220 --> 00:00:11.028
+The robot turns observations into a map and chooses a goal to reach.
+
+00:00:14.220 --> 00:00:17.889
+The planner links the starting room to the destination through a known doorway.
+
+00:00:21.220 --> 00:00:25.783
+The robot approaches the doorway, passes through, and stops in the destination room.
+
+00:00:28.220 --> 00:00:32.539
+Shakey used sensing to connect its abstract plan to the environment around it.
+
+00:00:40.220 --> 00:00:44.643
+Shakey helped demonstrate how perception and symbolic planning could guide a mobile robot.

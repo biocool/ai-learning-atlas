@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.715
+How can we adapt a large model when its full weights barely fit?
+
+00:00:07.220 --> 00:00:12.862
+QLoRA stores the frozen base in four bits while training small LoRA adapters.
+
+00:00:14.220 --> 00:00:19.073
+Packed weights are converted for computation so arithmetic need not use four-bit precision.
+
+00:00:21.220 --> 00:00:25.109
+Sixteen weights use two hundred fifty-six bits at sixteen bits each.
+
+00:00:28.220 --> 00:00:33.375
+Four-bit packing uses eight bytes here, before metadata, adapters, and other memory costs.
+
+00:00:40.220 --> 00:00:45.015
+Lower base storage and small trainable adapters address different parts of the memory bill.

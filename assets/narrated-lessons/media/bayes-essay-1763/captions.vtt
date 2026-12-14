@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.318
+Bayes studied how to reason backward from observations to an unknown cause.
+
+00:00:07.220 --> 00:00:11.260
+Imagine one hundred draws, forty from bag A and sixty from bag B.
+
+00:00:14.220 --> 00:00:17.924
+Half the draws from A are red, compared with one sixth from B.
+
+00:00:21.220 --> 00:00:25.121
+That gives twenty red draws from A, and ten red draws from B.
+
+00:00:28.220 --> 00:00:32.643
+Of the thirty red draws, twenty came from A. That is about sixty-seven percent.
+
+00:00:40.220 --> 00:00:43.749
+Notice that red given A is not the same question as A given red.

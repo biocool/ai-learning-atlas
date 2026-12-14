@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.668
+Could a Transformer learn image patterns from a sequence of patches?
+
+00:00:07.220 --> 00:00:11.771
+Each patch becomes a vector, with position information added before attention.
+
+00:00:14.220 --> 00:00:18.365
+An eight-pixel patch fits four times across this thirty-two-pixel image.
+
+00:00:21.220 --> 00:00:25.469
+One RGB patch has sixty-four pixels and three color values per pixel.
+
+00:00:28.220 --> 00:00:32.841
+Sixteen patch tokens plus one classification token give seventeen encoder inputs.
+
+00:00:40.220 --> 00:00:43.866
+Attention lets the model combine clues from patches across the image.

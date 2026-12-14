@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.517
+Can the search find a similar sentence even when the wording differs?
+
+00:00:07.220 --> 00:00:11.922
+Sentence-BERT encodes each sentence separately, so candidate vectors can be reused.
+
+00:00:14.220 --> 00:00:18.968
+Cosine similarity compares directions without needing to rerun every sentence pair through BERT.
+
+00:00:21.220 --> 00:00:25.283
+For these toy vectors, A points partly right while B points straight up.
+
+00:00:28.220 --> 00:00:31.970
+A has cosine point six; B has zero, so A ranks higher.
+
+00:00:40.220 --> 00:00:45.862
+Precomputed vectors make broad comparison fast, but retrieval quality still needs testing.

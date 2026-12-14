@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.771
+A-star searches for a low-cost route by focusing first on promising paths.
+
+00:00:07.220 --> 00:00:11.272
+The priority adds the cost already paid to the estimated remaining cost.
+
+00:00:14.220 --> 00:00:18.295
+A scores six and B scores four, so search expands B first.
+
+00:00:21.220 --> 00:00:24.575
+Extending through B produces a route to the goal costing five.
+
+00:00:28.220 --> 00:00:33.027
+The goal now has priority five, below the remaining alternative’s lower bound of six.
+
+00:00:40.220 --> 00:00:45.990
+An admissible estimate supports optimality when the algorithm handles better paths correctly.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.167
+A residual block keeps a shortcut while learning a separate transformation.
+
+00:00:07.220 --> 00:00:11.063
+At the merge, the shortcut and learned residual are added together.
+
+00:00:14.220 --> 00:00:18.365
+The residual adds one to the first channel and subtracts two from the second.
+
+00:00:21.220 --> 00:00:24.482
+Add corresponding channels to get three in each output channel.
+
+00:00:28.220 --> 00:00:31.668
+If the residual is zero, the sum preserves the original input.
+
+00:00:40.220 --> 00:00:44.353
+These shortcuts made it easier to optimize networks with many more layers.

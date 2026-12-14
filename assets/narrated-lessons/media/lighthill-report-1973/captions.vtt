@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.677
+Lighthill highlighted a familiar issue: a search that works on a toy problem can grow too quickly.
+
+00:00:07.220 --> 00:00:10.726
+Suppose each move gives three choices and no two paths merge.
+
+00:00:14.220 --> 00:00:19.259
+At the second move, each choice branches three more ways. Now there are nine paths.
+
+00:00:21.220 --> 00:00:25.597
+Extend the plan to just five moves and we have two hundred forty-three full paths.
+
+00:00:28.220 --> 00:00:32.353
+If we keep only two choices at each step, the count falls to thirty-two.
+
+00:00:40.220 --> 00:00:45.444
+The enduring lesson is to measure how search scales and be explicit about what any shortcut can miss.

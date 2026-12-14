@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.725
+A mixture of experts has multiple learned subnetworks available to process an input.
+
+00:00:07.220 --> 00:00:11.934
+For this token, the routing network chooses the two experts with the highest scores.
+
+00:00:14.220 --> 00:00:19.212
+The sparse decision saves computation because one branch does not process this token.
+
+00:00:21.220 --> 00:00:26.189
+The two chosen experts return values, which the router combines with illustrative weights.
+
+00:00:28.220 --> 00:00:31.889
+Three is the mixed output from the two experts that actually ran.
+
+00:00:40.220 --> 00:00:45.201
+Sparse routing can grow model capacity, but uneven expert traffic can slow the system.

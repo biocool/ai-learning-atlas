@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.551
+This model abstracts neurons into units that either fire or remain silent.
+
+00:00:07.220 --> 00:00:11.434
+The unit needs two active inputs, giving it the behavior of an AND gate.
+
+00:00:14.220 --> 00:00:18.237
+With only one active input, the sum stays below the firing threshold.
+
+00:00:21.220 --> 00:00:25.748
+Two active inputs reach the threshold, so the output fires on the next step.
+
+00:00:28.220 --> 00:00:33.108
+Across the four possible input pairs, only two active inputs make this unit fire.
+
+00:00:40.220 --> 00:00:45.212
+Linking these idealized units allows networks to compute more complex logical rules.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.179
+Confidence says how certain a model sounds, not how often it is right.
+
+00:00:07.220 --> 00:00:12.119
+Group predictions with similar confidence and compare that confidence to their actual accuracy.
+
+00:00:14.220 --> 00:00:18.667
+Only six of these ten predictions are right, even though each claims eighty percent.
+
+00:00:21.220 --> 00:00:26.526
+Bringing confidence toward observed accuracy reduces this illustrative calibration gap.
+
+00:00:28.220 --> 00:00:33.456
+Dividing logits by a larger temperature softens probabilities without changing the top class.
+
+00:00:40.220 --> 00:00:45.154
+Fit the temperature on validation data and check reliability again on unseen examples.

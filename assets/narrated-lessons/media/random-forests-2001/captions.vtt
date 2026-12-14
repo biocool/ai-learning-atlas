@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.876
+Imagine classifying a garden plant from simple measurements with several decision trees.
+
+00:00:07.220 --> 00:00:11.481
+Trees train on resampled rows and consider random feature subsets at splits.
+
+00:00:14.220 --> 00:00:17.993
+A bootstrap sample may repeat a row and omit another entirely.
+
+00:00:21.220 --> 00:00:25.040
+Two trees say bean, while one uses different splits and says pea.
+
+00:00:28.220 --> 00:00:32.562
+The majority chooses bean, but the vote share is not guaranteed calibration.
+
+00:00:40.220 --> 00:00:44.283
+Aggregating diverse trees can reduce sensitivity to any one brittle split.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.340
+Shannon described how a computer could evaluate moves by searching possible future positions.
+
+00:00:07.220 --> 00:00:11.086
+A search must account for the opponent choosing a reply that works against you.
+
+00:00:14.220 --> 00:00:17.935
+Move A gets minus one because the opponent can pick its worse result.
+
+00:00:21.220 --> 00:00:25.992
+Move B gives one even when the opponent selects the reply least favorable to you.
+
+00:00:28.220 --> 00:00:32.167
+Choose B because one is better than minus one under the assumed replies.
+
+00:00:40.220 --> 00:00:44.678
+Evaluate positions at a search limit when looking all the way ahead is impractical.

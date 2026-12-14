@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.015
+ID3 builds a decision tree by picking feature tests from labeled training examples.
+
+00:00:07.220 --> 00:00:10.970
+Two yes and two no labels give this parent node one bit of entropy.
+
+00:00:14.220 --> 00:00:18.225
+The sunny test sends both yes labels left and both no labels right.
+
+00:00:21.220 --> 00:00:25.609
+Both children have zero entropy, so this split gains one bit of information.
+
+00:00:28.220 --> 00:00:32.388
+A weaker test leaves both child nodes evenly mixed and gains no information.
+
+00:00:40.220 --> 00:00:44.539
+ID3 repeats this selection in child nodes until a stopping condition is met.

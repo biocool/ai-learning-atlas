@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.227
+Suppose you ask when the museum opens on Saturday.
+
+00:00:07.220 --> 00:00:11.841
+The retriever finds candidate passages, and the generator uses their information.
+
+00:00:14.220 --> 00:00:18.330
+In this toy ranking, Saturday hours has the highest relevance score.
+
+00:00:21.220 --> 00:00:25.272
+The retrieved passage explicitly says the museum opens at ten.
+
+00:00:28.220 --> 00:00:31.912
+A high retrieval score does not guarantee the passage is accurate.
+
+00:00:40.220 --> 00:00:43.668
+The model can still misread evidence, so keep the source visible.

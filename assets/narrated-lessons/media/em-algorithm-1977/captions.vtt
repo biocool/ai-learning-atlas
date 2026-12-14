@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.352
+Expectation-maximization helps estimate parameters when part of the data is unobserved.
+
+00:00:07.220 --> 00:00:12.421
+Start with equal shares. The clue has likelihood point eight in A and point two in B.
+
+00:00:14.220 --> 00:00:19.166
+Normalize the two weighted clues. The unknown case counts as point eight A and point two B.
+
+00:00:21.220 --> 00:00:26.015
+Add the known A and the fractional A. Divide one point eight by three for point six.
+
+00:00:28.220 --> 00:00:32.620
+With the updated shares, the same clue now gives about point eight six credit to A.
+
+00:00:40.220 --> 00:00:46.048
+EM alternates conditional expectations and refitting. Starting points and models can affect the result.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.842
+STRIPS represents what is true now and what should become true later.
+
+00:00:07.220 --> 00:00:12.410
+Each operator specifies requirements and the facts that its execution adds or removes.
+
+00:00:14.220 --> 00:00:17.935
+The robot can pick up the parcel because both are at the same location.
+
+00:00:21.220 --> 00:00:25.934
+Moving changes the robot’s location without deleting the fact that it carries the parcel.
+
+00:00:28.220 --> 00:00:32.632
+The third action drops the parcel at B, satisfying the stated delivery goal.
+
+00:00:40.220 --> 00:00:44.806
+Preconditions and effects let the planner check that the actions form a valid sequence.

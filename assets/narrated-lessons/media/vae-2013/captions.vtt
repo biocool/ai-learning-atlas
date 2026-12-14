@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.574
+What changes if an encoder outputs a distribution rather than one fixed point?
+
+00:00:07.220 --> 00:00:11.609
+The encoder gives a distribution, and the decoder reconstructs from a sample.
+
+00:00:14.220 --> 00:00:18.539
+The mean sets the center, while scale controls how far the sample may move.
+
+00:00:21.220 --> 00:00:25.260
+With a noise draw of negative one, the sample moves half a unit left.
+
+00:00:28.220 --> 00:00:32.655
+The sampled value is one point five, which the decoder uses to reconstruct.
+
+00:00:40.220 --> 00:00:45.642
+Training balances reconstruction quality with how closely the latent distribution follows the prior.

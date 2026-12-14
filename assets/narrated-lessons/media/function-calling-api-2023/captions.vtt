@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.551
+Suppose a user asks to see the classroom simulator’s current outdoor temperature.
+
+00:00:07.220 --> 00:00:11.527
+The model proposes a function call, but the host decides whether to execute it.
+
+00:00:14.220 --> 00:00:18.829
+The host checks that the requested tool and its arguments match the declared interface.
+
+00:00:21.220 --> 00:00:26.073
+The permitted mock read returns a fixed example value, eighteen degrees Celsius.
+
+00:00:28.220 --> 00:00:33.317
+The application made one read, performed no writes, and displayed the returned reading.
+
+00:00:40.220 --> 00:00:45.526
+A structured call helps the app understand intent without granting the model unchecked authority.

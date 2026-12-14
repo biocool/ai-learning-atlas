@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.503
+Georgetown and IBM showed that a computer could translate selected Russian sentences into English.
+
+00:00:07.220 --> 00:00:12.839
+The demonstration was deliberately restricted. Our toy example isolates one piece of the idea.
+
+00:00:14.220 --> 00:00:18.446
+Use a tiny French dictionary. Rouge means red, and chat means cat.
+
+00:00:21.220 --> 00:00:25.957
+After lookup, a small ordering rule puts the adjective before the noun: red cat.
+
+00:00:28.220 --> 00:00:32.492
+Give it a word outside the dictionary and that simple system cannot finish the job.
+
+00:00:40.220 --> 00:00:45.735
+The demo was a milestone, not proof that arbitrary text was ready for automatic translation.

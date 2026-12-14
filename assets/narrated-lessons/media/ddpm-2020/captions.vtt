@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.121
+Can a model learn generation by predicting noise added to training images?
+
+00:00:07.220 --> 00:00:12.038
+Training corrupts data, while sampling starts with noise and uses learned reverse steps.
+
+00:00:14.220 --> 00:00:18.295
+The noise schedule mixes a scaled clean signal and a scaled noise draw.
+
+00:00:21.220 --> 00:00:25.539
+This forward step mixes the original value three with a negative noise draw.
+
+00:00:28.220 --> 00:00:32.760
+Perfect knowledge of this scalar noise would recover the original value, three.
+
+00:00:40.220 --> 00:00:45.015
+Real generation predicts noise in stages rather than exactly inverting a known corruption.

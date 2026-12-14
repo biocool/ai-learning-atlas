@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.715
+What does a network learn between raw pixels and an image label?
+
+00:00:07.220 --> 00:00:12.433
+Convolutions detect patterns, and deeper layers combine them into cues for classification.
+
+00:00:14.220 --> 00:00:18.701
+A simple difference filter responds strongly where adjacent pixel brightness changes.
+
+00:00:21.220 --> 00:00:25.353
+When the same filter reaches the second window, it detects a brightness jump.
+
+00:00:28.220 --> 00:00:32.516
+The first window has no change, while the second produces a positive five.
+
+00:00:40.220 --> 00:00:44.307
+Real learned filters are larger and richer than our two-value teaching filter.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.864
+ELIZA processes typed text using a script, rather than understanding the person.
+
+00:00:07.220 --> 00:00:11.446
+A matching keyword can tell the script which transformation to consider next.
+
+00:00:14.220 --> 00:00:17.796
+The script can capture the part of the sentence that follows the pattern.
+
+00:00:21.220 --> 00:00:24.424
+Plugging the captured phrase into a template makes a new question.
+
+00:00:28.220 --> 00:00:32.701
+One pattern and one captured phrase are enough to produce this illustrative reply.
+
+00:00:40.220 --> 00:00:44.365
+A reply can sound perceptive even when the program just transforms text.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.086
+Can a system recognize the same simple mark after it moves slightly?
+
+00:00:07.220 --> 00:00:13.188
+S-cells respond to local patterns, and C-cells combine responses across nearby locations.
+
+00:00:14.220 --> 00:00:18.678
+Two local detectors can respond to the same type of cue at nearby positions.
+
+00:00:21.220 --> 00:00:24.796
+The strong response moves from the second local position to the first.
+
+00:00:28.220 --> 00:00:32.098
+A simple max makes the pooled response unchanged for this particular shift.
+
+00:00:40.220 --> 00:00:46.814
+Combining nearby responses helps recognition tolerate some position changes, not every possible transformation.

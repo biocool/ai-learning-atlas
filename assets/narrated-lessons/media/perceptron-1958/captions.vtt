@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.295
+A perceptron weighs the input features to make a simple binary prediction.
+
+00:00:07.220 --> 00:00:11.051
+A weighted sum and a bias determine which side of the boundary wins.
+
+00:00:14.220 --> 00:00:18.307
+The initial score is minus one, but this example has a positive label.
+
+00:00:21.220 --> 00:00:26.003
+The positive error adds the example’s features to the weights and increases the bias.
+
+00:00:28.220 --> 00:00:33.027
+The updated score becomes five, so this example now receives the correct label.
+
+00:00:40.220 --> 00:00:45.363
+A single perceptron learns a linear boundary and cannot solve every classification problem.

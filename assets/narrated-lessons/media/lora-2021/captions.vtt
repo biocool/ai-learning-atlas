@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.761
+How can a new task change behavior without retraining every weight?
+
+00:00:07.220 --> 00:00:11.562
+LoRA trains two small matrices and adds their product to the base.
+
+00:00:14.220 --> 00:00:17.935
+A compresses four inputs to one coordinate, and B expands it.
+
+00:00:21.220 --> 00:00:25.075
+A selects three, and B sends twice that to output two.
+
+00:00:28.220 --> 00:00:32.434
+The adapter learns eight entries here rather than all sixteen base entries.
+
+00:00:40.220 --> 00:00:44.539
+The original matrix is unchanged while the small update adapts behavior.

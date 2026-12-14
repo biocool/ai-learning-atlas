@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.365
+Which simulated robot movement looks more stable across these two short clips?
+
+00:00:07.220 --> 00:00:11.957
+People compare behavior clips, and a model learns to predict those preferences.
+
+00:00:14.220 --> 00:00:18.609
+A person prefers the smooth stop without assigning an exact numerical reward.
+
+00:00:21.220 --> 00:00:25.539
+Suppose the current reward model scores the smooth clip one point higher.
+
+00:00:28.220 --> 00:00:33.236
+That one-point gap yields about seventy-three percent under this simplified preference model.
+
+00:00:40.220 --> 00:00:44.783
+The learned reward can miss what observers care about, so review new behavior.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.249
+SQuAD gives a passage and asks the model to find an answer within it.
+
+00:00:07.220 --> 00:00:10.982
+For this original benchmark, the model points to words from the passage.
+
+00:00:14.220 --> 00:00:18.086
+A span can be one word long when the start and end positions match.
+
+00:00:21.220 --> 00:00:25.678
+The exact match metric rejects the second answer because it has an extra word.
+
+00:00:28.220 --> 00:00:33.259
+Token overlap gives partial credit because the second answer still contains basil.
+
+00:00:40.220 --> 00:00:45.514
+SQuAD tests reading comprehension in passages, not reliability on every real question.

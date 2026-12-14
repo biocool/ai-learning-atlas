@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.784
+Meta learning looks for a good starting model, not one final answer.
+
+00:00:07.220 --> 00:00:10.842
+Start from the same weight, then take one gradient step per task.
+
+00:00:14.220 --> 00:00:18.864
+The outer objective asks how well each adapted copy handles its task afterward.
+
+00:00:21.220 --> 00:00:25.365
+Starting at four leaves smaller overall errors after the same amount of adaptation.
+
+00:00:28.220 --> 00:00:32.980
+Average the losses after adaptation to compare how useful each starting point is.
+
+00:00:40.220 --> 00:00:44.818
+MAML differentiates through the updates so the shared model becomes easier to adapt.

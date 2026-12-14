@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.144
+Each observation has two measurements, but those measurements may vary together.
+
+00:00:07.220 --> 00:00:11.307
+Subtract the data mean so the two observations are centered around zero.
+
+00:00:14.220 --> 00:00:18.330
+In this toy dataset, both points lie on one diagonal through the origin.
+
+00:00:21.220 --> 00:00:25.121
+Project the positive point onto the diagonal by taking their dot product.
+
+00:00:28.220 --> 00:00:32.957
+The two diagonal scores retain all the variation in this perfectly aligned dataset.
+
+00:00:40.220 --> 00:00:45.572
+Principal components capture variance, but the largest variance is not always the most useful.
