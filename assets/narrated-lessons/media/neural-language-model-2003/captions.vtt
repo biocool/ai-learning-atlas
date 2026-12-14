@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.527
+A language model takes the words so far and predicts possible next words.
+
+00:00:07.220 --> 00:00:11.876
+Map the words please, pass, and the to their learned numerical representations.
+
+00:00:14.220 --> 00:00:18.585
+The network uses all those vectors together to estimate what word might come next.
+
+00:00:21.220 --> 00:00:26.642
+Here salt gets sixty percent, bread twenty-five percent, and all other words fifteen percent.
+
+00:00:28.220 --> 00:00:32.667
+If the training text continues with bread, that mismatch gives the model a signal.
+
+00:00:40.220 --> 00:00:46.489
+A learned representation can share evidence across related contexts rather than storing each phrase separately.

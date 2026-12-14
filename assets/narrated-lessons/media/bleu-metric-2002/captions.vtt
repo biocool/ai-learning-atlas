@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.551
+BLEU measures how much a candidate translation overlaps with reference translations.
+
+00:00:07.220 --> 00:00:11.829
+Suppose a candidate repeats the word the four times, and the reference contains it once.
+
+00:00:14.220 --> 00:00:19.514
+A naive matcher might reward every repetition because the word appears somewhere in the reference.
+
+00:00:21.220 --> 00:00:25.283
+Clip the candidate count to the reference count. Only one occurrence earns credit.
+
+00:00:28.220 --> 00:00:33.990
+One credited token out of four gives twenty-five percent unigram precision. It is not a full BLEU score.
+
+00:00:40.220 --> 00:00:44.713
+Two good translations can use different words. Overlap cannot tell the whole story.

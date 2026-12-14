@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.678
+A computer order is not just a list. Its parts must also fit together.
+
+00:00:07.220 --> 00:00:11.283
+Our example order has a processor and a disk, but no disk controller.
+
+00:00:14.220 --> 00:00:18.667
+The first rule sees the disk and the missing controller, and adds that controller.
+
+00:00:21.220 --> 00:00:26.027
+Adding a controller creates a new fact. A second rule now assigns it a slot.
+
+00:00:28.220 --> 00:00:32.585
+The two firings fill two gaps: the required controller and a place to put it.
+
+00:00:40.220 --> 00:00:45.154
+The knowledge is in the rules. If the hardware changes, those rules may need changing too.

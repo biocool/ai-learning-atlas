@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.259
+Quantization replaces many original values with a smaller set of representative values.
+
+00:00:07.220 --> 00:00:11.678
+Place four measurements on a line, then start with centers at zero and seven.
+
+00:00:14.220 --> 00:00:18.701
+Assign each measurement to its closer center. One and three form the first group.
+
+00:00:21.220 --> 00:00:25.527
+Recenter each group at its mean. The two new centers are two and nine.
+
+00:00:28.220 --> 00:00:32.736
+The squared distortion drops from twenty to four. Pause on the four differences.
+
+00:00:40.220 --> 00:00:45.572
+Repeat assigning and recentering. A stable solution is not necessarily the best possible one.

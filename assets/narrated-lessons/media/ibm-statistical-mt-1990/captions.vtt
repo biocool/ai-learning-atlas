@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.398
+A sentence can have several translations. A statistical system tries to rank the candidates.
+
+00:00:07.220 --> 00:00:12.584
+One factor favors fluent target text. Another favors a candidate consistent with the source.
+
+00:00:14.220 --> 00:00:17.599
+Candidate A looks fluent, but its match to the source is weaker.
+
+00:00:21.220 --> 00:00:26.015
+Candidate B reads less fluently, but the stronger source fit raises its overall score.
+
+00:00:28.220 --> 00:00:33.038
+Compare the products, not just fluency. Here point twenty beats point twelve.
+
+00:00:40.220 --> 00:00:46.780
+Parallel text gives evidence for estimating translation probabilities. It does not make every output correct.

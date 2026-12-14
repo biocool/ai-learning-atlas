@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.932
+Named entity recognition identifies spans such as a person, place, or organization.
+
+00:00:07.220 --> 00:00:12.061
+The expected entities are Maya as a person, and Acme Labs as an organization.
+
+00:00:14.220 --> 00:00:19.642
+The system finds Maya, but outputs only Acme. It missed one word of the organization.
+
+00:00:21.220 --> 00:00:25.771
+One of two predictions is correct, and one of two reference entities was recovered.
+
+00:00:28.220 --> 00:00:32.109
+Here the two measures are equal, so their F1 score is also one half.
+
+00:00:40.220 --> 00:00:45.061
+A shared task defines the data and scoring, so results can be compared more fairly.

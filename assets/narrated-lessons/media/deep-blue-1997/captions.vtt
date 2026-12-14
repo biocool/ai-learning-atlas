@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.471
+A move can look great until you check the opponent’s reply.
+
+00:00:07.220 --> 00:00:11.620
+Our side chooses between A and B. Then the opponent chooses how to respond.
+
+00:00:14.220 --> 00:00:19.363
+Move A might gain five, but the opponent can choose the reply that leaves us at minus two.
+
+00:00:21.220 --> 00:00:26.143
+For move B the opponent can hold us to plus one, but cannot force a negative score.
+
+00:00:28.220 --> 00:00:31.633
+Choose B. Its worst case is better than the worst case of A.
+
+00:00:40.220 --> 00:00:45.177
+Deep Blue combined chess search, evaluation knowledge, and specialized hardware.

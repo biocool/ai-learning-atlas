@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.318
+What if getting better at a new task made you worse at a task you already knew?
+
+00:00:07.220 --> 00:00:12.828
+Use one shared weight. With our input fixed at one, the output simply equals the weight.
+
+00:00:14.220 --> 00:00:18.237
+The first task wants plus one. After training, the weight is plus one.
+
+00:00:21.220 --> 00:00:25.794
+Now train only the second task. It wants minus one, and the same weight changes.
+
+00:00:28.220 --> 00:00:32.910
+Test the first task again. The prediction misses by two, so the squared error is four.
+
+00:00:40.220 --> 00:00:46.745
+This toy conflict makes interference visible. Evaluate old and new tasks after each training stage.

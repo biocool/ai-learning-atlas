@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.144
+TD-Gammon learned to evaluate backgammon positions through self-play.
+
+00:00:07.220 --> 00:00:12.085
+Imagine our model estimates point four for one board and point seven for the next.
+
+00:00:14.220 --> 00:00:18.922
+Subtract the earlier estimate from the later one. The temporal difference is point three.
+
+00:00:21.220 --> 00:00:25.562
+With a step size of one half, apply half the difference, or point fifteen.
+
+00:00:28.220 --> 00:00:33.027
+The earlier estimate moves toward the later one, from point forty to point fifty-five.
+
+00:00:40.220 --> 00:00:44.899
+Across many games, the system learns which positions tend to lead to good outcomes.

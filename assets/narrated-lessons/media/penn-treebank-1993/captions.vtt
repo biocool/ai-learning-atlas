@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.272
+A treebank supplies examples of how words and phrases fit together.
+
+00:00:07.220 --> 00:00:12.108
+The text gives us three words. It does not explicitly show their grammatical roles.
+
+00:00:14.220 --> 00:00:18.469
+The tags say that small is an adjective, birds a noun, and sing a verb.
+
+00:00:21.220 --> 00:00:25.063
+Group small birds into the noun phrase, and sing into the verb phrase.
+
+00:00:28.220 --> 00:00:33.201
+Put both phrases under the sentence root. Now a parser can be tested against this structure.
+
+00:00:40.220 --> 00:00:44.922
+Use some annotated sentences to learn, and different ones to measure generalization.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.968
+We cannot see the weather directly. We only see whether someone carries an umbrella.
+
+00:00:07.220 --> 00:00:12.479
+Transitions describe weather changing. Emissions describe what you might observe given the weather.
+
+00:00:14.220 --> 00:00:19.549
+Start with equally likely weather states. An umbrella is four times as likely in rain.
+
+00:00:21.220 --> 00:00:26.886
+Multiply each prior by its matching umbrella probability. The two scores are point four and point one.
+
+00:00:28.220 --> 00:00:33.816
+Divide point four by the total point five. That gives an eighty percent probability of rain.
+
+00:00:40.220 --> 00:00:45.177
+For speech, observable audio features help infer an underlying sequence of states.

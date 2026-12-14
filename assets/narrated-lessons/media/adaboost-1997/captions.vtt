@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.294
+AdaBoost uses two weights. One is for training examples, and the other is for a tree’s vote.
+
+00:00:07.220 --> 00:00:11.818
+Start with four email examples. Each one counts for one quarter of the training weight.
+
+00:00:14.220 --> 00:00:18.899
+The tree misses email A and gets the others right. Its weighted error is twenty-five percent.
+
+00:00:21.220 --> 00:00:25.342
+Update the weights. Email A now accounts for half the next round’s weight.
+
+00:00:28.220 --> 00:00:33.665
+The vote is separate. A tree with twenty-five percent weighted error gets a stronger vote than one with forty percent.
+
+00:00:40.220 --> 00:00:44.899
+We can train on the same four emails. Getting the hard example wrong now costs more.
