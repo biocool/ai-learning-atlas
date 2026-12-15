@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.085
+Picture an app looking up a book. It may need a second exchange before the response is complete.
+
+00:00:10.220 --> 00:00:18.092
+The July 2026 revision makes the protocol core stateless. It does not require one continuously open bidirectional stream.
+
+00:00:20.220 --> 00:00:26.513
+Multi round trip requests let some operations use more than one exchange without that permanent connection.
+
+00:00:30.220 --> 00:00:35.932
+The server may need a missing choice. The client can carry that interaction forward and finish the exchange.
+
+00:00:40.220 --> 00:00:45.119
+Stateless protocol core does not mean your application never stores preferences or progress.
+
+00:00:52.220 --> 00:00:57.398
+The revision changes the mechanics of coordination, not the need for authorization or review.

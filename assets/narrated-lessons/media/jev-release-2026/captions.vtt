@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:07.058
+Suppose a library app needs one category for a book: fiction, history, or science. It does not need an essay.
+
+00:00:10.220 --> 00:00:16.884
+TypeSafe announced Jev as a model intended for structured decisions. The application defines the choices it can use.
+
+00:00:20.220 --> 00:00:26.501
+The text on the left has to be interpreted. The selected category is a value the program already knows how to read.
+
+00:00:30.220 --> 00:00:36.478
+A value can fit the requested type and still be mistaken. A fixed list cannot make the underlying judgment true.
+
+00:00:40.220 --> 00:00:46.431
+The app can require review for uncertain or consequential decisions rather than acting on every classification.
+
+00:00:52.220 --> 00:00:58.594
+The new use case is to put a small, typed decision inside an application, rather than asking for an open-ended answer.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.015
+Imagine two assistants that both need read-only access to a catalogue and a help centre.
+
+00:00:10.220 --> 00:00:14.504
+With separate custom links, each app may need a different connector to each source.
+
+00:00:20.220 --> 00:00:26.338
+The Model Context Protocol standardizes how participating applications and services describe their connections.
+
+00:00:30.220 --> 00:00:36.489
+This does not remove the need to build or configure connectors. It reduces the need to invent a protocol for each pairing.
+
+00:00:40.220 --> 00:00:46.153
+A standard connection does not grant extra access. The service still enforces what the user is allowed to do.
+
+00:00:52.220 --> 00:00:58.745
+The announcement offered a shared pattern for connecting assistant applications to external context and tools.

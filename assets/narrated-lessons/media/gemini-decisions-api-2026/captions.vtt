@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.328
+Suppose a public information kiosk receives a photo of a sign and needs to choose a category.
+
+00:00:10.220 --> 00:00:16.849
+Google introduced an interface for closed-set decisions. The application supplies the question and the allowed answers.
+
+00:00:20.220 --> 00:00:25.630
+A model can look at the image and return a selection, rather than generating an entire explanation.
+
+00:00:30.220 --> 00:00:37.801
+Test a directions sign and an opening-hours sign with known answers. A short response is easier to check, but can still be wrong.
+
+00:00:40.220 --> 00:00:47.523
+Verify confidence on representative examples and set review rules for consequential use. A number is not permission to act.
+
+00:00:52.220 --> 00:00:58.838
+It is a new delivery interface for a particular task, not a claim that every type of model should be replaced.

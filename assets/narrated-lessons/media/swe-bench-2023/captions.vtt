@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:08.057
+A benchmark can ask for a code change rather than a plausible explanation. SWE bench uses issues from real repositories.
+
+00:00:10.220 --> 00:00:15.444
+Suppose a calendar app shows the month before the day, even when the user chose the reverse order.
+
+00:00:20.220 --> 00:00:26.304
+The model reads the issue and proposes a change. A proposed edit by itself has not solved anything yet.
+
+00:00:30.220 --> 00:00:37.395
+The new test must pass, and existing tests should keep passing. Fixing the example while breaking another behavior is not enough.
+
+00:00:40.220 --> 00:00:45.456
+The tests provide concrete evidence about this issue. They cannot check every behavior in the product.
+
+00:00:52.220 --> 00:00:57.828
+This made it possible to compare models on their ability to resolve problems in real software projects.

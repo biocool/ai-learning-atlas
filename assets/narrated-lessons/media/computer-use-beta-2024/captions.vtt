@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.212
+Imagine asking an assistant to open a public library page and read the opening hours.
+
+00:00:10.220 --> 00:00:17.081
+In the 2024 beta, the model could work with screen images and UI actions, not just text replies.
+
+00:00:20.220 --> 00:00:25.270
+The assistant looks at the page, opens the hours view, and checks what actually appeared.
+
+00:00:30.220 --> 00:00:35.201
+The click is not proof. The new screen must show the information before it can be reported.
+
+00:00:40.220 --> 00:00:46.756
+This example reads information. Sending, purchasing, or editing would be different actions requiring appropriate approval.
+
+00:00:52.220 --> 00:00:57.874
+Computer use expanded what an assistant could see and do, while making verification more important.

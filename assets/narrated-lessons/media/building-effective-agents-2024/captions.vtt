@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.712
+Imagine summarizing three reports that are already available. We can arrange the work in two ways.
+
+00:00:10.220 --> 00:00:15.712
+In a workflow, the application decides the steps in advance. The model can help inside each step.
+
+00:00:20.220 --> 00:00:26.176
+An agent can decide which report to inspect next, using the tools and limits set by the application.
+
+00:00:30.220 --> 00:00:35.212
+If the three reports are known and the summary structure is fixed, a workflow is easier to test.
+
+00:00:40.220 --> 00:00:45.061
+If the model can choose its next action, give it a bounded scope and a clear point to stop.
+
+00:00:52.220 --> 00:00:58.327
+Ask who picks what happens next: the application already knows, or the model decides within the allowed scope.

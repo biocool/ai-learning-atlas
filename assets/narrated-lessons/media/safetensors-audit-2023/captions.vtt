@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:06.780
+A model-weights file carries numbers. Loading those numbers should not also mean running arbitrary program code.
+
+00:00:10.220 --> 00:00:15.027
+Imagine an array with two rows and two columns. The reader expects four values.
+
+00:00:20.220 --> 00:00:26.814
+The Safetensors format describes the arrays and stores their bytes. Its design keeps the format focused on tensor data.
+
+00:00:30.220 --> 00:00:35.491
+A reader can validate the file against the declared structure before using the values in a model.
+
+00:00:40.220 --> 00:00:46.849
+Hugging Face reported an external security audit in 2023. The report is evidence about what was reviewed.
+
+00:00:52.220 --> 00:00:57.212
+A safer file format does not establish the provenance or behavior of the model placed inside it.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:06.060
+Imagine asking a tool to bundle several public brochures. The files may not be ready immediately.
+
+00:00:10.220 --> 00:00:15.712
+The November revision adds experimental tasks so clients can represent work that finishes later.
+
+00:00:20.220 --> 00:00:26.698
+Instead of implying a file exists, the client can report the task status and retrieve the completed result later.
+
+00:00:30.220 --> 00:00:35.549
+The revision also adds a way to point the user to a separate web flow when that is where their input belongs.
+
+00:00:40.220 --> 00:00:44.736
+One tells you how a job is progressing. The other directs an interaction back to the user.
+
+00:00:52.220 --> 00:00:57.804
+A progress update should say what is pending, rather than claiming the job or user action is complete.

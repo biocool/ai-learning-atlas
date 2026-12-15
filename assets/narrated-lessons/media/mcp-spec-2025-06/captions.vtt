@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.527
+Imagine planning a workshop. The tool needs to know which day the user wants.
+
+00:00:10.220 --> 00:00:15.549
+The June revision introduced a standardized way for a server to request needed input through the client.
+
+00:00:20.220 --> 00:00:24.968
+The app can present the question to the user. The tool need not pretend it knows a preference.
+
+00:00:30.220 --> 00:00:36.234
+Structured tool output lets the interface read the date and seat count as fields, rather than guessing from prose.
+
+00:00:40.220 --> 00:00:45.920
+Elicitation fills a missing input. Structured output makes the result easier for software to use.
+
+00:00:52.220 --> 00:00:58.246
+Do not collect sensitive details casually. The tool feature does not replace consent or secure handling.

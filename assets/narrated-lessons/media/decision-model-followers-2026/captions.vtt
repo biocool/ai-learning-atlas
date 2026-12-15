@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:06.559
+An application can ask which of three queues should hold a document, rather than asking a model to write a paragraph.
+
+00:00:10.220 --> 00:00:17.825
+OpenAI offered a decisions interface. AWS Strands Labs released Strands Decider two B. They are different offerings.
+
+00:00:20.220 --> 00:00:26.629
+To compare offerings, give each the same choices and labeled examples. An announcement tells us little about your data.
+
+00:00:30.220 --> 00:00:36.838
+Try one hundred known examples in a toy comparison. Score against the known answers, not against persuasive descriptions.
+
+00:00:40.220 --> 00:00:45.131
+Two models can have the same average score, but make mistakes on different kinds of items.
+
+00:00:52.220 --> 00:00:58.246
+Several teams introduced decision-oriented tools in this period. That does not prove one announcement caused another.

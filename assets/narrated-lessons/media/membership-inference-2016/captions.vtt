@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.839
+Imagine a model trained on forms. The question is not what a form says, but whether it was used.
+
+00:00:10.220 --> 00:00:16.350
+Researchers know which records they included, because they control the training split. They keep the answer key separate.
+
+00:00:20.220 --> 00:00:26.327
+The evaluation asks for a membership guess, not a name, a diagnosis, or the contents of a record.
+
+00:00:30.220 --> 00:00:35.503
+With one hundred records in each group, a random yes or no guess is right half the time on average.
+
+00:00:40.220 --> 00:00:46.257
+The paper found that some settings showed leakage. The experiment does not require identifying people by name.
+
+00:00:52.220 --> 00:00:57.363
+A model can reveal something about its training set even if the raw records never leave their source.

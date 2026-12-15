@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.433
+Imagine a model labels a picture of a dog correctly. That tells us how it handled one picture.
+
+00:00:10.220 --> 00:00:15.979
+The paper showed that inputs can look essentially the same to people while eliciting very different model outputs.
+
+00:00:20.220 --> 00:00:25.920
+A clean test score and a robustness test answer different questions. Neither can stand in for the other.
+
+00:00:30.220 --> 00:00:35.955
+In this toy scorecard the clean check passes all ten cases, but the separate stress check passes seven.
+
+00:00:40.220 --> 00:00:46.002
+In high-stakes settings, uncertain outputs can be sent for human review rather than acted on automatically.
+
+00:00:52.220 --> 00:00:58.524
+The lasting point is to measure stability separately and avoid assuming a strong headline score makes a system safe.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.503
+A library app wants to ask a remote catalogue for a list of books without getting permission to edit them.
+
+00:00:10.220 --> 00:00:15.979
+The March 2025 revision adds a standard way to carry MCP messages over HTTP.
+
+00:00:20.220 --> 00:00:26.687
+The revision also specifies an authorization framework for HTTP deployments that need protected access.
+
+00:00:30.220 --> 00:00:36.466
+Receiving a message is not the same as being authorized to act on it. The two layers answer different questions.
+
+00:00:40.220 --> 00:00:45.317
+In this toy example, the app can request book information but does not gain edit access.
+
+00:00:52.220 --> 00:00:57.700
+The protocol change helps clients and remote servers connect without assuming that every action is permitted.

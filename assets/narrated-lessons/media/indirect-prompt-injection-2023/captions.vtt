@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:06.466
+Imagine you ask an assistant to summarize a brochure. That request defines what the assistant is allowed to do.
+
+00:00:10.220 --> 00:00:14.701
+The brochure is evidence to read. It is not another person authorized to change the job.
+
+00:00:20.220 --> 00:00:25.549
+A system must distinguish instructions from the user and claims or requests merely found in the source.
+
+00:00:30.220 --> 00:00:37.627
+If an outside document tries to expand the task, the assistant can still summarize the document without taking the unrelated action.
+
+00:00:40.220 --> 00:00:46.338
+For consequential actions, verify scope and user approval independently of what third-party content says.
+
+00:00:52.220 --> 00:00:57.201
+The research showed that bringing outside documents into a model makes this trust boundary important.

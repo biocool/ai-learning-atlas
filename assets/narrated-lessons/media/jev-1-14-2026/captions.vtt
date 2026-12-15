@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.295
+A reader may want to sort a photographed catalogue card into one of a few groups.
+
+00:00:10.220 --> 00:00:16.431
+TypeSafe announced version one point fourteen along with experimental image inputs and an opt-in longer context.
+
+00:00:20.220 --> 00:00:26.814
+The input can be a picture. A small allowed response still takes the form of one of the choices the application defines.
+
+00:00:30.220 --> 00:00:35.491
+You can test the same question on the text and an image to find out whether the image changes performance.
+
+00:00:40.220 --> 00:00:46.814
+The company said it intentionally limited context in production. You still need to measure behavior on your own longer inputs.
+
+00:00:52.220 --> 00:00:57.746
+The useful distinction is between an added capability and evidence that it works reliably in your application.

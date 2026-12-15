@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.143
+MYCIN was a research system that used rules and could explain how it reached a suggestion.
+
+00:00:10.220 --> 00:00:14.551
+Take a harmless toy example. A library has a request for a book that is available.
+
+00:00:20.220 --> 00:00:25.688
+A rule says: if the book is available and someone requests it, flag it for staff review.
+
+00:00:30.220 --> 00:00:35.282
+The rule fires because both facts match. The output is a suggestion, not an action.
+
+00:00:40.220 --> 00:00:45.839
+If we change availability to no, that rule no longer fires. The explanation tells us why.
+
+00:00:52.220 --> 00:00:58.315
+MYCIN made this idea concrete in expert systems. This toy example does not represent medical advice.
