@@ -1,19 +1,19 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:04.725
-A mixture of experts has multiple learned subnetworks available to process an input.
+00:00:00.220 --> 00:00:08.289
+A network reads an input and passes its internal numbers from layer to layer. When a dense layer grows, every input normally uses the whole layer.
 
-00:00:07.220 --> 00:00:11.934
-For this token, the routing network chooses the two experts with the highest scores.
+00:00:12.220 --> 00:00:21.601
+Replace one dense block with four expert networks and a small router. The router learns which experts to run for each input. Their combined result goes to the next layer.
 
-00:00:14.220 --> 00:00:19.212
-The sparse decision saves computation because one branch does not process this token.
+00:00:27.220 --> 00:00:34.975
+Imagine four support teams. For a duplicate charge, the desk calls billing and account support. Shipping and returns keep working on other tickets.
 
-00:00:21.220 --> 00:00:26.189
-The two chosen experts return values, which the router combines with illustrative weights.
+00:00:41.220 --> 00:00:50.032
+For one output coordinate, A returns eight and C returns four. The router weights them at three quarters and one quarter. That makes six plus one, or seven.
 
-00:00:28.220 --> 00:00:31.889
-Three is the mixed output from the two experts that actually ran.
+00:00:56.220 --> 00:01:05.531
+Think of bat in a cave, versus bat in baseball. The surrounding words can change the internal vector. Here, the second route switches from A to B, and keeps C.
 
-00:00:40.220 --> 00:00:45.201
-Sparse routing can grow model capacity, but uneven expert traffic can slow the system.
+00:01:11.220 --> 00:01:23.503
+Experts are learned, not assigned topics by hand. In twenty seventeen, Noam Shazeer and colleagues at Google showed this idea for language modeling and translation. Two of four is our example, not a speed guarantee.
