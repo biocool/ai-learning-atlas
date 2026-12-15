@@ -1,19 +1,19 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:04.748
-Training a new task may pull weights away from values that mattered for the old task.
+00:00:00.220 --> 00:00:08.312
+A digit reader learns to read handwritten numbers on scanned paper forms. This is task A. It can tell which number is in the highlighted box.
 
-00:00:07.220 --> 00:00:11.481
-Suppose the old task relies heavily on weight A and much less on weight B.
+00:00:11.220 --> 00:00:19.591
+Now train the same model only on phone photos. It may improve on the photos as its old form-reading skill gets worse. That is catastrophic forgetting.
 
-00:00:14.220 --> 00:00:19.514
-Move each weight by point two. Their squared movements are equal, point zero four.
+00:00:24.220 --> 00:00:35.725
+Think of weights as adjustable knobs inside the model. Imagine the original settings are point six and point three. E W C stores both settings, and estimates how important each one was for reading forms.
 
-00:00:21.220 --> 00:00:26.793
-The movement costs nine times more for A. That encourages the model to preserve important weights.
+00:00:38.220 --> 00:00:48.112
+Suppose the new training wants to move both weights by point two. Square the moves and both are point zero four. Weight A multiplies that cost by nine, while B multiplies it by one.
 
-00:00:28.220 --> 00:00:33.177
-The model can still move A if necessary, but the new task has to justify the extra cost.
+00:00:52.220 --> 00:01:02.437
+E W C adds those costs to the new task's training loss. The model can still move A if the new task benefits enough. Test both forms and photos to see what was retained.
 
-00:00:40.220 --> 00:00:45.444
-Check the old task and the new one. The penalty is useful only if the result works for both.
+00:01:06.220 --> 00:01:16.518
+Transfer learning reuses the old model to get a head start on photos. E W C tries to retain the original form skill. Distillation trains a student to learn from a teacher's outputs.
