@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:07.174
+Imagine a team that wants summaries, search and question answering. One approach is to build and train a different model for each task.
+
+00:00:10.220 --> 00:00:18.196
+Another approach is to train one model on broad data, then adapt it for different tasks. The report called models used this way foundation models.
+
+00:00:20.220 --> 00:00:29.659
+Our toy team uses one starting model for three jobs. The summary tool condenses a document, the search tool finds it, and the question tool pulls out a relevant answer.
+
+00:00:30.220 --> 00:00:39.148
+Say the base model performs poorly on rare technical terms. All three adaptations might inherit that weakness. You would want to test each use rather than assume it's fixed.
+
+00:00:40.220 --> 00:00:49.241
+A common base can save duplicated effort, but it can also make mistakes more correlated. A good result in one application doesn't prove the others are reliable.
+
+00:00:52.220 --> 00:00:59.720
+The Stanford report gave a name to this pattern and mapped its opportunities and risks. It did not claim that every broad model was reliable.

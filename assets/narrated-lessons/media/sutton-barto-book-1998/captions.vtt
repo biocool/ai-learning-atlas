@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:07.581
+Imagine a two-step game. One path gives a point right away, and the other gives nothing until the second step. Which path is better?
+
+00:00:10.220 --> 00:00:16.269
+The short path pays one point on the first step and zero on the second. So following it gets you one point in total.
+
+00:00:20.220 --> 00:00:27.825
+The long path pays nothing at first. Then you get three points at the end. If we count later points fully, this path pays more overall.
+
+00:00:30.220 --> 00:00:38.103
+The decision should compare the whole sequence, not just the reward from the next move. The total reward over the sequence is a simple example of return.
+
+00:00:40.220 --> 00:00:49.009
+An agent can try paths, observe what happens, and update how good it expects a choice to be. It need not be shown the correct choice ahead of time.
+
+00:00:52.220 --> 00:01:00.858
+Richard Sutton and Andrew Barto's nineteen ninety-eight book brought key ideas in reinforcement learning together in a form that students and researchers could use.

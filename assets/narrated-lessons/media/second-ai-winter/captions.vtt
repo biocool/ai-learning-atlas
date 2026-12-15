@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:08.939
+Expert systems were commercially exciting in the nineteen eighties. But showing a rule-based program once was not the same as running and updating it year after year.
+
+00:00:10.220 --> 00:00:18.579
+Imagine a stockroom assistant set to reorder at six units. When a supplier changes its delivery schedule, someone has to check and change that rule.
+
+00:00:20.220 --> 00:00:28.835
+Scale that up to hundreds of rules. A change can affect another rule, and specialists have to keep testing the result. The maintenance cost is part of the system.
+
+00:00:30.220 --> 00:00:39.682
+Suppose the program saves eight units of cost per year but takes twelve to maintain. These are made-up numbers. They show why a useful system might still lose its budget.
+
+00:00:40.220 --> 00:00:49.612
+A contemporary report described company losses, staff cuts and trouble for specialized Lisp workstations. It was a broader business reversal, not the end of all research.
+
+00:00:52.220 --> 00:01:01.763
+The second AI winter illustrates why expectations and sustained value matter. A successful demonstration does not tell you whether a system can justify ongoing costs.

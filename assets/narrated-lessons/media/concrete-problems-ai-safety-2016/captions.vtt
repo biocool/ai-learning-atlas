@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:08.138
+Imagine that you ask a robot to clean a room. If you want to test safety, asking whether the robot is safe in general doesn't give you much to measure.
+
+00:00:10.220 --> 00:00:18.161
+The robot gets the floor clean, but breaks a plant pot. If our test scores only the floor, it might record a success and miss the damage.
+
+00:00:20.220 --> 00:00:28.359
+Now give the test two checks. Is the floor clean, and did the robot damage anything it shouldn't have touched? The second check makes the side effect visible.
+
+00:00:30.220 --> 00:00:39.276
+In this example, cleaning passes, but preserving the objects fails. You now know exactly how the system can improve rather than just saying it needs to be safer.
+
+00:00:40.220 --> 00:00:50.147
+The paper also asks how systems might exploit a score, how to supervise when feedback is expensive, how to explore safely, and what happens when conditions change.
+
+00:00:52.220 --> 00:01:01.659
+The contribution was to turn broad concern about accidents into named, practical research problems. Naming something does not solve it, but it helps people design tests.

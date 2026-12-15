@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:08.103
+Imagine finding the lawn wet in the morning. It might have rained, or a sprinkler might have run. How do you reason when a single observation fits both?
+
+00:00:10.220 --> 00:00:19.740
+In a Bayesian network for this toy example, we draw arrows from rain and from the sprinkler into wet grass. The arrows tell us what conditional probabilities to specify.
+
+00:00:20.220 --> 00:00:29.810
+Suppose we look at a hundred wet-lawn cases in an imaginary record. Thirty are rain only and seventy sprinkler only. We simplify by ruling out other causes and both together.
+
+00:00:30.220 --> 00:00:39.160
+Now we find out that the sprinkler was off. In this simplified data set, the seventy sprinkler-only cases no longer fit. The thirty rain-only cases still do.
+
+00:00:40.220 --> 00:00:49.345
+In real life, a leaking hose or both sources together could matter. You cannot infer a causal story from one observation alone, and your assumptions can be wrong.
+
+00:00:52.220 --> 00:00:59.418
+Judea Pearl's nineteen eighty-eight book organized tools for representing dependencies and updating beliefs when evidence changes.
