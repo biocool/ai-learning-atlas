@@ -1,19 +1,22 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:05.526
+00:00:00.220 --> 00:00:05.352
 A new tree does not predict the full price. It learns what to add to the prediction so far.
 
-00:00:08.220 --> 00:00:13.886
+00:00:08.220 --> 00:00:13.363
 Two old houses cost four ninety and five ten. Two new ones cost five ninety and six ten.
 
-00:00:18.220 --> 00:00:24.664
-For each row, subtract the current guess from the actual price. Those four differences become the new targets.
+00:00:18.220 --> 00:00:25.290
+Subtract the current prediction, from all the trees so far, from the actual price. Those four differences are the new targets.
 
-00:00:28.220 --> 00:00:34.803
+00:00:28.220 --> 00:00:35.163
 The old houses need downward corrections, the new houses upward ones. Each leaf takes the mean of its two targets.
 
-00:00:40.220 --> 00:00:46.153
+00:00:40.220 --> 00:00:46.234
 A learning rate of point two applies one fifth. Subtract ten for old houses and add ten for new ones.
 
-00:00:54.220 --> 00:01:02.440
-One tree gives a prediction. AdaBoost reweights hard examples. XGBoost adds corrections and can score fewer split boundaries using bins.
+00:00:54.220 --> 00:01:00.942
+One tree gives a prediction. AdaBoost reweights hard examples. X G Boost adds each tree's numeric correction.
+
+00:01:05.220 --> 00:01:18.711
+Same four houses. Now try splitting on size. Exact search can score three cuts between the four sizes. With two bins, it scores just one boundary. All four houses still contribute. Fewer split scores is what saves work.

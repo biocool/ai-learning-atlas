@@ -1,19 +1,19 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:04.980
-Layer normalization computes statistics across selected features within one example.
+00:00:00.220 --> 00:00:09.311
+Imagine a neural network that decides whether an email is spam. The input is a message that says, claim a free prize. The network has not made a decision yet.
 
-00:00:07.220 --> 00:00:11.701
-The three activations average three, so subtract three from each entry.
+00:00:11.220 --> 00:00:23.457
+The first hidden layer reads the email and produces three numbers: one, three, and five. Together they form the hidden vector, the network’s internal description of this one email. Next comes layer normalization.
 
-00:00:14.220 --> 00:00:18.202
-Average the squared deviations and use their square root to measure the spread.
+00:00:24.220 --> 00:00:35.714
+Zoom in on that vector. Layer norm computes the mean of the three features, which is three. Subtract three from each number. You get minus two, zero, and plus two. That moves the average to zero.
 
-00:00:21.220 --> 00:00:25.910
-Dividing the centered values by that spread puts this vector on a common scale.
+00:00:37.220 --> 00:00:49.712
+Now divide each centered number by the spread of those values, called the standard deviation. Here it is about one point six three. The three results are about minus one point two two, zero, and plus one point two two.
 
-00:00:28.220 --> 00:00:33.282
-Learned scale and shift parameters can restore useful flexibility after the normalization.
+00:00:51.220 --> 00:01:05.616
+Ten, thirty, and fifty are exactly ten times the original numbers, so their normalized pattern is the same. But replace fifty with eighty and the last feature pulls further away. Now even the middle feature ends up below the mean. The two patterns are not the same.
 
-00:00:40.220 --> 00:00:44.632
-The mean belongs to this example, rather than being estimated from its batch.
+00:01:07.220 --> 00:01:17.448
+The next layer receives the adjusted numbers and uses them on the way to the spam score. This gives it a more consistent scale to work with. Layer norm does not decide whether the message is spam.

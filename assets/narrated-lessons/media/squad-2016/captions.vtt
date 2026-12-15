@@ -1,19 +1,19 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:04.249
-SQuAD gives a passage and asks the model to find an answer within it.
+00:00:00.220 --> 00:00:07.290
+Imagine an open-book test. Read these two sentences. The cook chopped tomatoes. Then she added basil to the sauce.
 
-00:00:07.220 --> 00:00:10.982
-For this original benchmark, the model points to words from the passage.
+00:00:10.220 --> 00:00:17.871
+Now ask, which herb did she add? The model gets the same passage you just saw. It should look there, not guess from memory.
 
-00:00:14.220 --> 00:00:18.086
-A span can be one word long when the start and end positions match.
+00:00:20.220 --> 00:00:27.801
+There it is: basil. The model points to the word in the passage. Sometimes the answer spans several words. Here one word is enough.
 
-00:00:21.220 --> 00:00:25.678
-The exact match metric rejects the second answer because it has an extra word.
+00:00:31.220 --> 00:00:40.856
+Give two models this same question. One picks basil and earns a point. One picks tomatoes and misses it. Repeat across the same test questions to compare them fairly.
 
-00:00:28.220 --> 00:00:33.259
-Token overlap gives partial credit because the second answer still contains basil.
+00:00:43.220 --> 00:00:53.112
+How much basil did she add? The text never says. Version two adds questions like this. Picking the word basil is not enough. The model should say the passage doesn't answer.
 
-00:00:40.220 --> 00:00:45.514
-SQuAD tests reading comprehension in passages, not reliability on every real question.
+00:00:55.220 --> 00:01:04.508
+Squad is the Stanford Question Answering Dataset. Its contribution was a shared reading test, not a new model. Version two also tests when not to answer.

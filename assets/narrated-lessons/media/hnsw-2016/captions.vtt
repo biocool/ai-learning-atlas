@@ -1,19 +1,19 @@
 WEBVTT
 
-00:00:00.250 --> 00:00:08.005
+00:00:00.250 --> 00:00:08.029
 How do you find a nearby item without comparing every stored point? H N S W builds a graph with three kinds of levels in this illustration.
 
-00:00:10.250 --> 00:00:18.632
+00:00:10.250 --> 00:00:18.458
 The incoming query is outside the graph. Start at the index's entry point, A, on the sparsest top level. Its distance to the query is nine.
 
-00:00:20.250 --> 00:00:27.959
+00:00:20.250 --> 00:00:27.936
 Follow the connection from A to B. B is only five units from the query. That number measures distance to the query, not the length of the edge.
 
-00:00:30.250 --> 00:00:37.680
-Drop to the copy of B on the next level, then to its copy on the dense base. Dashed vertical lines connect the same item across levels.
+00:00:30.250 --> 00:00:38.702
+Drop to the same B on level one. Its neighbor D is seven units away. B is closer at five, so search continues at B on level zero.
 
-00:00:40.250 --> 00:00:47.878
+00:00:40.250 --> 00:00:48.180
 At the base, B links to C. C is two units away. Each node keeps only selected neighbors, not connections to everybody.
 
-00:00:50.250 --> 00:00:58.888
+00:00:50.250 --> 00:00:58.737
 C is the best point we visited. An unvisited point might still be closer. The tradeoff is fewer comparisons, in exchange for an approximate answer.
