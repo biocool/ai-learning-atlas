@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.935
+A t-SNE plot is mainly a map of which points have similar neighbors.
+
+00:00:07.220 --> 00:00:10.413
+Say A and B are neighbors in the data, and so are C and D.
+
+00:00:14.220 --> 00:00:19.247
+A map may look neat but place A next to C. That misses the original local relationship.
+
+00:00:21.220 --> 00:00:25.655
+Move the known pairs together. We now preserve the neighborhood we wanted to see.
+
+00:00:28.220 --> 00:00:33.119
+We might redraw the gap between the groups. That does not prove how far apart they really are.
+
+00:00:40.220 --> 00:00:45.085
+Use the visualization to find a clue, then check it against the original features.

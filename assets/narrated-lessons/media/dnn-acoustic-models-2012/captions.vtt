@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.481
+Speech recognition starts with evidence in the audio, not a finished word.
+
+00:00:07.220 --> 00:00:11.841
+Represent nearby slices of sound as numbers and give a short context to the network.
+
+00:00:14.220 --> 00:00:18.167
+On one frame, the network favors sound A over sound B by four to one.
+
+00:00:21.220 --> 00:00:26.108
+On the following frame, the preference changes. Sound B now gets the higher score.
+
+00:00:28.220 --> 00:00:33.955
+A decoder uses scores across time, along with constraints on how sounds and words fit together.
+
+00:00:40.220 --> 00:00:44.957
+The shift was to stronger acoustic scoring inside a broader speech recognition system.

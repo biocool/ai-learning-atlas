@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.818
+Neural translation encodes the source sentence and then generates a target sequence.
+
+00:00:07.220 --> 00:00:11.852
+The encoder builds context-aware numeric representations of good and morning.
+
+00:00:14.220 --> 00:00:19.236
+The decoder starts the Spanish translation with Buenos while using evidence from the source.
+
+00:00:21.220 --> 00:00:25.957
+To choose días, the decoder can use both the source and the words already generated.
+
+00:00:28.220 --> 00:00:34.722
+Continue until the model ends the sequence. A good translation is not a list of independent word substitutions.
+
+00:00:40.220 --> 00:00:44.701
+The system showed this neural approach could work at production scale before the Transformer.

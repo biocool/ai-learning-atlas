@@ -6,3 +6,7 @@
 .nm-box video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#3b0764;border-radius:.6rem}
 .nm-box details{margin-top:.65rem;font-size:.9rem}
 .nm-box summary{cursor:pointer}.nm-box a{color:#60287b}
+
+.nm-actions{display:flex;flex-wrap:wrap;gap:.4rem}
+.nm-actions [hidden],.nm-captions[hidden]{display:none}
+.nm-captions{box-sizing:border-box;margin-top:.45rem;min-height:2.9rem;border-radius:.45rem;background:#291735;color:#fffdf9;padding:.55rem .75rem;font-size:.92rem;line-height:1.35;white-space:pre-line;overflow-wrap:anywhere}

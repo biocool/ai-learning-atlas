@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.748
+Training a new task may pull weights away from values that mattered for the old task.
+
+00:00:07.220 --> 00:00:11.481
+Suppose the old task relies heavily on weight A and much less on weight B.
+
+00:00:14.220 --> 00:00:19.514
+Move each weight by point two. Their squared movements are equal, point zero four.
+
+00:00:21.220 --> 00:00:26.793
+The movement costs nine times more for A. That encourages the model to preserve important weights.
+
+00:00:28.220 --> 00:00:33.177
+The model can still move A if necessary, but the new task has to justify the extra cost.
+
+00:00:40.220 --> 00:00:45.444
+Check the old task and the new one. The penalty is useful only if the result works for both.

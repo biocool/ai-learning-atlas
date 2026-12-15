@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.645
+A deep belief network can start training one layer at a time.
+
+00:00:07.220 --> 00:00:11.725
+The first layer learns from observed data without needing class labels for these inputs.
+
+00:00:14.220 --> 00:00:18.678
+Imagine sixteen pixels producing four feature values in the first layer.
+
+00:00:21.220 --> 00:00:26.688
+Use those four values as training data for the next layer, which can represent patterns among them.
+
+00:00:28.220 --> 00:00:31.784
+Stack the two layers. Training can then refine the combined model.
+
+00:00:40.220 --> 00:00:45.363
+Layerwise pretraining was one historical way to initialize a deep network before refining it.

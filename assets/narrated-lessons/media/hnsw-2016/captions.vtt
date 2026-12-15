@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.967
+Imagine a network of similar items. Hierarchical search uses broad connections before local ones.
+
+00:00:07.220 --> 00:00:12.108
+Start at an upper-layer node nine units away. Its neighbor is closer, at five.
+
+00:00:14.220 --> 00:00:18.539
+Move to the closer node. Its links bring the search into a more promising region.
+
+00:00:21.220 --> 00:00:25.469
+Descend from that region to a layer with more local links and find a closer candidate.
+
+00:00:28.220 --> 00:00:33.015
+Return the best candidate found. A different unvisited point could still be closer.
+
+00:00:40.220 --> 00:00:45.050
+The layers help trade search effort for recall. Check both using the queries you expect.

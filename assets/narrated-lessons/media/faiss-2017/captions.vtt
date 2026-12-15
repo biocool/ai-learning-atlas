@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.690
+A vector search finds stored items near a query in a numerical representation.
+
+00:00:07.220 --> 00:00:11.899
+Our query is the origin. Compare three candidate points with squared distance.
+
+00:00:14.220 --> 00:00:17.924
+Point A has squared distance two. Point B has squared distance four.
+
+00:00:21.220 --> 00:00:25.701
+The third candidate scores nine. Sorting from smallest to largest puts A first.
+
+00:00:28.220 --> 00:00:33.479
+With a large collection, an index can avoid examining every vector, but may miss a close one.
+
+00:00:40.220 --> 00:00:45.340
+Use exact search as a baseline, then measure what speed and recall the index delivers.

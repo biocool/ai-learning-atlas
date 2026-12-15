@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.237
+A model can keep running even when the meaning of one of its inputs changes.
+
+00:00:07.220 --> 00:00:11.957
+The model expects dollars. A value of twenty-four should mean twenty-four dollars.
+
+00:00:14.220 --> 00:00:19.421
+The source now sends cents. The same twenty-four dollar price is transmitted as twenty-four hundred.
+
+00:00:21.220 --> 00:00:26.816
+The model treats the number as dollars. Its input jumps one hundredfold without a visible crash.
+
+00:00:28.220 --> 00:00:33.781
+Record the units at the interface. Add checks so a change cannot quietly alter model behavior.
+
+00:00:40.220 --> 00:00:45.503
+The risk is not just the model code. It is the system of producers and consumers around it.

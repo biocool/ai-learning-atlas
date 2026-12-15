@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.760
+One average score can hide large differences in how a system performs across groups.
+
+00:00:07.220 --> 00:00:10.448
+In the larger group, eighty-seven out of ninety outputs are correct.
+
+00:00:14.220 --> 00:00:17.575
+In the smaller group, only five out of ten outputs are correct.
+
+00:00:21.220 --> 00:00:26.561
+Combine the groups and you get ninety-two percent overall, masking the smaller group’s fifty percent.
+
+00:00:28.220 --> 00:00:32.446
+Report the accuracy and sample size of each group, not just the aggregate.
+
+00:00:40.220 --> 00:00:46.814
+Gender Shades audited commercial gender classification. Its lesson is to look for unequal error, not assume all face tasks are identical.

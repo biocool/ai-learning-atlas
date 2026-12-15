@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.761
+If labels are expensive, ask which example to label next.
+
+00:00:07.220 --> 00:00:13.048
+Suppose the model gives three probabilities: point nine eight, point five one, and point zero eight.
+
+00:00:14.220 --> 00:00:18.783
+Example B is near half. The model is more unsure about B than the others.
+
+00:00:21.220 --> 00:00:26.352
+Spend one unit of labeling time on B. A reliable reviewer supplies its real label.
+
+00:00:28.220 --> 00:00:33.700
+Add the answer to the training set. Refit, then inspect which remaining example is informative.
+
+00:00:40.220 --> 00:00:45.653
+A model can be unsure for bad reasons. An outlier may teach little about common cases.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.910
+A consistent interface lets you change models without rebuilding the whole workflow.
+
+00:00:07.220 --> 00:00:11.818
+Train on two labeled rows. Keep a different row aside so it can test the result.
+
+00:00:14.220 --> 00:00:18.818
+Our constant predictor fits the training mean. Two plus four over two gives three.
+
+00:00:21.220 --> 00:00:26.259
+Next, predict on the held-out input. The model returns three without seeing the answer.
+
+00:00:28.220 --> 00:00:33.061
+Now compare the prediction with the real held-out answer. The absolute error is four.
+
+00:00:40.220 --> 00:00:44.771
+Preprocessing must also be learned from training data only, before evaluation.

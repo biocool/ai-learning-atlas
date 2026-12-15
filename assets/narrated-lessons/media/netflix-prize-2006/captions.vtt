@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.283
+The Netflix Prize asked teams to predict ratings they had not been shown.
+
+00:00:07.220 --> 00:00:11.005
+The first prediction is one star high. The second is two stars low.
+
+00:00:14.220 --> 00:00:17.854
+Square both errors. The larger miss contributes four rather than one.
+
+00:00:21.220 --> 00:00:25.968
+The squared errors sum to five. Divide by two ratings to get two point five.
+
+00:00:28.220 --> 00:00:31.947
+Take the square root. The result is about one point five eight stars.
+
+00:00:40.220 --> 00:00:44.957
+A model can score better on ratings without proving that the user experience improved.

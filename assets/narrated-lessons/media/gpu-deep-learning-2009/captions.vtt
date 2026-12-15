@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.398
+A graphics processor can speed up deep learning by doing many similar calculations in parallel.
+
+00:00:07.220 --> 00:00:12.224
+This input row is two and three. Two different weight columns produce two output cells.
+
+00:00:14.220 --> 00:00:18.016
+For the first cell, two times one plus three times four gives fourteen.
+
+00:00:21.220 --> 00:00:25.492
+For the second cell, two times five plus three times two gives sixteen.
+
+00:00:28.220 --> 00:00:32.887
+Both workers can start together. They do the same math, but neither waits for the other.
+
+00:00:40.220 --> 00:00:45.514
+Real speed depends on the amount of work, memory traffic, and how the computation is organized.

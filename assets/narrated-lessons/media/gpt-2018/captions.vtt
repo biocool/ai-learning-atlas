@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.050
+First learn from ordinary text. Then adapt the same model using task examples.
+
+00:00:07.220 --> 00:00:12.085
+The next word is already in the text. That gives the model a target during pretraining.
+
+00:00:14.220 --> 00:00:17.924
+Keep the pretrained weights instead of starting the task from an empty model.
+
+00:00:21.220 --> 00:00:26.967
+For a sentiment task, show an example review and its label, then train for that new objective.
+
+00:00:28.220 --> 00:00:33.630
+Both training stages change weights. Simply running the resulting model is not another round of training.
+
+00:00:40.220 --> 00:00:45.967
+A shared pretrained starting point can support multiple tasks once the model is adapted for each.
