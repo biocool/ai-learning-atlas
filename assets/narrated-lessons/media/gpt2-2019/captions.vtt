@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.143
+GPT-2 used a single training objective: predict the next token in text.
+
+00:00:08.220 --> 00:00:13.665
+Text on the web can include useful patterns, such as an English word alongside its translation.
+
+00:00:16.220 --> 00:00:20.609
+Give a similar prefix for blue. The model sees the format as part of the text.
+
+00:00:24.220 --> 00:00:30.385
+The model can continue with bleu. It is using the learned language pattern, not calling a translation service.
+
+00:00:32.220 --> 00:00:36.713
+The prompt supplies information for this response. It does not retrain the model.
+
+00:00:43.220 --> 00:00:48.236
+One good continuation is a demonstration. A separate test is needed to measure reliability.

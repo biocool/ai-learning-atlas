@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.910
+ChatGPT made it natural to build on an earlier answer through follow-up messages.
+
+00:00:08.220 --> 00:00:12.121
+Ask for a meeting note. The assistant gives you a draft to react to.
+
+00:00:16.220 --> 00:00:20.864
+Now ask for three bullets. The conversation gives context for what should be shortened.
+
+00:00:24.220 --> 00:00:28.643
+The model can rewrite the note in a compact form without starting the discussion from scratch.
+
+00:00:32.220 --> 00:00:37.131
+Even a smooth conversation can produce a confident error. Verify important claims.
+
+00:00:43.220 --> 00:00:48.015
+The change was not just a longer prompt. It was the ability to iterate in a conversation.

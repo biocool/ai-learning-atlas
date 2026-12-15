@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.851
+A model alone is not the full workflow. The tokenizer and output mapping are also required.
+
+00:00:08.220 --> 00:00:12.620
+The tokenizer splits the input into units the model was trained to recognize.
+
+00:00:16.220 --> 00:00:20.864
+Look up each token in the matching vocabulary. The model reads the resulting token IDs.
+
+00:00:24.220 --> 00:00:28.527
+Call the model on those IDs, then interpret its outputs for the task at hand.
+
+00:00:32.220 --> 00:00:37.340
+A token number does not have a universal meaning. Use the tokenizer expected by the model.
+
+00:00:43.220 --> 00:00:47.899
+A consistent interface helps load and compare models while keeping these parts together.

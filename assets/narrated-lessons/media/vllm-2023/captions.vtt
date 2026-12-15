@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.770
+Many active requests need memory for attention. They can finish and grow at different times.
+
+00:00:08.220 --> 00:00:13.340
+The key and value cache stores information from earlier tokens so decoding can reuse it.
+
+00:00:16.220 --> 00:00:21.444
+A request uses three slots, but reserving eight in advance leaves five idle slots.
+
+00:00:24.220 --> 00:00:29.909
+With blocks of two, three tokens require two blocks. Four slots are reserved rather than eight.
+
+00:00:32.220 --> 00:00:37.096
+The blocks do not need to sit side by side. The system keeps track of their logical order.
+
+00:00:43.220 --> 00:00:50.499
+Measure memory, speed, and latency under realistic request lengths and concurrency. One metric alone is not enough.

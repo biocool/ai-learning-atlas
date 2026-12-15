@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.910
+A scaling law summarizes how model loss changes as you vary available resources.
+
+00:00:08.220 --> 00:00:13.073
+Measure prediction loss on held-out text so comparisons all use the same target.
+
+00:00:16.220 --> 00:00:20.748
+Our example losses fall from two point four to two point two, then two point one.
+
+00:00:24.220 --> 00:00:29.619
+The improvements are different. A smooth trend does not mean every increment buys the same gain.
+
+00:00:32.220 --> 00:00:38.048
+A larger model can still be limited by training data or compute. Measure which resource is constraining it.
+
+00:00:43.220 --> 00:00:47.574
+A trend is useful for planning, but it is not a guarantee outside the measured range.

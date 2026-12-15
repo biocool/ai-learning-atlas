@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.793
+T5 puts different language tasks into the same shape: input text in, output text out.
+
+00:00:08.220 --> 00:00:13.932
+For translation, use a translation prefix and the source text. The target is another piece of text.
+
+00:00:16.220 --> 00:00:21.967
+For sentiment, use a classification prefix. The model produces the word positive as its answer.
+
+00:00:24.220 --> 00:00:29.584
+Both tasks can use the same input and output mechanism despite asking for different things.
+
+00:00:32.220 --> 00:00:37.003
+The researchers used the shared format to compare transfer learning choices across tasks.
+
+00:00:43.220 --> 00:00:48.723
+Translation and classification still need different evaluations, even if their outputs are both text.

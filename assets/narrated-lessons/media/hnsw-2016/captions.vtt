@@ -1,19 +1,19 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:05.967
-Imagine a network of similar items. Hierarchical search uses broad connections before local ones.
+00:00:00.250 --> 00:00:08.005
+How do you find a nearby item without comparing every stored point? H N S W builds a graph with three kinds of levels in this illustration.
 
-00:00:07.220 --> 00:00:12.108
-Start at an upper-layer node nine units away. Its neighbor is closer, at five.
+00:00:10.250 --> 00:00:18.632
+The incoming query is outside the graph. Start at the index's entry point, A, on the sparsest top level. Its distance to the query is nine.
 
-00:00:14.220 --> 00:00:18.539
-Move to the closer node. Its links bring the search into a more promising region.
+00:00:20.250 --> 00:00:27.959
+Follow the connection from A to B. B is only five units from the query. That number measures distance to the query, not the length of the edge.
 
-00:00:21.220 --> 00:00:25.469
-Descend from that region to a layer with more local links and find a closer candidate.
+00:00:30.250 --> 00:00:37.680
+Drop to the copy of B on the next level, then to its copy on the dense base. Dashed vertical lines connect the same item across levels.
 
-00:00:28.220 --> 00:00:33.015
-Return the best candidate found. A different unvisited point could still be closer.
+00:00:40.250 --> 00:00:47.878
+At the base, B links to C. C is two units away. Each node keeps only selected neighbors, not connections to everybody.
 
-00:00:40.220 --> 00:00:45.050
-The layers help trade search effort for recall. Check both using the queries you expect.
+00:00:50.250 --> 00:00:58.888
+C is the best point we visited. An unvisited point might still be closer. The tradeoff is fewer comparisons, in exchange for an approximate answer.

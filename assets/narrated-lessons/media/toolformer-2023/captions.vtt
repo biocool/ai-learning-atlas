@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.365
+Toolformer studies how a language model can learn when a tool result is useful.
+
+00:00:08.220 --> 00:00:13.259
+A calculator has a reliable answer to seventeen times six. The model does not have to guess.
+
+00:00:16.220 --> 00:00:21.479
+In training preparation, try an example call. The returned answer is one hundred and two.
+
+00:00:24.220 --> 00:00:28.957
+Compare whether the call helps predict what comes next. Keep examples where it does help.
+
+00:00:32.220 --> 00:00:37.386
+Train on text enriched with those useful calls. The model learns patterns for using the tools.
+
+00:00:43.220 --> 00:00:48.897
+At use time, it still matters whether the tool is appropriate and whether the result answers the question.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.516
+Direct preference optimization uses pairs of answers with a recorded preference.
+
+00:00:08.220 --> 00:00:12.678
+For the same prompt, compare two possible answers rather than two unrelated tasks.
+
+00:00:16.220 --> 00:00:20.968
+The answer with the hours is preferred over the greeting because it addresses the request.
+
+00:00:24.220 --> 00:00:28.876
+Train on the relationship between the two answers. A reference model anchors the comparison.
+
+00:00:32.220 --> 00:00:37.143
+This recipe uses the preferences directly instead of fitting a separate reward predictor first.
+
+00:00:43.220 --> 00:00:49.478
+What reviewers prefer is useful training evidence. Still check truthfulness and other outcomes independently.

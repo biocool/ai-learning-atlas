@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.551
+The NIST framework gives teams a structure for discussing and handling AI risk.
+
+00:00:08.220 --> 00:00:12.376
+Name an owner. Decide what the system can do and when a human takes over.
+
+00:00:16.220 --> 00:00:21.201
+Map the use case. A wrongly routed urgent ticket may not reach the right team in time.
+
+00:00:24.220 --> 00:00:28.934
+Measure the errors that matter. Count how often urgent tickets are routed as normal.
+
+00:00:32.220 --> 00:00:37.247
+If that error is too frequent, add review for uncertain cases and check whether it helps.
+
+00:00:43.220 --> 00:00:48.909
+Revisit the choice as data, users, and conditions change. The framework is not a certification.

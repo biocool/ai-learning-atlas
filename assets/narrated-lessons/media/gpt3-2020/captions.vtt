@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.620
+Few-shot prompting gives a trained model a handful of examples in the same request.
+
+00:00:08.220 --> 00:00:12.980
+Put two labeled examples in the prompt. They show both the categories and the answer format.
+
+00:00:16.220 --> 00:00:22.211
+Now include dog with an empty answer slot. The examples suggest which type of answer belongs there.
+
+00:00:24.220 --> 00:00:28.516
+The response can be animal. The model followed the pattern provided in the context.
+
+00:00:32.220 --> 00:00:35.691
+The examples affect this prediction without updating model weights.
+
+00:00:43.220 --> 00:00:47.841
+Compare the same task with no examples, one example, and several examples.

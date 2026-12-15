@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.712
+A base model predicts text. Instruction training aims to make its answers better follow requests.
+
+00:00:08.220 --> 00:00:12.562
+First, train on examples of reasonable responses to instructions.
+
+00:00:16.220 --> 00:00:21.386
+Next, show two answers to the same request. A reviewer says which one is better.
+
+00:00:24.220 --> 00:00:30.025
+Use those comparisons to train a reward model. It predicts preferences, not objective truth.
+
+00:00:32.220 --> 00:00:37.386
+Further training uses the reward signal to encourage responses people are more likely to prefer.
+
+00:00:43.220 --> 00:00:49.246
+Check new requests with human evaluation. A response can follow directions and still contain a false claim.

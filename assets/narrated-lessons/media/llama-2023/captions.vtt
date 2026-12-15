@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.562
+LLaMA was introduced as a family of base models trained to predict text.
+
+00:00:08.220 --> 00:00:12.864
+Parameter count measures the model's size. Training tokens count the text it sees.
+
+00:00:16.220 --> 00:00:20.992
+A smaller model may see more training text than a larger one. Size and data are distinct.
+
+00:00:24.220 --> 00:00:29.131
+Compare both models on the same task. Consider the costs of training and running them separately.
+
+00:00:32.220 --> 00:00:37.143
+Published research and model access are separate. Check the license for your intended use.
+
+00:00:43.220 --> 00:00:49.315
+Later models changed capabilities and release terms. This card describes the original LLaMA family.

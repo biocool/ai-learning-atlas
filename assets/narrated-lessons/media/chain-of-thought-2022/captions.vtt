@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.353
+A prompt can demonstrate an answer with short, checkable arithmetic steps.
+
+00:00:08.220 --> 00:00:11.517
+Two groups of three make six. Add one more to get seven.
+
+00:00:16.220 --> 00:00:20.760
+Now try three groups of four and two extra items. The same pattern can apply.
+
+00:00:24.220 --> 00:00:28.481
+Check the multiplication first, then the addition. The answer is fourteen.
+
+00:00:32.220 --> 00:00:37.851
+A clear-looking explanation can hide an error. Verify the actual operations or answer independently.
+
+00:00:43.220 --> 00:00:49.977
+The result concerns performance on tested tasks, not whether a generated explanation matches internal computation.

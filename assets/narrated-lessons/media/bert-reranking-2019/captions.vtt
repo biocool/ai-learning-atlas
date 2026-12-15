@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.945
+Fast retrieval finds candidates. A reranker then judges the best few more carefully.
+
+00:00:08.220 --> 00:00:13.491
+Ask whether the library opens Sunday. Two candidate passages both mention the library.
+
+00:00:16.220 --> 00:00:21.398
+Fast retrieval might put general library information first and the actual schedule second.
+
+00:00:24.220 --> 00:00:29.096
+Read each candidate with the question. This time the Sunday schedule receives the higher score.
+
+00:00:32.220 --> 00:00:37.340
+Move the Sunday schedule to the top. The shortlist stays the same, but its order changes.
+
+00:00:43.220 --> 00:00:47.841
+If the first stage missed the answer entirely, the reranker cannot bring it back.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.096
+Reflexion explores using feedback from an attempt to write a short note for a later attempt.
+
+00:00:08.220 --> 00:00:13.027
+Imagine packing a box. The item and a mailing label both belong inside the checklist.
+
+00:00:16.220 --> 00:00:21.027
+The first pass packed the item but missed the label. Feedback identifies the omission.
+
+00:00:24.220 --> 00:00:27.866
+Save a short reminder to check the label before marking the task done.
+
+00:00:32.220 --> 00:00:36.539
+On the next attempt, the model sees the note and checks that the label is present.
+
+00:00:43.220 --> 00:00:48.015
+The loop depends on the feedback. A bad assessment can make the next attempt worse.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.027
+Instruction tuning trains a model on many tasks described in ordinary instructions.
+
+00:00:08.220 --> 00:00:12.922
+One training task asks whether a review is positive. Its target answer is yes.
+
+00:00:16.220 --> 00:00:21.201
+Another task asks for a translation. This time the answer has a different meaning and format.
+
+00:00:24.220 --> 00:00:28.283
+Train on the mixture. The examples update the same model parameters.
+
+00:00:32.220 --> 00:00:37.131
+Ask for a held-out task using only its instruction. The idea is to measure transfer.
+
+00:00:43.220 --> 00:00:48.503
+Instructions in training change the model. A later prompt asks the resulting model to do a task.

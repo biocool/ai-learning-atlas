@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.363
+An assistant can make a small decision, observe a result, and use it to decide what to do next.
+
+00:00:08.220 --> 00:00:12.701
+Suppose someone wants to know where a library book is held, without reserving it.
+
+00:00:16.220 --> 00:00:19.633
+Search using the title instead of guessing which branch holds the book.
+
+00:00:24.220 --> 00:00:29.619
+Now the catalog says Branch B has a copy. That observation changes what the assistant should say.
+
+00:00:32.220 --> 00:00:37.073
+Answer with Branch B. There is no reason to reserve the book because the user did not ask.
+
+00:00:43.220 --> 00:00:48.932
+The useful pattern is to observe before deciding again, and keep actions inside the user's request.
