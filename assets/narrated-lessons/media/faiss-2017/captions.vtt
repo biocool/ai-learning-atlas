@@ -1,19 +1,22 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:04.690
-A vector search finds stored items near a query in a numerical representation.
+00:00:00.250 --> 00:00:07.599
+Suppose a store wants to find photos like this red sneaker. Faiss can search those photos, once they are represented as vectors.
 
-00:00:07.220 --> 00:00:11.899
-Our query is the origin. Compare three candidate points with squared distance.
+00:00:08.250 --> 00:00:15.936
+A separate embedding model encodes the query and every photo. Faiss gets only the numbers. We show two coordinates so you can follow them.
 
-00:00:14.220 --> 00:00:17.924
-Point A has squared distance two. Point B has squared distance four.
+00:00:17.250 --> 00:00:24.239
+This inverted file index puts each catalog vector into a group. The diamonds are the centers. The star is the new query.
 
-00:00:21.220 --> 00:00:25.701
-The third candidate scores nine. Sorting from smallest to largest puts A first.
+00:00:26.250 --> 00:00:33.738
+Find the closest center first. The query is two point nine units from A, and three point one from B. One probe opens only A.
 
-00:00:28.220 --> 00:00:33.479
-With a large collection, an index can avoid examining every vector, but may miss a close one.
+00:00:36.250 --> 00:00:43.367
+Faiss ranks the three points inside A. But the true nearest point is just over the boundary, in B, and never gets scored.
 
-00:00:40.220 --> 00:00:45.340
-Use exact search as a baseline, then measure what speed and recall the index delivers.
+00:00:46.250 --> 00:00:55.642
+Two probes open A and B. Checking six points instead of three finds the true nearest. Exact search checks all nine. More probes usually improve recall at a cost.
+
+00:00:57.250 --> 00:01:06.689
+The team did not invent GPU search. Their twenty seventeen work made it efficient at billion vector scale. Today, Faiss helps find similar images and relevant passages.
