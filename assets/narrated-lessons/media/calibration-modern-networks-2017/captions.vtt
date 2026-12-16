@@ -1,19 +1,58 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:04.179
-Confidence says how certain a model sounds, not how often it is right.
+00:00:00.300 --> 00:00:02.560
+Think of a fraud classifier.
 
-00:00:07.220 --> 00:00:12.119
-Group predictions with similar confidence and compare that confidence to their actual accuracy.
+00:00:02.640 --> 00:00:08.525
+Among a hundred transactions it scores at ninety percent, only sixty are actually fraud.
 
-00:00:14.220 --> 00:00:18.667
-Only six of these ten predictions are right, even though each claims eighty percent.
+00:00:08.605 --> 00:00:12.095
+This group is overconfident by thirty percentage points.
 
-00:00:21.220 --> 00:00:26.526
-Bringing confidence toward observed accuracy reduces this illustrative calibration gap.
+00:00:13.167 --> 00:00:18.937
+Train the classifier first and freeze its weights. Then use a separate labeled calibration set.
 
-00:00:28.220 --> 00:00:33.456
-Dividing logits by a larger temperature softens probabilities without changing the top class.
+00:00:19.017 --> 00:00:24.352
+Try different positive temperatures and keep the one that best fits the actual outcomes.
 
-00:00:40.220 --> 00:00:45.154
-Fit the temperature on validation data and check reliability again on unseen examples.
+00:00:24.432 --> 00:00:26.822
+The final test set stays untouched.
+
+00:00:27.900 --> 00:00:34.485
+Now imagine five output scores, called logits: four, two, zero, minus two and minus four.
+
+00:00:34.565 --> 00:00:37.740
+In this illustration the fitted temperature is two.
+
+00:00:37.820 --> 00:00:43.840
+Divide all five raw scores by that same number. Never divide the percentages directly.
+
+00:00:44.900 --> 00:00:49.375
+Before scaling, softmax gives class A about eighty-six percent.
+
+00:00:49.455 --> 00:00:54.295
+After dividing every logit by two, class A gets about sixty-four percent.
+
+00:00:54.375 --> 00:00:59.200
+It still wins because dividing by the same positive number preserves the order.
+
+00:01:00.233 --> 00:01:04.373
+As a contrast, divide the first score by four and the second by one.
+
+00:01:04.453 --> 00:01:08.793
+Now the first score is one and the second is two, so class B wins.
+
+00:01:08.873 --> 00:01:11.693
+This is not standard temperature scaling.
+
+00:01:12.767 --> 00:01:17.492
+Language models can also divide logits by temperature before softmax.
+
+00:01:17.572 --> 00:01:23.622
+For text generation, that setting usually controls how varied the sampled next tokens are.
+
+00:01:23.702 --> 00:01:29.672
+In calibration, we fit the temperature against known answers to make confidence more reliable.
+
+00:01:29.752 --> 00:01:32.477
+Same operation. Different goal.
