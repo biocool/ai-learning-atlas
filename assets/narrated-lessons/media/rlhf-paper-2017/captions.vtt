@@ -1,19 +1,25 @@
 WEBVTT
 
-00:00:00.220 --> 00:00:04.365
-Which simulated robot movement looks more stable across these two short clips?
+00:00:00.250 --> 00:00:09.155
+Your order is late, and you ask for help. Two replies arrive. Rather than writing the ideal answer yourself, you can teach the system by picking the better one.
 
-00:00:07.220 --> 00:00:11.957
-People compare behavior clips, and a model learns to predict those preferences.
+00:00:10.250 --> 00:00:19.735
+Draft A just acknowledges the message. Draft B acknowledges the delay and offers a next step. That promise only belongs here if the support team can actually keep it.
 
-00:00:14.220 --> 00:00:18.609
-A person prefers the smooth stop without assigning an exact numerical reward.
+00:00:21.250 --> 00:00:30.654
+The person picks B over A, assuming the follow-up is real. This is a relative preference, not a ten out of ten score. The person does not write a new reply.
 
-00:00:21.220 --> 00:00:25.539
-Suppose the current reward model scores the smooth clip one point higher.
+00:00:31.250 --> 00:00:39.818
+Collect many comparisons. A separate reward model learns to score drafts so the preferred one tends to score higher. It can then score drafts a human has not seen.
 
-00:00:28.220 --> 00:00:33.236
-That one-point gap yields about seventy-three percent under this simplified preference model.
+00:00:43.250 --> 00:00:53.873
+Now the assistant makes new drafts. The reward model scores them, and reinforcement learning updates the assistant policy. The scorer is not the assistant, and it does not send any replies.
 
-00:00:40.220 --> 00:00:44.783
-The learned reward can miss what observers care about, so review new behavior.
+00:00:55.250 --> 00:01:05.304
+Pause and check the roles. The human chooses. The reward model scores. The assistant learns what to generate. A scorer trained to reward friendly promises may reward false ones too.
+
+00:01:06.250 --> 00:01:12.856
+The twenty seventeen study compared short clips in Atari and simulated robotics. One robot learned a backflip.
+
+00:01:16.250 --> 00:01:25.364
+Preferences give the system a learning signal when there is no single ideal answer. But preferences are not proof of correctness. Check whether the advice and actions really work.
