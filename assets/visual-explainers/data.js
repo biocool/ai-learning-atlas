@@ -598,6 +598,36 @@ window.AtlasVisualExplainers = {
     "videoId": "E02Hngge0zI",
     "durationSeconds": 421,
     "title": "Make fast multimodal decisions with the Gemini Decisions API"
+  },
+  "alphago-2016": {
+    "videoId": "4PyWLgrt7YY",
+    "durationSeconds": 493,
+    "title": "Reinforcement Learning: AlphaGo"
+  },
+  "hf-transformers-2019": {
+    "videoId": "tiZFewofSLM",
+    "durationSeconds": 275,
+    "title": "The pipeline function (Hugging Face Transformers)"
+  },
+  "foundation-models-report-2021": {
+    "videoId": "kK3NmQT241w",
+    "durationSeconds": 128,
+    "title": "Foundation Models: An Explainer for Non-Experts"
+  },
+  "mcp-spec-2025-03": {
+    "videoId": "sNFcx-jUnvg",
+    "durationSeconds": 1037,
+    "title": "Visual Overview of MCP Streamable HTTP Server & Client Interaction"
+  },
+  "attention-translation-2014": {
+    "videoId": "6cL2mk434qA",
+    "durationSeconds": 370,
+    "title": "Attention Mechanism Tutorial | How Bahdanau Attention Works in Seq2Seq Models"
+  },
+  "distillation-2015": {
+    "videoId": "FHwsiT-UoAU",
+    "durationSeconds": 359,
+    "title": "Distillation explainer"
   }
 };
 window.AtlasModelComparisonHTML = "<section class=\"atlas-model-scale\" aria-label=\"Language model evolution from GPT-1\"><style>.atlas-model-scale{padding:1.1rem;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:1rem;margin-block:1rem}.atlas-model-scale .ams-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.2rem}.atlas-model-scale figure{margin:0;min-width:0}.atlas-model-scale figcaption{font-weight:700}.atlas-model-scale .ams-line{display:flex;justify-content:space-between;gap:.5rem;margin-top:.6rem;font-size:.89rem}.atlas-model-scale .ams-track{height:.55rem;border-radius:.5rem;background:color-mix(in srgb,currentColor 16%,transparent);overflow:hidden}.atlas-model-scale .ams-track i{display:block;height:100%;border-radius:inherit;background:#0f9e8a}.atlas-model-scale .ams-track i.encoder{background:#a58ce9}.atlas-model-scale .ams-axis{display:flex;justify-content:space-between;font-size:.74rem;margin-top:.35rem;direction:ltr}.atlas-model-scale p{margin:.7rem 0}.atlas-model-scale summary{font-weight:700;cursor:pointer}.atlas-model-scale a{text-decoration:underline}.atlas-model-scale .ams-log{height:.5rem;position:relative;background:color-mix(in srgb,currentColor 15%,transparent);border-radius:1rem}.atlas-model-scale .ams-log i{height:.65rem;width:.65rem;position:absolute;top:-.08rem;transform:translateX(-50%);background:#0f9e8a;border-radius:50%}.atlas-model-scale .ams-log i.encoder{background:#a58ce9}</style><h3>How Transformer language models scaled</h3><p>GPT‑2 XL had about <strong>13×</strong> GPT‑1’s parameters and <strong>2×</strong> its context. BERT Large grew to 340M parameters without increasing its 512-token input limit.</p><div class=\"ams-grid\"><figure><figcaption>Early model size · parameters (linear)</figcaption><div class=\"ams-line\"><span>GPT‑1 <small>· 2018 · Decoder</small></span><strong>117M</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"decoder\" style=\"width:7.31250%\"></i></div><div class=\"ams-line\"><span>BERT Base <small>· 2018 · Encoder</small></span><strong>110M</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"encoder\" style=\"width:6.87500%\"></i></div><div class=\"ams-line\"><span>BERT Large <small>· 2018 · Encoder</small></span><strong>340M</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"encoder\" style=\"width:21.25000%\"></i></div><div class=\"ams-line\"><span>GPT‑2 XL <small>· 2019 · Decoder</small></span><strong>1,542M</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"decoder\" style=\"width:96.37500%\"></i></div><div class=\"ams-axis\" aria-hidden=\"true\"><span>0</span><span>400M</span><span>800M</span><span>1,200M</span><span>1,600M</span></div></figure><figure><figcaption>Early maximum sequence length · tokens</figcaption><div class=\"ams-line\"><span>GPT‑1 <small>· 2018 · Decoder</small></span><strong>512</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"decoder\" style=\"width:50.00000%\"></i></div><div class=\"ams-line\"><span>BERT Base <small>· 2018 · Encoder</small></span><strong>512</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"encoder\" style=\"width:50.00000%\"></i></div><div class=\"ams-line\"><span>BERT Large <small>· 2018 · Encoder</small></span><strong>512</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"encoder\" style=\"width:50.00000%\"></i></div><div class=\"ams-line\"><span>GPT‑2 XL <small>· 2019 · Decoder</small></span><strong>1,024</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"decoder\" style=\"width:100.00000%\"></i></div><div class=\"ams-axis\" aria-hidden=\"true\"><span>0</span><span>256</span><span>512</span><span>768</span><span>1,024</span></div></figure></div><details><summary>Zoom out: GPT‑1 through LLaMA</summary><p>Equal steps on the parameter axis represent 10× growth; the token axis stays linear. Selected original model variants, not a performance ranking.</p><div class=\"ams-grid\"><figure><figcaption>Model size · parameters (log scale)</figcaption><div class=\"ams-line\"><span>GPT‑1 <small>· 2018 · Decoder</small></span><strong>117M</strong></div><div class=\"ams-log\" aria-hidden=\"true\"><i class=\"decoder\" style=\"left:2.06559%\"></i></div><div class=\"ams-line\"><span>BERT Base <small>· 2018 · Encoder</small></span><strong>110M</strong></div><div class=\"ams-log\" aria-hidden=\"true\"><i class=\"encoder\" style=\"left:1.25393%\"></i></div><div class=\"ams-line\"><span>BERT Large <small>· 2018 · Encoder</small></span><strong>340M</strong></div><div class=\"ams-log\" aria-hidden=\"true\"><i class=\"encoder\" style=\"left:16.10040%\"></i></div><div class=\"ams-line\"><span>GPT‑2 XL <small>· 2019 · Decoder</small></span><strong>1,542M</strong></div><div class=\"ams-log\" aria-hidden=\"true\"><i class=\"decoder\" style=\"left:35.99132%\"></i></div><div class=\"ams-line\"><span>GPT‑3 175B <small>· 2020 · Decoder</small></span><strong>175B</strong></div><div class=\"ams-log\" aria-hidden=\"true\"><i class=\"decoder\" style=\"left:98.24322%\"></i></div><div class=\"ams-line\"><span>LLaMA 65B <small>· 2023 · Decoder</small></span><strong>65B</strong></div><div class=\"ams-log\" aria-hidden=\"true\"><i class=\"decoder\" style=\"left:85.21320%\"></i></div><div class=\"ams-log\" style=\"height:1.25rem;background:none;position:relative\" aria-hidden=\"true\"><span style=\"position:absolute;left:0.000%;transform:translateX(-50%);font-size:.72rem;white-space:nowrap\">100M</span><span style=\"position:absolute;left:30.294%;transform:translateX(-50%);font-size:.72rem;white-space:nowrap\">1B</span><span style=\"position:absolute;left:60.587%;transform:translateX(-50%);font-size:.72rem;white-space:nowrap\">10B</span><span style=\"position:absolute;left:90.881%;transform:translateX(-50%);font-size:.72rem;white-space:nowrap\">100B</span></div></figure><figure><figcaption>Maximum sequence length · tokens</figcaption><div class=\"ams-line\"><span>GPT‑1 <small>· 2018 · Decoder</small></span><strong>512</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"decoder\" style=\"width:25.00000%\"></i></div><div class=\"ams-line\"><span>BERT Base <small>· 2018 · Encoder</small></span><strong>512</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"encoder\" style=\"width:25.00000%\"></i></div><div class=\"ams-line\"><span>BERT Large <small>· 2018 · Encoder</small></span><strong>512</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"encoder\" style=\"width:25.00000%\"></i></div><div class=\"ams-line\"><span>GPT‑2 XL <small>· 2019 · Decoder</small></span><strong>1,024</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"decoder\" style=\"width:50.00000%\"></i></div><div class=\"ams-line\"><span>GPT‑3 175B <small>· 2020 · Decoder</small></span><strong>2,048</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"decoder\" style=\"width:100.00000%\"></i></div><div class=\"ams-line\"><span>LLaMA 65B <small>· 2023 · Decoder</small></span><strong>2,048</strong></div><div class=\"ams-track\" aria-hidden=\"true\"><i class=\"decoder\" style=\"width:100.00000%\"></i></div><div class=\"ams-axis\" aria-hidden=\"true\"><span>0</span><span>512</span><span>1,024</span><span>1,536</span><span>2,048</span></div></figure></div></details><p><small>BERT’s 512 tokens are a bidirectional encoder input limit, not a text-generation window. GPT and LLaMA use causal context; tokenizers differ. GPT‑2 size uses the original paper’s convention. Later models need not grow monotonically in parameter count.</small></p><p><small>Sources: <a href=\"https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf\">GPT‑1</a> · <a href=\"https://aclanthology.org/N19-1423/\">BERT</a> · <a href=\"https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf#page=4\">GPT‑2</a> · <a href=\"https://arxiv.org/pdf/2005.14165#page=6\">GPT‑3</a> · <a href=\"https://arxiv.org/abs/2302.13971\">LLaMA</a> (<a href=\"https://arxiv.org/abs/2307.09288\">Llama 2 report, Appendix A.2.1</a>, for the original context limit).</small></p></section>";
@@ -682,5 +712,32 @@ window.AtlasModelSpecs = {
     "input": "Token sequences; hidden width 512 Base or 1,024 Big, not a 512-token context limit",
     "trainingData": "WMT 2014 parallel text: about 4.5M English–German and 36M English–French sentence pairs, in separate reported experiments.",
     "sourceUrl": "https://arxiv.org/pdf/1706.03762"
+  },
+  "t5-2019": {
+    "variant": "Original T5-11B (not FLAN-T5)",
+    "architecture": "Text-to-text encoder–decoder Transformer with relative position biases and span-corruption pretraining.",
+    "parameters": "Approximately 11B",
+    "layers": "24 encoder blocks + 24 decoder blocks",
+    "input": "1,024 hidden dimensions; 128 attention heads in the largest variant. The original paper’s 512-token baseline training sequence is not a universal model context cap.",
+    "trainingData": "C4 (~750 GB of filtered English Common Crawl text), mixed with labeled downstream NLP datasets during the final multi-task pretraining recipe.",
+    "sourceUrl": "https://www.jmlr.org/papers/volume21/20-074/20-074.pdf"
+  },
+  "flan-2021": {
+    "variant": "Original FLAN 137B (instruction-tuned LaMDA-PT; not FLAN-T5)",
+    "architecture": "Dense causal decoder-only Transformer; natural-language instructions and supervised task mixtures.",
+    "parameters": "137B",
+    "layers": "Not specified in the FLAN paper",
+    "input": "Instruction-tuning sequences: 1,024 source + 256 target tokens (training settings, not a claimed serving context).",
+    "trainingData": "LaMDA-PT pretraining: 2.49T BPE tokens from web documents (including code), dialogue and Wikipedia. Then instruction tuning on a mixture assembled from more than 60 NLP datasets, with evaluation task clusters held out.",
+    "sourceUrl": "https://arxiv.org/pdf/2109.01652"
+  },
+  "instructgpt-2022": {
+    "variant": "InstructGPT RLHF variants",
+    "architecture": "Starts with causal GPT-3; supervised demonstrations, reward modeling from human rankings, and PPO fine-tuning.",
+    "parameters": "1.3B, 6B, and 175B (paper labels)",
+    "layers": "Shares GPT-3 backbone; 96 blocks for the 175B GPT-3 starting point.",
+    "input": "2,048 tokens for the underlying GPT-3 architecture; not a separate production endpoint limit.",
+    "trainingData": "GPT-3 pretraining followed by human demonstrations and rankings of completions for prompts written by labelers or drawn from the API.",
+    "sourceUrl": "https://arxiv.org/abs/2203.02155"
   }
 };
