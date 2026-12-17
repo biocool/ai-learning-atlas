@@ -1,0 +1,12 @@
+atlas-visual-explainer:not(:empty){display:block;margin:.65rem 0}
+.atlas-visual-link{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem .65rem;margin:.45rem 0;font-size:.9rem}
+.atlas-visual-link a{text-decoration:underline;font-weight:600}
+.atlas-visual-link a:focus-visible,.atlas-model-comparison summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.atlas-visual-link span{font-size:.8rem}
+.atlas-model-comparison{margin:.65rem 0}
+.atlas-model-comparison summary{cursor:pointer;font-weight:600}
+.atlas-model-spec{margin:.65rem 0;padding:.65rem .8rem;border:1px solid color-mix(in srgb,currentColor 28%,transparent);border-radius:.5rem}
+.atlas-model-spec h3{margin:0 0 .35rem;font-size:1rem}
+.atlas-model-spec dl{display:grid;grid-template-columns:minmax(6.5rem,auto) 1fr;gap:.2rem .65rem;margin:0}
+.atlas-model-spec dt{font-weight:600}
+.atlas-model-spec dd{margin:0;overflow-wrap:anywhere}
