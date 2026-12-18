@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.403
+How do I change my flight date? A useful result might say
+reschedule, not change.
+
+00:00:05.403 --> 00:00:10.738
+First find likely matches, then sort them by how well they
+answer the question.
+
+00:00:10.988 --> 00:00:15.272
+Sentence BERT sends each sentence through the same encoder,
+separately.
+
+00:00:15.272 --> 00:00:19.373
+Mean pooling averages its token vectors to make one sentence
+vector.
+
+00:00:19.373 --> 00:00:23.597
+The two lanes share weights, but they do not read each other's
+words.
+
+00:00:23.847 --> 00:00:26.475
+The Stanford data starts with image captions.
+
+00:00:26.475 --> 00:00:30.536
+Multi Genre N L I uses spoken and written text from different
+genres.
+
+00:00:30.536 --> 00:00:32.926
+Human writers supply the paired sentence.
+
+00:00:32.926 --> 00:00:41.049
+Given a cyclist crossed the bridge, someone crossed follows,
+nobody crossed contradicts it, and whether the cyclist was
+late is unknown.
+
+00:00:41.299 --> 00:00:46.358
+During training, the classifier reads both vectors and their
+absolute difference.
+
+00:00:46.358 --> 00:00:49.077
+Prediction errors update the shared encoder.
+
+00:00:49.077 --> 00:00:52.239
+At search time the N L I classifier is not needed.
+
+00:00:52.489 --> 00:00:56.914
+At search time, store the document vectors and embed the query
+once.
+
+00:00:56.914 --> 00:00:59.754
+Cosine similarity compares their directions.
+
+00:00:59.754 --> 00:01:04.840
+The useful reusable sentence vectors are the contribution, not
+cosine itself.
+
+00:01:05.090 --> 00:01:09.954
+Finally a BERT reranker reads the query and each shortlisted
+result together.
+
+00:01:09.954 --> 00:01:15.841
+The rescheduling instructions are a better answer than the fee
+page, so they move to the top.
+
+00:01:15.841 --> 00:01:18.081
+Retrieve quickly; rerank carefully.

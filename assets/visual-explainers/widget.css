@@ -10,3 +10,37 @@ atlas-visual-explainer:not(:empty){display:block;margin:.65rem 0}
 .atlas-model-spec dl{display:grid;grid-template-columns:minmax(6.5rem,auto) 1fr;gap:.2rem .65rem;margin:0}
 .atlas-model-spec dt{font-weight:600}
 .atlas-model-spec dd{margin:0;overflow-wrap:anywhere}
+
+.atlas-model-flow{margin:1rem 0;padding:.8rem;border:1px solid currentColor;border-radius:.65rem}
+.atlas-model-flow figcaption,.atlas-model-flow h4{font-weight:700;font-size:1rem;margin:.1rem 0 .55rem}
+.atlas-model-flow ol{display:flex;flex-wrap:wrap;gap:.45rem 1.65rem;margin:.3rem 0 .75rem;padding:0;list-style:none;counter-reset:node}
+.atlas-model-flow li{counter-increment:node;position:relative;max-width:23ch;border:1px solid currentColor;border-radius:.4rem;padding:.4rem .55rem}
+.atlas-model-flow li:not(:last-child)::after{content:'→';position:absolute;left:calc(100% + .34rem);top:.4rem}
+.atlas-model-spec details{margin-top:.75rem}.atlas-model-spec details summary{cursor:pointer;font-weight:650}
+@media(max-width:540px){.atlas-model-flow ol{flex-direction:column;gap:.9rem}.atlas-model-flow li{max-width:none}.atlas-model-flow li:not(:last-child)::after{content:'↓';left:50%;top:100%;line-height:.85rem}}
+.atlas-model-spec{padding:clamp(.95rem,3vw,1.55rem);border-radius:1rem;--atlas-spec-border:color-mix(in srgb,currentColor 23%,transparent);--atlas-spec-fill:color-mix(in srgb,currentColor 6%,transparent);--atlas-spec-accent:#b8abe9}
+.atlas-spec-heading{display:block;padding:0;margin:0 0 .9rem;background:none;border:0;position:static}
+.atlas-spec-eyebrow{font-size:.75rem;font-weight:750;letter-spacing:.13em;margin:0 0 .3rem;color:inherit}
+.atlas-model-spec .atlas-spec-heading h3{font-size:clamp(1.2rem,2.8vw,1.65rem);line-height:1.2;margin:0}
+.atlas-spec-variant,.atlas-spec-arch,.atlas-spec-notice{margin:.45rem 0 .8rem}
+.atlas-spec-variant,.atlas-spec-caption,.atlas-spec-notice{font-size:.88rem}
+.atlas-model-spec .atlas-spec-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.6rem),1fr));gap:.55rem;margin:0 0 .8rem}
+.atlas-spec-metric{padding:.65rem .75rem;border:1px solid var(--atlas-spec-border);background:var(--atlas-spec-fill);border-radius:.65rem;min-width:0}
+.atlas-model-spec .atlas-spec-metric dt{display:flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:650}
+.atlas-model-spec .atlas-spec-metric dd{font-size:clamp(1rem,2vw,1.3rem);font-weight:740;line-height:1.26;margin-top:.38rem}
+.atlas-spec-caption{display:block;font-weight:450;margin-top:.25rem}
+.atlas-spec-icon{width:1.2rem;height:1.2rem;flex:0 0 auto;vertical-align:middle}
+.atlas-model-flow{border-color:var(--atlas-spec-border);background:var(--atlas-spec-fill);padding:.8rem;margin:.8rem 0}
+.atlas-model-flow figcaption,.atlas-spec-datasets h4{display:flex;gap:.45rem;align-items:center}
+.atlas-model-flow h4{font-size:.88rem;font-weight:650;margin:.65rem 0 .45rem}
+.atlas-model-flow li{display:flex;flex-direction:column;gap:.42rem;border-color:var(--atlas-spec-border);padding:.55rem .7rem;min-height:3.25rem;font-size:.9rem;line-height:1.25}
+.atlas-model-flow li .atlas-spec-icon{height:1.35rem;width:1.35rem}
+.atlas-spec-datasets{border:1px solid var(--atlas-spec-border);border-radius:.65rem;padding:.8rem;margin:.8rem 0;background:var(--atlas-spec-fill)}
+.atlas-spec-datasets h4{font-size:1.04rem;margin:0 0 .55rem}
+.atlas-spec-datasets ol{padding:0;margin:0;list-style:none;display:grid;gap:.45rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
+.atlas-spec-datasets li{display:flex;align-items:flex-start;gap:.5rem;padding:.55rem .65rem;border:1px solid var(--atlas-spec-border);border-radius:.5rem;min-width:0}
+.atlas-spec-datasets li p{margin:.22rem 0 0;font-size:.9rem;line-height:1.35}
+.atlas-spec-primary{display:inline-block;margin-top:.2rem;text-decoration:underline;text-underline-offset:.18em}
+.atlas-model-spec summary:focus-visible,.atlas-model-spec a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media (max-width:540px){.atlas-model-spec .atlas-spec-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.atlas-model-flow li{flex-direction:row;align-items:center;min-height:0}.atlas-model-flow li:not(:last-child)::after{left:50%}}
+@media (max-width:330px){.atlas-model-spec .atlas-spec-metrics{grid-template-columns:1fr}}
