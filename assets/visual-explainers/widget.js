@@ -1,4 +1,5 @@
 (() => {
+  const timelineIds = new Set(['scaling-laws-2020','alexnet-imagenet-2012','gpt-2018','gpt2-2019','gpt3-2020','bert-2018','t5-2019','vision-transformer-2020','ddpm-2020','llama-2023']);
   const comparisonIds = new Set(['gpt-2018','bert-2018','gpt2-2019','gpt3-2020','llama-2023']);
   const artwork = {
     chip:'M8 8h8v8H8z M5 5h14v14H5z M9 2v3 M15 2v3 M9 19v3 M15 19v3 M2 9h3 M2 15h3 M19 9h3 M19 15h3',
@@ -28,6 +29,13 @@
     connectedCallback() {
       if (this.childNodes.length) return;
       const id = this.dataset.event;
+      if (timelineIds.has(id)) {
+        const timeline = node('p','atlas-network-scale-entry');
+        const timelineLink = node('a','atlas-spec-primary','Explore model scale through time (1943–2026)');
+        timelineLink.href = './network-scale-timeline.html';
+        timeline.append(timelineLink);
+        this.append(timeline);
+      }
       const clip = window.AtlasVisualExplainers?.[id];
       if (clip) {
         const wrap = document.createElement('p');
