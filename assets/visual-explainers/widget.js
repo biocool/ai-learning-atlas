@@ -29,6 +29,17 @@
     connectedCallback() {
       if (this.childNodes.length) return;
       const id = this.dataset.event;
+      if (id === 'react-2022') {
+        const visual = node('figure','atlas-model-flow');
+        visual.append(node('figcaption','','ReAct vs. RAG · a 34-second schematic'));
+        const video = node('video');
+        video.src = './assets/visual-explainers/react-vs-rag.mp4';
+        video.controls = true; video.playsInline = true; video.preload = 'metadata';
+        video.style.width = '100%'; video.style.maxWidth = '48rem';
+        video.setAttribute('aria-label','ReAct and RAG illustrated with a reservation example');
+        visual.append(video,node('p','atlas-spec-notice','English on-screen labels; no audio.'));
+        this.append(visual);
+      }
       if (timelineIds.has(id)) {
         const timeline = node('p','atlas-network-scale-entry');
         const timelineLink = node('a','atlas-spec-primary','Explore model scale through time (1943–2026)');
