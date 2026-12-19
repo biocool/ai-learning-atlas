@@ -40,6 +40,21 @@
         visual.append(video,node('p','atlas-spec-notice','English on-screen labels; no audio.'));
         this.append(visual);
       }
+      if (id === 'indirect-prompt-injection-2023') {
+        const visual = node('figure','atlas-model-flow');
+        visual.append(node('figcaption','','Prompt injection vs. jailbreak · a short illustrated comparison'));
+        const video = node('video');
+        video.src = './assets/visual-explainers/prompt-injection-vs-jailbreak.mp4';
+        video.controls = true; video.playsInline = true; video.preload = 'metadata';
+        video.style.width = '100%'; video.style.maxWidth = '48rem';
+        video.setAttribute('aria-label','Prompt injection and jailbreak: how to distinguish and guard against them');
+        const explainer = node('p','atlas-spec-notice','Prompt injection is about what gets treated as an instruction. Jailbreaks target behavioral safeguards. The terms can overlap.');
+        const external = node('a','atlas-spec-primary','Watch on YouTube: LLM Hacking Defense (IBM Technology)');
+        external.href = 'https://www.youtube.com/watch?v=y8iDGA4Y650';
+        external.target = '_blank'; external.rel = 'noopener noreferrer';
+        visual.append(video,explainer,external);
+        this.append(visual);
+      }
       if (timelineIds.has(id)) {
         const timeline = node('p','atlas-network-scale-entry');
         const timelineLink = node('a','atlas-spec-primary','Explore model scale through time (1943–2026)');
