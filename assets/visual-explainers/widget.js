@@ -1,5 +1,17 @@
 (() => {
   const timelineIds = new Set(['scaling-laws-2020','alexnet-imagenet-2012','gpt-2018','gpt2-2019','gpt3-2020','bert-2018','t5-2019','vision-transformer-2020','ddpm-2020','llama-2023']);
+  const companionVideos = Object.freeze({
+    'mcp-announced-2024': {
+      file: 'mcp-mission-control.mp4',
+      title: 'Model Context Protocol: connecting Mission Control',
+      description: 'How an existing API becomes an MCP tool, from the 2024 introduction through the July 2026 revision.'
+    },
+    'building-effective-agents-2024': {
+      file: 'harness-engineering.mp4',
+      title: 'Harness engineering: the system around the model',
+      description: 'How tools, permissions, verification, and handoffs make agent work more reliable.'
+    }
+  });
   const comparisonIds = new Set(['gpt-2018','bert-2018','gpt2-2019','gpt3-2020','llama-2023']);
   const artwork = {
     chip:'M8 8h8v8H8z M5 5h14v14H5z M9 2v3 M15 2v3 M9 19v3 M15 19v3 M2 9h3 M2 15h3 M19 9h3 M19 15h3',
@@ -29,6 +41,21 @@
     connectedCallback() {
       if (this.childNodes.length) return;
       const id = this.dataset.event;
+      const companion = companionVideos[id];
+      if (Object.hasOwn(companionVideos, id) && companion) {
+        const visual = node('figure','atlas-model-flow');
+        visual.append(node('figcaption','',companion.title));
+        const video = node('video');
+        video.src = './assets/visual-explainers/' + companion.file;
+        video.controls = true; video.playsInline = true; video.preload = 'metadata';
+        video.style.width = '100%'; video.style.maxWidth = '48rem';
+        video.setAttribute('aria-label',companion.title);
+        const link = node('a','atlas-spec-primary','Open video file');
+        link.href = video.src;
+        const footer = node('p','atlas-spec-notice','Presented by Javad Zahiri · English narration and on-screen labels.');
+        visual.append(video,node('p','atlas-spec-notice',companion.description),footer,link);
+        this.append(visual);
+      }
       if (id === 'react-2022') {
         const visual = node('figure','atlas-model-flow');
         visual.append(node('figcaption','','ReAct vs. RAG · a 34-second schematic'));
