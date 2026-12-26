@@ -2,12 +2,12 @@
   const timelineIds = new Set(['scaling-laws-2020','alexnet-imagenet-2012','gpt-2018','gpt2-2019','gpt3-2020','bert-2018','t5-2019','vision-transformer-2020','ddpm-2020','llama-2023']);
   const companionVideos = Object.freeze({
     'mcp-announced-2024': {
-      file: 'mcp-mission-control.mp4',
+      file: 'mcp-mission-control.mp4?v=21d7ae4',
       title: 'Model Context Protocol: connecting Mission Control',
       description: 'How an existing API becomes an MCP tool, from the 2024 introduction through the July 2026 revision.'
     },
     'building-effective-agents-2024': {
-      file: 'harness-engineering.mp4',
+      file: 'harness-engineering.mp4?v=f2b5d34',
       title: 'Harness engineering: the system around the model',
       description: 'How tools, permissions, verification, and handoffs make agent work more reliable.'
     }
