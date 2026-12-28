@@ -18,7 +18,7 @@
  const player=(stem,label)=>{const x=info(stem),d=make('details');d.className='atlas-infographic';d.append(make('summary',label||('Watch: '+x.title)));d.addEventListener('toggle',()=>{if(!d.open||d.children.length>1)return;
  const v=make('video'),s=make('source'),t=make('track');let base='videos/'+stem;
  v.controls=true;v.playsInline=true;v.preload='none';v.poster=base+'.jpg';v.setAttribute('aria-label',x.title);
- s.src=base+'.mp4';s.type='video/mp4';t.kind='captions';t.srclang='en';t.label='English';t.src=base+'.vtt';t.default=true;
+ s.src=base+'.mp4';s.type='video/mp4';t.kind='captions';t.srclang='en';t.label='English';t.src=base+'.vtt';
  v.append(s,t);d.append(v);});return d;};
  const mapMedia=()=>{
   const page=document.querySelector('.map-page');if(!page)return;
