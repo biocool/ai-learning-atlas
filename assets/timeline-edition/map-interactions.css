@@ -1,0 +1,7 @@
+.map-svg [data-atlas-node]{cursor:grab;touch-action:none}
+.map-svg [data-atlas-node]:active{cursor:grabbing}
+.map-svg [data-atlas-node]:focus-visible rect{stroke:var(--accent,#A81070);stroke-width:3px}
+.atlas-map-expanded{overflow:hidden}
+.map-wrap.atlas-map-full{position:fixed;inset:0;z-index:10000;padding:clamp(.5rem,2vw,1.2rem);background:var(--surface,#FFFDF9);overflow:auto;overscroll-behavior:contain;box-sizing:border-box}
+.map-wrap.atlas-map-full .map-svg{height:max(320px,calc(100dvh - 9rem))}
+@media(max-width:780px){.map-wrap.atlas-map-full .map-svg{height:max(300px,calc(100dvh - 12rem))}}
