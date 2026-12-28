@@ -1,0 +1,156 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/55_tl25_2020_scale.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:03.470
+The AI timeline, episode 25.
+
+00:00:03.470 --> 00:00:04.865
+2020: scale.
+
+00:00:06.300 --> 00:00:08.412
+We are in the eighth era, transformers.
+
+00:00:08.712 --> 00:00:12.670
+Seven events in one year:
+bigger models, new ways to use them,
+
+00:00:12.670 --> 00:00:14.320
+and a result in biology.
+
+00:00:18.300 --> 00:00:24.190
+January 2020. OpenAI researchers train
+many language models and measure the loss,
+
+00:00:24.190 --> 00:00:25.690
+how wrong the predictions are.
+
+00:00:25.971 --> 00:00:29.612
+It falls as a power law
+with model size, data and compute.
+
+00:00:29.912 --> 00:00:32.973
+So a small experiment
+can predict a much larger one.
+
+00:00:33.273 --> 00:00:37.685 line:10.4% position:5% align:start
+Loss falls predictably with scale:                                                                                                                    
+an argument for building larger models.                                                                                                               
+
+00:00:41.800 --> 00:00:42.600
+April.
+
+00:00:42.600 --> 00:00:47.060
+Dense Passage Retrieval turns questions
+and passages into lists of numbers,
+
+00:00:47.060 --> 00:00:49.992
+so search works by meaning,
+not shared words.
+
+00:00:50.292 --> 00:00:53.170
+In May, a second paper
+adds a text generator,
+
+00:00:53.170 --> 00:00:55.910
+which writes its answer
+from the fetched passages:
+
+00:00:55.910 --> 00:00:57.786
+retrieval-augmented generation.
+
+00:00:58.086 --> 00:01:02.128 line:10.4% position:5% align:start
+The documents sit outside the model,                                                                                                                  
+and can be updated without retraining.                                                                                                                
+
+00:01:07.800 --> 00:01:14.880
+Six days later, OpenAI describes GPT-3:
+175 billion parameters,
+
+00:01:14.880 --> 00:01:17.775
+ten times more than any earlier
+model of its kind.
+
+00:01:18.075 --> 00:01:22.310
+It is never retrained for a task.
+A few examples in the prompt are enough.
+
+00:01:22.610 --> 00:01:29.116 line:10.4% position:5% align:start
+A large enough model can learn a task from the prompt alone:                                                                                          
+attention moves from fine-tuning to prompting.                                                                                                        
+
+00:01:34.300 --> 00:01:38.420
+June. Ho, Jain and Abbeel
+train a network for one job:
+
+00:01:38.420 --> 00:01:40.323
+removing a little noise from an image.
+
+00:01:40.623 --> 00:01:43.600
+Start from pure noise,
+repeat a thousand times,
+
+00:01:43.600 --> 00:01:44.962
+and a new picture appears.
+
+00:01:45.262 --> 00:01:49.520 line:10.4% position:5% align:start
+Learn to remove noise,                                                                                                                                
+and you can generate high quality images:                                                                                                             
+
+00:01:49.520 --> 00:01:50.531 line:10.4% position:5% align:start
+the diffusion model.                                                                                                                                  
+
+00:01:56.300 --> 00:01:57.200
+October.
+
+00:01:57.200 --> 00:02:02.260
+A Google team cuts an image into patches
+and feeds them to a standard transformer,
+
+00:02:02.260 --> 00:02:03.767
+like words in a sentence.
+
+00:02:04.067 --> 00:02:07.984
+With enough training data,
+it rivals the best convolutional networks.
+
+00:02:08.284 --> 00:02:11.642 line:10.4% position:5% align:start
+One architecture now serves                                                                                                                           
+both text and images.                                                                                                                                 
+
+00:02:16.800 --> 00:02:21.527
+November. Predicting a protein's shape
+from its sequence had been an open problem
+
+00:02:21.527 --> 00:02:22.450
+for fifty years.
+
+00:02:22.750 --> 00:02:26.068
+In CASP, a blind test,
+teams predict the shapes
+
+00:02:26.068 --> 00:02:29.533
+of proteins that laboratories
+have solved but not published.
+
+00:02:29.833 --> 00:02:35.120
+DeepMind's AlphaFold scores
+a median 92.4 out of 100.
+
+00:02:35.120 --> 00:02:37.816
+About 90 is treated
+as matching experiment.
+
+00:02:38.116 --> 00:02:41.864 line:10.4% position:5% align:start
+Deep learning delivers a result                                                                                                                       
+in another science, biology.                                                                                                                          
+
+00:02:46.300 --> 00:02:50.000
+Scale, retrieval, prompting,
+diffusion, vision and proteins.
+
+00:02:50.300 --> 00:02:53.104
+Next, episode 26: foundation models.

@@ -1,0 +1,148 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/61_tl31_a_protocol_becomes_a_standard.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:05.353
+The AI timeline, episode 31:
+a protocol becomes a standard.
+
+00:00:07.300 --> 00:00:10.117
+We are in the ninth era:
+assistants and agents.
+
+00:00:10.417 --> 00:00:12.520
+Six events in sixteen months:
+
+00:00:12.520 --> 00:00:16.200
+four versions of one protocol,
+a new model, and a foundation.
+
+00:00:20.300 --> 00:00:23.880
+March 2025. The Model Context Protocol,
+
+00:00:23.880 --> 00:00:29.258
+MCP, connects AI apps to tools
+and data through programs called servers.
+
+00:00:29.558 --> 00:00:33.210
+Its second version adds a standard
+sign-in for remote servers,
+
+00:00:33.210 --> 00:00:34.911
+and labels for risky tools.
+
+00:00:35.211 --> 00:00:39.959 line:10.4% position:5% align:start
+With a standard sign-in,                                                                                                                              
+remote MCP servers become practical to secure.                                                                                                        
+
+00:00:44.800 --> 00:00:46.580
+June 2025.
+
+00:00:46.580 --> 00:00:51.040
+The third version lets a server stop
+and ask the user for a missing detail:
+
+00:00:51.040 --> 00:00:52.042
+elicitation.
+
+00:00:52.342 --> 00:00:55.243
+Tools can also return data
+in a declared shape.
+
+00:00:55.543 --> 00:00:59.611 line:10.4% position:5% align:start
+Servers can ask the user mid-task,                                                                                                                    
+and the security rules get stricter.                                                                                                                  
+
+00:01:05.300 --> 00:01:07.080
+August 2025.
+
+00:01:07.080 --> 00:01:13.712
+OpenAI releases GPT-5, the new default
+in ChatGPT, for free users too.
+
+00:01:14.012 --> 00:01:18.200
+Before, users chose between quick models
+and slower reasoning models.
+
+00:01:18.200 --> 00:01:19.743
+Now a router decides.
+
+00:01:20.043 --> 00:01:23.371
+The gains reported at launch
+are the company's own measurements.
+
+00:01:23.671 --> 00:01:26.439 line:10.4% position:5% align:start
+One entry point replaces                                                                                                                              
+the list of models.                                                                                                                                   
+
+00:01:31.800 --> 00:01:35.511
+November 2025, a year after MCP began.
+
+00:01:35.811 --> 00:01:38.570
+Requests had to finish
+while the app waited.
+
+00:01:38.570 --> 00:01:42.390
+Experimental tasks let it start
+long work and check back later.
+
+00:01:42.690 --> 00:01:45.334
+The project's governance
+is also written down.
+
+00:01:45.634 --> 00:01:49.495 line:10.4% position:5% align:start
+MCP reaches long-running work,                                                                                                                        
+and gets formal governance.                                                                                                                           
+
+00:01:54.800 --> 00:01:56.700
+December 2025.
+
+00:01:56.700 --> 00:02:03.146
+Anthropic donates MCP to the new Agentic
+AI Foundation, under the Linux Foundation.
+
+00:02:03.446 --> 00:02:06.814
+Its co-founders are Anthropic,
+Block and OpenAI.
+
+00:02:07.114 --> 00:02:09.560
+The board decides on budget and members;
+
+00:02:09.560 --> 00:02:11.829
+the maintainers keep
+the technical direction.
+
+00:02:12.129 --> 00:02:16.771 line:10.4% position:5% align:start
+A protocol made by one company now                                                                                                                    
+has a home shared with its competitors.                                                                                                               
+
+00:02:22.300 --> 00:02:26.702
+July 2026.
+The current version makes MCP stateless.
+
+00:02:27.002 --> 00:02:30.050
+The opening handshake
+and sessions are removed.
+
+00:02:30.050 --> 00:02:34.336
+Every request carries its own details,
+like a letter with the sender's address.
+
+00:02:34.636 --> 00:02:39.164 line:10.4% position:5% align:start
+Each request stands alone:                                                                                                                            
+the server no longer has to remember the connection.                                                                                                  
+
+00:02:44.800 --> 00:02:47.960
+Four versions, a new model
+and a foundation:
+
+00:02:47.960 --> 00:02:50.852
+one company's protocol
+became a shared standard.
+
+00:02:51.152 --> 00:02:55.255
+Next, the last episode:
+autumn 2026, decision models.

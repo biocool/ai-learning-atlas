@@ -1,0 +1,131 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/20_nn_size.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:04.998
+How big is a neural network?
+Let's count, from 1943 to today.
+
+00:00:07.200 --> 00:00:10.720
+A unit, often called a neuron,
+adds up its inputs,
+
+00:00:10.720 --> 00:00:13.059
+and fires if the sum passes a threshold.
+
+00:00:14.400 --> 00:00:18.375
+A parameter is one adjustable number:
+the strength of a connection,
+
+00:00:18.375 --> 00:00:21.844
+called a weight,
+or a unit's own offset, called a bias.
+
+00:00:26.400 --> 00:00:29.960
+Connect every unit in one layer
+to every unit in the next.
+
+00:00:29.960 --> 00:00:33.333
+Double the units, and the weights
+between them grow four times.
+
+00:00:34.500 --> 00:00:37.718
+That is why parameter counts
+race ahead of unit counts.
+
+00:00:41.000 --> 00:00:44.260
+Now the chart.
+Each step up means ten times more.
+
+00:00:44.260 --> 00:00:47.178
+Circles count units;
+diamonds count parameters.
+
+00:00:48.800 --> 00:00:53.398
+1943: McCulloch and Pitts
+describe a single unit, on paper.
+
+00:00:54.600 --> 00:00:59.593
+1960: the Mark I Perceptron
+has 512 association units.
+
+00:01:00.500 --> 00:01:03.163
+ADALINE has one unit and 17 weights.
+
+00:01:06.600 --> 00:01:10.713
+1980: the neocognitron,
+about 11 thousand cells.
+
+00:01:12.000 --> 00:01:17.528
+1987: NETtalk, with 309 units
+and about 18 thousand weights.
+
+00:01:19.400 --> 00:01:22.742
+A small worm, C. elegans, has 302 neurons.
+
+00:01:23.500 --> 00:01:27.830
+That compares size only:
+an artificial unit is not a living neuron.
+
+00:01:29.600 --> 00:01:35.406
+1998: LeNet-5 reads handwritten digits
+with about 60 thousand parameters.
+
+00:01:38.600 --> 00:01:44.156
+2012: AlexNet has 650 thousand units
+and 60 million parameters.
+
+00:01:46.600 --> 00:01:50.880
+The transformer arrives in 2017,
+and then language models:
+
+00:01:50.880 --> 00:01:55.574
+BERT, 340 million; GPT-2,
+one and a half billion.
+
+00:01:57.000 --> 00:02:02.430
+GPT-3, in 2020: 175 billion parameters,
+
+00:02:02.430 --> 00:02:05.683
+more than the 86 billion
+neurons of a human brain.
+
+00:02:06.300 --> 00:02:08.610
+But a parameter is not a neuron.
+
+00:02:08.610 --> 00:02:11.491
+And the brain has over a hundred
+trillion synapses.
+
+00:02:13.800 --> 00:02:18.547
+For GPT-4, and some frontier models since,
+no count has been published.
+
+00:02:20.000 --> 00:02:25.880
+Open models still report theirs:
+DeepSeek-V3, 671 billion;
+
+00:02:25.880 --> 00:02:32.188
+Kimi K2, about one trillion;
+Kimi K3, in 2026, 2.8 trillion.
+
+00:02:34.400 --> 00:02:40.070
+From 17 weights
+in 1960 to 2.8 trillion in 2026:
+
+00:02:40.070 --> 00:02:42.471
+about 160 billion times more.
+
+00:02:43.600 --> 00:02:48.256
+But size alone is not capability:
+data, design and training matter too.
+
+00:02:50.400 --> 00:02:52.810
+Computing power is harder to compare:
+
+00:02:52.810 --> 00:02:55.122
+estimates for the brain
+differ a hundredfold.

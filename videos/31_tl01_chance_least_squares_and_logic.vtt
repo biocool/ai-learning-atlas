@@ -1,0 +1,136 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/31_tl01_chance_least_squares_and_logic.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:05.163
+The AI timeline, episode one:
+chance, least squares and logic.
+
+00:00:06.300 --> 00:00:10.307
+We start long before computers,
+with the mathematical roots of AI.
+
+00:00:10.607 --> 00:00:12.680
+Five ideas in about a hundred years.
+
+00:00:18.300 --> 00:00:23.350
+1763. The Royal Society prints
+an essay by Thomas Bayes,
+
+00:00:23.350 --> 00:00:25.505
+a minister who died two years before.
+
+00:00:25.805 --> 00:00:28.138
+A known coin tells you
+which flips to expect.
+
+00:00:28.438 --> 00:00:32.626
+Bayes went backwards: from the flips you
+saw, to what to believe about the coin.
+
+00:00:32.926 --> 00:00:37.339
+Start at 50%. Each head raises the belief,
+and the tail lowers it.
+
+00:00:42.300 --> 00:00:47.817 line:10.4% position:5% align:start
+Learning from data means updating a belief with evidence.                                                                                             
+Bayes' rule says by how much.                                                                                                                         
+
+00:00:51.300 --> 00:00:54.080
+1805, the year of Trafalgar.
+
+00:00:54.080 --> 00:00:57.082
+Astronomers had many measurements
+that never quite agreed.
+
+00:00:57.382 --> 00:00:58.690
+Legendre's rule:
+
+00:00:58.690 --> 00:01:02.074
+choose the line whose squared
+misses add up to the smallest total.
+
+00:01:02.374 --> 00:01:05.537
+Gauss later said he
+had used it since 1795.
+
+00:01:08.800 --> 00:01:13.392 line:10.4% position:5% align:start
+Choosing the numbers that make a total error                                                                                                          
+smallest is still how models are trained.                                                                                                             
+
+00:01:17.800 --> 00:01:22.290
+1843. Charles Babbage had designed
+the Analytical Engine,
+
+00:01:22.290 --> 00:01:24.627
+a calculator steered by punched cards.
+
+00:01:24.927 --> 00:01:29.156
+Ada Lovelace translated an article
+about it and added seven long notes.
+
+00:01:29.456 --> 00:01:34.234
+She saw further: change the cards and it
+does a different job, perhaps even music.
+
+00:01:34.534 --> 00:01:36.830
+But it cannot originate anything,
+she wrote.
+
+00:01:39.800 --> 00:01:45.680 line:10.4% position:5% align:start
+A machine that follows written instructions:                                                                                                          
+a program, a century before electronic computers.                                                                                                     
+
+00:01:47.800 --> 00:01:51.697
+1854.
+George Boole writes logic as algebra.
+
+00:01:51.997 --> 00:01:54.426
+Until then, logic was written in words.
+
+00:01:54.726 --> 00:01:58.265
+x is white things, y is sheep,
+so xy is white sheep.
+
+00:01:58.565 --> 00:02:03.180
+Pick sheep from sheep
+and nothing changes: x times x equals x.
+
+00:02:03.180 --> 00:02:05.675
+Among numbers, only 0 and 1 do that.
+
+00:02:10.300 --> 00:02:14.318 line:10.4% position:5% align:start
+True and false become 1 and 0:                                                                                                                        
+logic that can be calculated.                                                                                                                         
+
+00:02:17.800 --> 00:02:20.830
+1865. Britain ran on coal,
+
+00:02:20.830 --> 00:02:23.130
+and steam engines
+were getting more efficient.
+
+00:02:23.412 --> 00:02:25.710
+Many expected coal use to fall.
+
+00:02:25.710 --> 00:02:28.720
+William Stanley Jevons
+argued the very contrary.
+
+00:02:29.020 --> 00:02:32.411
+Cheaper use brings many new uses,
+so the total can rise.
+
+00:02:35.800 --> 00:02:41.374 line:10.4% position:5% align:start
+Make something cheaper to use, and total use can rise.                                                                                                
+The same is now asked about AI.                                                                                                                       
+
+00:02:45.800 --> 00:02:47.819
+Five roots, from Bayes to Jevons.
+
+00:02:48.119 --> 00:02:51.720
+Next: statistics, and the idea
+of a computing machine.

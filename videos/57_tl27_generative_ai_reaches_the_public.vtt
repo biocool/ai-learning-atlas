@@ -1,0 +1,139 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/57_tl27_generative_ai_reaches_the_public.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:05.979
+The AI timeline, episode 27:
+generative AI reaches the public.
+
+00:00:06.800 --> 00:00:10.103
+We enter the ninth and last era:
+assistants and agents.
+
+00:00:11.000 --> 00:00:15.745
+Six events in ten months, from pictures
+on request to models that use tools.
+
+00:00:18.800 --> 00:00:22.760
+April 2022. OpenAI describes DALL-E 2,
+
+00:00:22.760 --> 00:00:25.060
+which paints a picture
+from a written caption.
+
+00:00:25.600 --> 00:00:28.693
+One model turns the caption
+into a summary of an image.
+
+00:00:30.100 --> 00:00:33.907
+A diffusion model starts from noise
+and removes it, step by step.
+
+00:00:35.400 --> 00:00:39.645 line:10.4% position:5% align:start
+Pictures on request, in plain words,                                                                                                                  
+but only through the company's service.                                                                                                               
+
+00:00:42.300 --> 00:00:48.058
+August 2022. Stable Diffusion is released
+as a file that anyone can download.
+
+00:00:49.100 --> 00:00:53.732
+It works on a small compressed picture,
+so one consumer graphics card is enough.
+
+00:00:56.500 --> 00:01:01.896 line:10.4% position:5% align:start
+A capable image generator leaves the companies' servers,                                                                                              
+and so does control over its use.                                                                                                                     
+
+00:01:04.300 --> 00:01:06.130
+October 2022.
+
+00:01:06.130 --> 00:01:11.359
+Models could reason step by step, or act,
+for example search, but not both together.
+
+00:01:12.500 --> 00:01:16.822
+ReAct makes the model alternate:
+a thought, an action, an observation.
+
+00:01:17.700 --> 00:01:20.260
+Here it searches twice,
+and only then answers.
+
+00:01:21.700 --> 00:01:24.572
+Real information comes in,
+so it invents less.
+
+00:01:26.100 --> 00:01:31.719 line:10.4% position:5% align:start
+Thought, action, observation:                                                                                                                         
+this loop becomes a common design for AI agents.                                                                                                      
+
+00:01:34.300 --> 00:01:41.009
+30 November 2022. OpenAI releases ChatGPT,
+free, as a research preview.
+
+00:01:41.500 --> 00:01:45.288
+Anyone with a web browser can now
+simply talk to a language model.
+
+00:01:46.000 --> 00:01:49.344
+It answers follow-up questions
+and can admit its mistakes.
+
+00:01:50.500 --> 00:01:55.384
+OpenAI warns that it sometimes writes
+plausible-sounding but incorrect answers.
+
+00:01:56.900 --> 00:02:01.224 line:10.4% position:5% align:start
+Large language models move                                                                                                                            
+from the research lab into everyday use.                                                                                                              
+
+00:02:03.800 --> 00:02:07.530
+January 2023.
+The American standards institute,
+
+00:02:07.530 --> 00:02:11.049
+NIST, publishes a framework
+for managing AI risks.
+
+00:02:11.600 --> 00:02:14.690
+Four functions: govern,
+map, measure and manage.
+
+00:02:14.690 --> 00:02:16.375
+It is voluntary, not a law.
+
+00:02:19.000 --> 00:02:22.705 line:10.4% position:5% align:start
+A shared vocabulary for AI risk,                                                                                                                      
+adopted by choice.                                                                                                                                    
+
+00:02:25.300 --> 00:02:27.050
+February 2023.
+
+00:02:27.050 --> 00:02:30.015
+Language models still struggle
+with simple arithmetic.
+
+00:02:31.100 --> 00:02:32.560
+Toolformer, from Meta,
+
+00:02:32.560 --> 00:02:36.661
+is trained to decide for itself
+when to call a tool, such as a calculator.
+
+00:02:39.900 --> 00:02:44.058 line:10.4% position:5% align:start
+Tool use becomes a skill the model learns,                                                                                                            
+not an instruction in the prompt.                                                                                                                     
+
+00:02:46.300 --> 00:02:50.180
+Pictures from text, a chat window
+for everyone, the agent loop,
+
+00:02:50.180 --> 00:02:51.234
+and a risk framework.
+
+00:02:52.300 --> 00:02:55.458
+Next, episode 28: after ChatGPT.

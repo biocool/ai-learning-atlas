@@ -1,0 +1,160 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/43_tl13_after_the_winter_statistics_and_search.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:04.304
+Episode thirteen. After the winter:
+statistics and search.
+
+00:00:05.800 --> 00:00:08.810
+The sixth era:
+statistical machine learning.
+
+00:00:08.810 --> 00:00:12.677
+Seven events in four years,
+from a search formula to a chess match.
+
+00:00:16.800 --> 00:00:20.887
+1994. How should a search
+engine rank pages for a query?
+
+00:00:21.187 --> 00:00:24.320
+A London team's formula, BM25,
+
+00:00:24.320 --> 00:00:28.991
+makes rare words count more and repeats
+count less, and corrects for page length.
+
+00:00:29.291 --> 00:00:31.484
+It became the baseline for keyword search.
+
+00:00:34.800 --> 00:00:40.941
+1995. Gerald Tesauro's TD-Gammon learns
+backgammon by playing against itself.
+
+00:00:41.240 --> 00:00:44.240
+A neural network estimates
+its chance to win.
+
+00:00:44.240 --> 00:00:46.808
+Each estimate is corrected
+towards the next one.
+
+00:00:47.108 --> 00:00:49.515
+It passed the version trained
+to copy experts.
+
+00:00:53.300 --> 00:00:58.454
+September 1995. Cortes and Vapnik
+publish the support vector machine.
+
+00:00:58.754 --> 00:01:02.610
+Many lines separate two groups.
+Theirs leaves the widest gap,
+
+00:01:02.610 --> 00:01:05.350
+held by the nearest points:
+the support vectors.
+
+00:01:05.650 --> 00:01:07.032
+A stray point is allowed.
+
+00:01:07.332 --> 00:01:11.120
+When no straight line fits,
+an added measurement allows a flat cut.
+
+00:01:11.420 --> 00:01:15.388
+A clear geometric idea,
+and one of the most studied classifiers.
+
+00:01:19.800 --> 00:01:24.586
+1996. With many inputs,
+a model's weights start to follow noise.
+
+00:01:24.886 --> 00:01:28.290
+Robert Tibshirani's lasso
+limits their total size,
+
+00:01:28.290 --> 00:01:30.506
+and some weights drop to exactly zero.
+
+00:01:30.806 --> 00:01:33.287
+Shrinking and choosing
+inputs became one step.
+
+00:01:37.800 --> 00:01:44.312
+May 1997. IBM's Deep Blue plays world
+champion Garry Kasparov over six games.
+
+00:01:44.612 --> 00:01:46.110
+Its strength is search:
+
+00:01:46.110 --> 00:01:50.199
+two hundred million positions a second,
+on chips built only for chess.
+
+00:01:50.499 --> 00:01:52.380
+Kasparov wins game one.
+
+00:01:52.380 --> 00:01:55.507
+Deep Blue wins the match,
+three and a half to two and a half.
+
+00:01:55.807 --> 00:01:57.733
+A year earlier, Kasparov had won.
+
+00:01:58.033 --> 00:02:00.215
+A landmark for search, not for learning.
+
+00:02:03.800 --> 00:02:08.137
+1997. Networks that read
+a sentence word by word forget.
+
+00:02:08.437 --> 00:02:11.880
+The training signal fades
+as it is passed back through the steps.
+
+00:02:12.180 --> 00:02:16.710
+Hochreiter and Schmidhuber add
+a memory cell that keeps its value,
+
+00:02:16.710 --> 00:02:19.025
+and gates that learn
+when to store and use it.
+
+00:02:19.325 --> 00:02:23.466
+It links events a thousand steps apart:
+a memory that does not fade.
+
+00:02:23.766 --> 00:02:27.478
+In 2016, Google's translation system
+was built from it.
+
+00:02:30.300 --> 00:02:32.250
+August 1997.
+
+00:02:32.250 --> 00:02:36.516
+Freund and Schapire's AdaBoost trains
+simple rules one after another.
+
+00:02:36.816 --> 00:02:39.566
+The points one rule gets
+wrong weigh more for the next.
+
+00:02:39.825 --> 00:02:42.469
+Together, weak rules vote
+as one strong rule.
+
+00:02:42.769 --> 00:02:45.433
+That year, the first Harry Potter
+novel appears.
+
+00:02:49.300 --> 00:02:50.790
+Seven events, seen.
+
+00:02:50.790 --> 00:02:53.986
+Next, episode fourteen:
+the web and the ensembles.

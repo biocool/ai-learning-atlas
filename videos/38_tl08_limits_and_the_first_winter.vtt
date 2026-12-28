@@ -1,0 +1,128 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/38_tl08_limits_and_the_first_winter.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:03.352
+Episode eight:
+limits and the first winter.
+
+00:00:06.300 --> 00:00:09.190
+We leave the birth of AI
+for its first winter.
+
+00:00:09.190 --> 00:00:13.328
+Six events: two hard verdicts,
+and four ideas that outlast them.
+
+00:00:18.300 --> 00:00:21.370
+1969. In the book Perceptrons,
+
+00:00:21.370 --> 00:00:26.009
+Minsky and Papert prove what a single
+layer of model neurons cannot compute.
+
+00:00:26.309 --> 00:00:29.843
+Take exclusive or:
+yes when exactly one input is on.
+
+00:00:30.143 --> 00:00:34.476
+No straight line separates yes from no.
+A hidden layer of two units does.
+
+00:00:36.100 --> 00:00:40.706 line:10.4% position:5% align:start
+A proof about one layer was widely read                                                                                                               
+as a verdict on all neural networks.                                                                                                                  
+
+00:00:47.800 --> 00:00:51.450
+1971.
+Shakey the robot must plan its moves.
+
+00:00:51.750 --> 00:00:54.340
+STRIPS writes each action as three lists:
+
+00:00:54.340 --> 00:00:57.140
+what must be true first,
+what it deletes, what it adds.
+
+00:00:57.440 --> 00:00:59.136
+Everything else stays as it was.
+
+00:01:00.000 --> 00:01:04.852 line:10.4% position:5% align:start
+An action is what it needs, deletes and adds.                                                                                                         
+Planners still use STRIPS operators.                                                                                                                  
+
+00:01:08.800 --> 00:01:14.340
+1972. Terry Winograd's program
+SHRDLU chats in typed English
+
+00:01:14.340 --> 00:01:16.403
+about a simulated table of blocks.
+
+00:01:16.703 --> 00:01:20.514
+Told to grasp the pyramid, it replies
+that it does not know which one.
+
+00:01:21.000 --> 00:01:26.303 line:10.4% position:5% align:start
+Hand-written knowledge went far in a tiny world.                                                                                                      
+It did not stretch to the whole of language.                                                                                                          
+
+00:01:32.800 --> 00:01:38.530
+1973. Britain's research council asks
+the mathematician James Lighthill
+
+00:01:38.530 --> 00:01:40.402
+to judge AI research.
+
+00:01:40.702 --> 00:01:42.416
+He finds its promises unkept,
+
+00:01:42.416 --> 00:01:45.591
+and names a cause:
+the combinatorial explosion.
+
+00:01:45.891 --> 00:01:51.200
+With 30 choices at each step, six steps
+ahead means over 700 million paths.
+
+00:01:52.200 --> 00:01:58.887 line:10.4% position:5% align:start
+Lighthill judged that methods proven on toy problems                                                                                                  
+would not scale. Funding fell: the first AI winter.                                                                                                   
+
+00:02:02.300 --> 00:02:07.893
+1975. At Stanford, MYCIN advises doctors
+on antibiotics.
+
+00:02:08.193 --> 00:02:12.292
+It holds about 200 if-then rules,
+each with a certainty factor.
+
+00:02:12.592 --> 00:02:16.879
+It reasons backwards from a goal
+to its questions, and can say why it asks.
+
+00:02:18.500 --> 00:02:24.299 line:10.4% position:5% align:start
+Expert knowledge as rules, kept apart from the reasoning:                                                                                             
+the model for later expert systems.                                                                                                                   
+
+00:02:28.300 --> 00:02:34.920
+1977. Three statisticians publish the EM
+algorithm, for data with a hidden part.
+
+00:02:35.220 --> 00:02:38.030
+It alternates two steps
+until the answer settles.
+
+00:02:39.500 --> 00:02:41.990 line:10.4% position:5% align:start
+Guess the hidden part,                                                                                                                                
+refit, repeat.                                                                                                                                        
+
+00:02:41.990 --> 00:02:46.199 line:10.4% position:5% align:start
+Statistics kept advancing                                                                                                                             
+while symbolic AI held the headlines.                                                                                                                 
+
+00:02:47.800 --> 00:02:52.953
+Planning, rules and statistics moved on.
+Next: expert systems and big money.

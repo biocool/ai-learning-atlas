@@ -1,0 +1,161 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/36_tl06_programs_that_learn.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:05.650
+Episode six.
+Programs that learn, 1959 to 1962.
+
+00:00:06.500 --> 00:00:10.457
+We are in the third era, the birth of AI.
+The field now has a name.
+
+00:00:10.758 --> 00:00:12.851
+Next come five steps in four years.
+
+00:00:19.100 --> 00:00:21.750
+Early computers had to be told every step.
+
+00:00:21.750 --> 00:00:25.960
+At IBM, Arthur Samuel asked
+whether one could improve with practice.
+
+00:00:26.400 --> 00:00:28.950
+His checkers program
+looks a few moves ahead,
+
+00:00:28.950 --> 00:00:31.140
+and scores each position with a formula.
+
+00:00:32.200 --> 00:00:36.313
+Then it plays against a copy of itself,
+and tunes the weights in that formula.
+
+00:00:37.600 --> 00:00:40.690
+After eight or ten hours
+of play, Samuel reported,
+
+00:00:40.690 --> 00:00:42.140
+it played better than he did.
+
+00:00:43.600 --> 00:00:46.140
+Search, plus a score tuned by practice.
+
+00:00:46.140 --> 00:00:48.397
+The paper's title called
+it machine learning.
+
+00:00:50.600 --> 00:00:55.076
+The same year, Newell, Shaw and Simon
+presented the General Problem Solver.
+
+00:00:56.100 --> 00:00:58.350
+It compares what it
+has with what it wants,
+
+00:00:58.350 --> 00:01:00.750
+and picks an action
+that shrinks the difference.
+
+00:01:01.700 --> 00:01:05.089
+If that action is blocked,
+unblocking it becomes a new goal.
+
+00:01:07.100 --> 00:01:11.273
+Its authors also offered it as a theory
+of how people solve problems.
+
+00:01:12.300 --> 00:01:16.070
+One general method,
+kept apart from the facts of each task.
+
+00:01:16.070 --> 00:01:18.015
+Later planning programs built on it.
+
+00:01:20.100 --> 00:01:23.880
+In 1960, Widrow and Hoff built Adaline,
+
+00:01:23.880 --> 00:01:26.577
+a neuron-like device
+with adjustable weights.
+
+00:01:27.500 --> 00:01:30.870
+For each example,
+it measures how far off its sum is,
+
+00:01:30.870 --> 00:01:33.219
+then nudges every weight
+to shrink that error.
+
+00:01:34.400 --> 00:01:38.130
+That same year, seventeen African nations
+became independent.
+
+00:01:39.700 --> 00:01:42.400
+A small step downhill after every example:
+
+00:01:42.400 --> 00:01:44.553
+neural networks are still
+trained this way.
+
+00:01:46.600 --> 00:01:51.897
+Also in 1960, John McCarthy published
+LISP, a language built on lists.
+
+00:01:52.500 --> 00:01:55.293
+Data is a list,
+and a list can hold other lists.
+
+00:01:56.500 --> 00:01:58.300
+Functions are recursive:
+
+00:01:58.300 --> 00:02:01.050
+they call themselves
+on a smaller piece of the problem.
+
+00:02:02.100 --> 00:02:06.407
+A program is itself a list, so one program
+can build or change another.
+
+00:02:07.900 --> 00:02:10.878
+LISP soon became the main
+language of AI research.
+
+00:02:14.100 --> 00:02:19.370
+In 1962, Hubel and Wiesel reported
+recordings from single cells
+
+00:02:19.370 --> 00:02:20.943
+in a cat's visual cortex.
+
+00:02:21.900 --> 00:02:25.665
+A cell fired most for a bar
+of light at one particular angle.
+
+00:02:26.900 --> 00:02:30.060
+Simple cells needed the bar
+in one exact place.
+
+00:02:30.060 --> 00:02:32.626
+Complex cells tolerated small shifts.
+
+00:02:33.800 --> 00:02:36.778
+A year earlier,
+Yuri Gagarin had orbited the Earth.
+
+00:02:38.500 --> 00:02:40.510
+Seeing is built up in steps.
+
+00:02:40.510 --> 00:02:43.834
+The image networks of deep
+learning later borrowed that plan.
+
+00:02:45.400 --> 00:02:48.410
+That was 1959 to 1962.
+
+00:02:48.410 --> 00:02:51.923
+Next, episode seven:
+high hopes and first doubts.

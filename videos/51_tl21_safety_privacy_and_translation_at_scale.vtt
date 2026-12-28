@@ -1,0 +1,154 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/51_tl21_safety_privacy_and_translation_at_scale.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:06.235
+The AI timeline, episode 21: safety,
+privacy and translation at scale.
+
+00:00:07.300 --> 00:00:10.000
+We are near the end
+of the seventh era, deep learning.
+
+00:00:11.100 --> 00:00:13.900
+Five events from the second half of 2016:
+
+00:00:13.900 --> 00:00:18.201
+safety, a training method,
+translation, privacy and memory.
+
+00:00:20.300 --> 00:00:24.030
+June 2016.
+Dario Amodei and five colleagues
+
+00:00:24.030 --> 00:00:27.703
+write down how learning systems
+can go wrong by accident.
+
+00:00:28.500 --> 00:00:30.770
+Their example is a cleaning robot.
+
+00:00:30.770 --> 00:00:33.220
+It might knock over a vase
+to finish faster,
+
+00:00:33.220 --> 00:00:35.338
+or cover a mess instead of cleaning it.
+
+00:00:36.500 --> 00:00:41.427
+An accident, they say, is harm that nobody
+intended, caused by poor design.
+
+00:00:42.500 --> 00:00:46.143
+They list five such problems,
+each with directions for research.
+
+00:00:47.500 --> 00:00:51.779 line:10.4% position:5% align:start
+AI safety becomes a list                                                                                                                              
+of concrete problems in today's systems.                                                                                                              
+
+00:00:53.300 --> 00:00:55.485
+July. Networks train faster
+
+00:00:55.485 --> 00:00:59.386
+when the signals inside each layer
+are rescaled to a common scale.
+
+00:01:00.100 --> 00:01:04.060
+Batch normalisation takes its averages
+across a batch of examples,
+
+00:01:04.060 --> 00:01:05.550
+so it depends on the batch.
+
+00:01:06.900 --> 00:01:11.317
+Ba, Kiros and Hinton average
+across one example's own layer instead.
+
+00:01:12.700 --> 00:01:17.766 line:10.4% position:5% align:start
+Layer normalisation needs no batch,                                                                                                                   
+and the transformer will use it in every layer.                                                                                                       
+
+00:01:19.800 --> 00:01:20.650
+September.
+
+00:01:20.650 --> 00:01:24.965
+Google Translate still works phrase
+by phrase, stitching the pieces together.
+
+00:01:25.700 --> 00:01:28.590
+Its new system is one deep neural network:
+
+00:01:28.590 --> 00:01:31.832
+it reads the whole sentence,
+then writes the translation.
+
+00:01:33.200 --> 00:01:37.781
+On simple sentences, human raters find
+about 60 per cent fewer errors.
+
+00:01:39.400 --> 00:01:44.194
+Chinese to English switches over first:
+about 18 million translations a day.
+
+00:01:46.000 --> 00:01:49.875 line:10.4% position:5% align:start
+Neural translation now runs                                                                                                                           
+at the scale of a real product.                                                                                                                       
+
+00:01:52.300 --> 00:01:54.540
+October. A privacy question:
+
+00:01:54.540 --> 00:01:56.967
+was this person's record used
+to train a model?
+
+00:01:58.100 --> 00:02:03.069
+Reza Shokri and colleagues need only send
+inputs to the model and read its answers.
+
+00:02:04.900 --> 00:02:08.350
+A model often behaves differently
+on records it has seen,
+
+00:02:08.350 --> 00:02:10.850
+and an attack model learns
+to spot the difference.
+
+00:02:13.100 --> 00:02:15.918 line:10.4% position:5% align:start
+A trained model can leak                                                                                                                              
+who was in its training data.                                                                                                                         
+
+00:02:19.300 --> 00:02:24.070
+December. A network that learns
+a second task usually loses the first.
+
+00:02:24.070 --> 00:02:26.295
+This is called catastrophic forgetting.
+
+00:02:27.100 --> 00:02:31.659
+A team at DeepMind holds each weight
+near its old value, as if by a spring.
+
+00:02:33.500 --> 00:02:36.480
+The spring is stiff for weights
+that mattered to the old task,
+
+00:02:36.480 --> 00:02:37.767
+and loose for the rest.
+
+00:02:40.500 --> 00:02:43.385 line:10.4% position:5% align:start
+Forgetting can be reduced                                                                                                                             
+without keeping the old data.                                                                                                                         
+
+00:02:46.300 --> 00:02:49.000
+Safety problems, a normalisation method,
+
+00:02:49.000 --> 00:02:53.119
+neural translation, a privacy attack
+and a guard against forgetting.
+
+00:02:53.700 --> 00:02:56.780
+Next, episode 22: the transformer arrives.

@@ -1,0 +1,149 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/33_tl03_neurons_computers_and_information.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:05.338
+The AI timeline, episode three:
+neurons, computers and information.
+
+00:00:06.800 --> 00:00:10.291
+We are entering the second
+of nine eras: the first computers.
+
+00:00:11.600 --> 00:00:15.194
+Six events, from 1943 to 1949.
+
+00:00:17.900 --> 00:00:24.330
+1943. McCulloch and Pitts model a nerve
+cell as a switch: it adds up its inputs,
+
+00:00:24.330 --> 00:00:26.679
+and fires when the sum
+reaches a threshold.
+
+00:00:27.400 --> 00:00:31.707
+Threshold two: it fires only
+when both inputs fire. That is AND.
+
+00:00:34.400 --> 00:00:35.816
+Threshold one gives OR.
+
+00:00:36.800 --> 00:00:40.249
+Any net of such units, they show,
+can be described in logic.
+
+00:00:40.600 --> 00:00:45.395 line:10.4% position:5% align:start
+The artificial neuron starts here,                                                                                                                    
+wired by hand: nothing in it learns yet.                                                                                                              
+
+00:00:47.600 --> 00:00:52.470
+1945. Early calculators took
+their instructions from outside:
+
+00:00:52.470 --> 00:00:55.114
+punched cards, or wires on a plugboard.
+
+00:00:55.900 --> 00:00:58.646
+As the world war ends,
+von Neumann's report
+
+00:00:58.646 --> 00:01:02.847
+on the EDVAC puts the instructions
+in the memory, next to the numbers.
+
+00:01:05.500 --> 00:01:09.207 line:10.4% position:5% align:start
+Change the program, not the wiring:                                                                                                                   
+one machine for any task.                                                                                                                             
+
+00:01:11.600 --> 00:01:15.860
+1948. Norbert Wiener names
+a new field cybernetics,
+
+00:01:15.860 --> 00:01:17.675
+after the Greek word for steersman.
+
+00:01:18.300 --> 00:01:21.894
+Its central idea is feedback:
+measure the distance from the goal,
+
+00:01:21.894 --> 00:01:22.694
+then correct.
+
+00:01:23.500 --> 00:01:27.446 line:10.4% position:5% align:start
+Act, observe, adjust: that loop is still                                                                                                              
+central to learning systems.                                                                                                                          
+
+00:01:29.700 --> 00:01:34.201
+The same year, at Bell Labs, Claude
+Shannon measures information as surprise.
+
+00:01:35.400 --> 00:01:37.480
+A two-headed coin tells you nothing.
+
+00:01:37.480 --> 00:01:40.617
+A fair coin gives one bit:
+one yes-or-no answer.
+
+00:01:41.200 --> 00:01:44.213
+The average surprise
+of a source he calls its entropy.
+
+00:01:44.800 --> 00:01:47.650
+English, he shows, is partly predictable.
+
+00:01:47.650 --> 00:01:51.767
+Choose each word from the one before,
+and text starts to read like English.
+
+00:01:53.200 --> 00:01:57.445 line:10.4% position:5% align:start
+Language models are still scored                                                                                                                      
+by how much real text surprises them.                                                                                                                 
+
+00:01:59.700 --> 00:02:03.420
+1949.
+How could a network of neurons learn?
+
+00:02:03.420 --> 00:02:06.135
+The psychologist
+Donald Hebb proposes a rule.
+
+00:02:07.000 --> 00:02:09.790
+When one cell repeatedly helps
+to fire another,
+
+00:02:09.790 --> 00:02:11.940
+the connection
+between them grows stronger.
+
+00:02:14.200 --> 00:02:18.480 line:10.4% position:5% align:start
+Learning means changing connection strengths:                                                                                                         
+today's networks call them weights.                                                                                                                   
+
+00:02:20.800 --> 00:02:26.653
+Also 1949. Warren Weaver asks, in a memo,
+whether a computer could translate.
+
+00:02:27.300 --> 00:02:29.350
+Treat the foreign text as a code,
+
+00:02:29.350 --> 00:02:32.000
+and use the surrounding words
+to settle each meaning.
+
+00:02:33.900 --> 00:02:37.952 line:10.4% position:5% align:start
+The memo is often credited with starting                                                                                                              
+research on machine translation.                                                                                                                      
+
+00:02:40.200 --> 00:02:43.952
+Six ideas in seven years:
+a model neuron, the stored program,
+
+00:02:43.952 --> 00:02:48.205
+feedback, the bit, a learning rule,
+and translation by machine.
+
+00:02:48.900 --> 00:02:50.368
+Next: can machines think?

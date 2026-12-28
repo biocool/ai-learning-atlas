@@ -1,0 +1,162 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/59_tl29_tools_tests_and_rules.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:04.977
+The AI timeline, episode 29:
+tools, tests and rules.
+
+00:00:06.300 --> 00:00:09.031
+We are in the ninth era,
+assistants and agents.
+
+00:00:09.331 --> 00:00:13.039
+Seven events in fourteen months:
+new tools, a hard test,
+
+00:00:13.039 --> 00:00:15.130
+and the first rules from governments.
+
+00:00:18.300 --> 00:00:19.970
+May 2023.
+
+00:00:19.970 --> 00:00:24.074
+Tuning a model on human preferences
+needed a second model, a scorer.
+
+00:00:24.374 --> 00:00:27.570
+A Stanford team trains directly
+on pairs of answers:
+
+00:00:27.570 --> 00:00:29.512
+one preferred, one rejected.
+
+00:00:29.812 --> 00:00:32.883 line:10.4% position:5% align:start
+Preference tuning can work                                                                                                                            
+without a separate scoring model.                                                                                                                     
+
+00:00:37.300 --> 00:00:41.122
+June 2023.
+A language model only writes text.
+
+00:00:41.422 --> 00:00:44.870
+Before this, developers had to pick
+requests out of free text.
+
+00:00:45.170 --> 00:00:48.459
+OpenAI lets developers describe
+their own functions to it.
+
+00:00:48.759 --> 00:00:51.910
+The model replies
+with a function name and arguments,
+
+00:00:51.910 --> 00:00:53.772
+and the application runs the call.
+
+00:00:54.072 --> 00:00:58.168 line:10.4% position:5% align:start
+The model asks, the application acts:                                                                                                                 
+the basic loop of tool use.                                                                                                                           
+
+00:01:01.800 --> 00:01:06.310
+September 2023.
+A server answers many requests at once,
+
+00:01:06.310 --> 00:01:08.716
+and each one holds
+a growing block of memory.
+
+00:01:09.016 --> 00:01:13.381
+A Berkeley-led team stores it
+in small pages, as operating systems do.
+
+00:01:13.681 --> 00:01:16.854 line:10.4% position:5% align:start
+Less wasted memory,                                                                                                                                   
+and two to four times the throughput.                                                                                                                 
+
+00:01:21.800 --> 00:01:23.520
+October 2023.
+
+00:01:23.520 --> 00:01:26.386
+Older coding tests asked
+for one short function.
+
+00:01:26.686 --> 00:01:30.611
+SWE-bench gives a model a whole project
+and a real bug report.
+
+00:01:30.911 --> 00:01:33.918
+It counts as solved only
+if the project's tests pass.
+
+00:01:34.218 --> 00:01:36.386
+The best model fixes under two per cent.
+
+00:01:36.686 --> 00:01:40.533 line:10.4% position:5% align:start
+Real software work becomes the test,                                                                                                                  
+and models start near zero.                                                                                                                           
+
+00:01:44.800 --> 00:01:49.550
+30 October 2023.
+An American executive order
+
+00:01:49.550 --> 00:01:54.229
+has developers of the most capable models
+report safety tests to the government.
+
+00:01:54.529 --> 00:01:58.640 line:10.4% position:5% align:start
+An order, not a law:                                                                                                                                  
+it was revoked in January 2025.                                                                                                                       
+
+00:02:02.800 --> 00:02:03.690
+Two days later,
+
+00:02:03.690 --> 00:02:07.960
+28 countries and the European Union
+issue one declaration,
+
+00:02:07.960 --> 00:02:10.200
+the United States and China among them.
+
+00:02:10.500 --> 00:02:13.391
+It warns of serious,
+even catastrophic, harm.
+
+00:02:13.691 --> 00:02:15.391
+The countries agree to meet again.
+
+00:02:15.614 --> 00:02:18.704 line:10.4% position:5% align:start
+A shared statement of concern,                                                                                                                        
+with no binding rules.                                                                                                                                
+
+00:02:22.800 --> 00:02:28.827
+July 2024. The European Union publishes
+the AI Act, a law built on risk.
+
+00:02:29.127 --> 00:02:30.950
+Social scoring is banned.
+
+00:02:30.950 --> 00:02:34.745
+Sorting job applications is high risk,
+with strict duties.
+
+00:02:35.045 --> 00:02:36.930
+Chatbots must say they are machines.
+
+00:02:37.230 --> 00:02:39.070
+Spam filters get no new rules.
+
+00:02:39.370 --> 00:02:42.865 line:10.4% position:5% align:start
+In Europe's AI Act, the riskier the use,                                                                                                              
+the stricter the rules.                                                                                                                               
+
+00:02:48.800 --> 00:02:52.083
+Tools, a hard test,
+and three answers from governments.
+
+00:02:52.383 --> 00:02:55.542
+Next, episode thirty:
+reasoning models and agents.

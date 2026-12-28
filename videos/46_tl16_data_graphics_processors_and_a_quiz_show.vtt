@@ -1,0 +1,144 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/46_tl16_data_graphics_processors_and_a_quiz_show.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:01.920
+Episode sixteen.
+
+00:00:01.920 --> 00:00:04.559
+Data, graphics processors and a quiz show.
+
+00:00:05.800 --> 00:00:09.450
+The sixth era,
+statistical machine learning, is ending.
+
+00:00:09.450 --> 00:00:12.840
+Six events in three years prepare
+the ground for deep learning:
+
+00:00:12.840 --> 00:00:15.216
+data, hardware and simpler parts.
+
+00:00:17.300 --> 00:00:20.815
+January 2009. Labels cost expert time.
+
+00:00:21.115 --> 00:00:23.720
+Burr Settles surveys active learning:
+
+00:00:23.720 --> 00:00:28.317
+the model picks which examples a person
+labels, often those it is least sure of.
+
+00:00:28.617 --> 00:00:32.444
+Sometimes that saves labels,
+the report says, and sometimes not.
+
+00:00:37.800 --> 00:00:43.400
+June 2009. On ordinary processors,
+training a large network takes weeks,
+
+00:00:43.400 --> 00:00:44.853
+so models stay small.
+
+00:00:45.153 --> 00:00:50.700
+At Stanford, Raina, Madhavan and Ng move
+the arithmetic to graphics processors,
+
+00:00:50.700 --> 00:00:52.619
+which do many small sums at once.
+
+00:00:52.919 --> 00:00:56.760
+Weeks become about a day.
+Much larger networks are now practical.
+
+00:01:00.300 --> 00:01:04.865
+The same month, Jia Deng, Fei-Fei Li
+and colleagues present ImageNet.
+
+00:01:05.165 --> 00:01:10.370
+It follows WordNet, a dictionary arranged
+as a tree: German shepherd under dog,
+
+00:01:10.370 --> 00:01:11.499
+dog under mammal.
+
+00:01:11.799 --> 00:01:14.630
+Search engines supply candidate pictures.
+
+00:01:14.630 --> 00:01:18.872
+Paid online workers check every one:
+3.2 million so far.
+
+00:01:19.172 --> 00:01:24.331
+From 2010, a yearly contest on a thousand
+categories becomes the standard test.
+
+00:01:24.631 --> 00:01:28.130
+Data at this scale lets large
+models be trained and compared.
+
+00:01:32.800 --> 00:01:36.026
+2010.
+An artificial neuron adds up its inputs
+
+00:01:36.026 --> 00:01:38.651
+and passes the sum
+through a small function.
+
+00:01:38.951 --> 00:01:41.380
+The usual one is a smooth S curve,
+
+00:01:41.380 --> 00:01:43.844
+and deep networks built
+on it are hard to train.
+
+00:01:44.144 --> 00:01:46.250
+Two papers use something simpler:
+
+00:01:46.250 --> 00:01:49.487
+keep a positive sum,
+turn a negative one into zero.
+
+00:01:49.787 --> 00:01:53.637
+A simpler neuron makes deep
+networks faster and easier to train.
+
+00:01:59.800 --> 00:02:04.610
+2011. Classical methods sit in separate
+programs, each used differently.
+
+00:02:04.910 --> 00:02:10.200
+The scikit-learn paper describes one free
+Python library where every model is fitted
+
+00:02:10.200 --> 00:02:11.480
+and used the same way.
+
+00:02:11.780 --> 00:02:14.335
+Swapping models becomes a one-line change.
+
+00:02:19.800 --> 00:02:21.450
+February 2011.
+
+00:02:21.450 --> 00:02:26.815
+On television, IBM's Watson plays the quiz
+show Jeopardy against two champions.
+
+00:02:27.115 --> 00:02:31.717
+For each clue it scores possible answers,
+and buzzes only when confident enough.
+
+00:02:32.017 --> 00:02:36.162
+Watson wins, yet answers Toronto
+to a clue about American cities.
+
+00:02:36.462 --> 00:02:41.113
+A machine answered open questions in plain
+English, and judged how sure it was.
+
+00:02:47.300 --> 00:02:52.091
+Six events, seen. Next, episode seventeen:
+the break, deep networks win.

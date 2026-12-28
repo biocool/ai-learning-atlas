@@ -1,0 +1,158 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/41_tl11_what_networks_can_do.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:02.922
+Episode eleven. What networks can do.
+
+00:00:06.300 --> 00:00:10.997
+The fifth era. One year, 1989,
+the year the Berlin Wall opens.
+
+00:00:11.297 --> 00:00:14.597
+Four results on what neural
+networks can and cannot do.
+
+00:00:19.300 --> 00:00:24.371
+1989. At Bell Labs,
+Yann LeCun and colleagues teach a network
+
+00:00:24.371 --> 00:00:26.704
+to read handwritten zip codes
+from real mail.
+
+00:00:27.004 --> 00:00:30.596
+Each digit arrives as a grid
+of 16 by 16 pixels.
+
+00:00:30.896 --> 00:00:34.738
+Wiring every pixel to every unit
+works poorly on new digits.
+
+00:00:35.038 --> 00:00:38.450
+Instead, one small detector
+slides across the image,
+
+00:00:38.450 --> 00:00:41.570
+reusing the same 25 weights
+at every position.
+
+00:00:41.870 --> 00:00:45.911
+It finds a stroke wherever it sits.
+That is a convolutional network.
+
+00:00:46.211 --> 00:00:51.062
+Trained by backpropagation, it misreads
+five percent of digits it has never seen.
+
+00:00:51.362 --> 00:00:54.915
+A network shaped for images
+learned a real task, end to end.
+
+00:00:55.215 --> 00:00:57.905
+That design leads
+to today's image recognition.
+
+00:01:02.800 --> 00:01:08.688
+Also in 1989, Christopher Watkins's
+Cambridge thesis introduces Q-learning.
+
+00:01:08.988 --> 00:01:12.224
+Picture a mouse in a maze,
+with cheese only at the exit.
+
+00:01:12.524 --> 00:01:15.966
+An agent keeps a score
+for every action in every situation.
+
+00:01:16.266 --> 00:01:20.110
+After each step, it nudges that score
+toward the reward it got,
+
+00:01:20.110 --> 00:01:22.211
+plus the best score it expects next.
+
+00:01:22.511 --> 00:01:24.510
+No model of the world is needed.
+
+00:01:24.510 --> 00:01:27.709
+Value flows backward
+from the reward, step by step.
+
+00:01:28.009 --> 00:01:32.600
+In 1992, Watkins and Dayan
+prove it finds the best scores,
+
+00:01:32.600 --> 00:01:34.499
+if every action keeps being tried.
+
+00:01:34.799 --> 00:01:37.790
+Learning from reward
+alone became practical.
+
+00:01:37.790 --> 00:01:40.381
+A neural version later
+learned Atari games.
+
+00:01:46.300 --> 00:01:47.220
+The same year,
+
+00:01:47.220 --> 00:01:51.540
+Michael McCloskey and Neal Cohen test
+whether networks remember like people.
+
+00:01:51.840 --> 00:01:56.144
+A network learns the ones addition facts,
+then is trained only on the twos.
+
+00:01:56.444 --> 00:02:00.689
+The new training overwrites the old.
+The ones facts are lost almost at once.
+
+00:02:00.989 --> 00:02:03.928
+Trained on both sets together,
+the network keeps both.
+
+00:02:04.228 --> 00:02:06.770
+They call it catastrophic interference.
+
+00:02:06.770 --> 00:02:09.631
+It is still the central problem
+of continual learning.
+
+00:02:16.300 --> 00:02:20.296
+Finally, a proof, from Cybenko,
+and from Hornik, Stinchcombe and White.
+
+00:02:20.596 --> 00:02:22.880
+One hidden layer, with enough units,
+
+00:02:22.880 --> 00:02:26.406
+can approximate any continuous
+function as closely as you like.
+
+00:02:26.706 --> 00:02:30.774
+Picture a curve built from S-shaped steps:
+more steps, closer fit.
+
+00:02:31.074 --> 00:02:33.920
+But the proof only says
+such a network exists.
+
+00:02:33.920 --> 00:02:37.296
+It may be astronomically large,
+and training may never find it.
+
+00:02:37.596 --> 00:02:41.222
+What networks can represent was settled.
+How to train them was not.
+
+00:02:47.800 --> 00:02:51.200
+Four results, one year.
+Next, episode twelve:
+
+00:02:51.200 --> 00:02:53.565
+sequences and statistics for language.

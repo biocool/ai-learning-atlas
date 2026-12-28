@@ -1,0 +1,171 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/48_tl18_networks_that_generate_and_translate.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:04.024
+Episode eighteen.
+Networks that generate and translate.
+
+00:00:05.800 --> 00:00:09.372
+The deep learning era, 2014 to early 2015.
+
+00:00:09.672 --> 00:00:10.840
+Seven events:
+
+00:00:10.840 --> 00:00:14.831
+networks begin to make images,
+translate sentences and play games.
+
+00:00:17.300 --> 00:00:22.402
+June 2014. Ian Goodfellow and colleagues
+train two networks against each other.
+
+00:00:22.702 --> 00:00:25.850
+A generator turns random numbers
+into fake samples.
+
+00:00:26.150 --> 00:00:28.951
+A discriminator tries
+to tell them from real data.
+
+00:00:29.251 --> 00:00:32.006
+The paper compares them
+to counterfeiters and police.
+
+00:00:32.306 --> 00:00:35.936
+Each forces the other to improve,
+until the fakes pass for real.
+
+00:00:36.236 --> 00:00:38.680
+A network could now learn
+to make new data,
+
+00:00:38.680 --> 00:00:41.434
+with no formula
+for what real data looks like.
+
+00:00:46.800 --> 00:00:51.455
+September 2014. Two papers translate
+with a single neural network.
+
+00:00:51.755 --> 00:00:56.110
+In one, a network reads the sentence
+into one fixed list of numbers,
+
+00:00:56.110 --> 00:00:58.467
+and a second writes
+the translation from it.
+
+00:00:58.767 --> 00:01:01.738
+Short sentence or long,
+the list is the same size.
+
+00:01:02.038 --> 00:01:05.430
+Bahdanau, Cho and Bengio call
+that fixed list a bottleneck.
+
+00:01:05.730 --> 00:01:09.180
+Their network looks back at the source
+words for each word it writes.
+
+00:01:09.460 --> 00:01:13.739
+Where French reverses the English word
+order, it looks at the last word first.
+
+00:01:14.039 --> 00:01:15.135
+This is attention.
+
+00:01:15.435 --> 00:01:18.890
+Three years later, the transformer is
+built on attention alone.
+
+00:01:28.300 --> 00:01:29.940
+December 2014.
+
+00:01:29.940 --> 00:01:32.768
+Training nudges every weight
+a small step downhill.
+
+00:01:33.068 --> 00:01:36.760
+Kingma and Ba's Adam sets
+each weight's own step size,
+
+00:01:36.760 --> 00:01:38.510
+from the slopes it has seen lately.
+
+00:01:38.732 --> 00:01:40.800
+A steady slope, a longer stride.
+
+00:01:40.800 --> 00:01:42.972
+A slope that keeps flipping,
+a shorter one.
+
+00:01:43.272 --> 00:01:44.534
+Less tuning by hand.
+
+00:01:47.300 --> 00:01:51.350
+2015. Engineers at Google warn
+about technical debt:
+
+00:01:51.350 --> 00:01:53.293
+shortcuts that cost more later.
+
+00:01:53.593 --> 00:01:57.240
+In a real system,
+the learning code is a tiny fraction.
+
+00:01:57.240 --> 00:02:01.554
+Data, configuration and monitoring
+around it need constant upkeep.
+
+00:02:04.300 --> 00:02:10.380
+February 2015. Ioffe and Szegedy rescale
+each layer's inputs to one standard scale,
+
+00:02:10.380 --> 00:02:11.466
+batch by batch.
+
+00:02:11.766 --> 00:02:13.799
+Training tolerates much bigger steps.
+
+00:02:14.099 --> 00:02:17.250
+Their image classifier
+reaches the same accuracy
+
+00:02:17.250 --> 00:02:19.531
+in fourteen times fewer training steps.
+
+00:02:22.300 --> 00:02:27.449
+The same month, DeepMind's deep Q-network
+learns Atari games by trial and error.
+
+00:02:27.749 --> 00:02:30.285
+It is given only the screen
+pixels and the score.
+
+00:02:30.585 --> 00:02:34.281
+The network scores each joystick move
+by the reward it expects.
+
+00:02:34.581 --> 00:02:36.320
+Across forty-nine games,
+
+00:02:36.320 --> 00:02:39.440
+it plays about as well as a professional
+human tester,
+
+00:02:39.440 --> 00:02:41.445
+with the same settings for every game.
+
+00:02:41.745 --> 00:02:43.268
+One learner, many tasks.
+
+00:02:48.300 --> 00:02:49.850
+Seven events, seen.
+
+00:02:49.850 --> 00:02:54.418
+Next, episode nineteen: deeper networks,
+open tools, new laboratories.

@@ -1,0 +1,148 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/39_tl09_expert_systems_and_big_money.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:03.471
+Episode nine.
+Expert systems and big money.
+
+00:00:05.800 --> 00:00:10.290
+The fifth era: expert systems.
+Seven events in six years.
+
+00:00:10.290 --> 00:00:13.665
+Rules go to work in industry,
+governments spend heavily,
+
+00:00:13.665 --> 00:00:15.703
+and neural networks quietly return.
+
+00:00:17.800 --> 00:00:23.459
+1980. Digital Equipment builds each VAX
+computer to order, from hundreds of parts.
+
+00:00:23.759 --> 00:00:27.697
+John McDermott's program R1
+holds the engineers' know-how
+
+00:00:27.697 --> 00:00:32.709
+as 772 if-then rules,
+and configures real orders.
+
+00:00:33.009 --> 00:00:36.303
+An expert system had paid its way,
+and industry noticed.
+
+00:00:40.800 --> 00:00:43.810
+April 1980. Shift a letter sideways,
+
+00:00:43.810 --> 00:00:46.347
+and early pattern machines
+see a different input.
+
+00:00:46.647 --> 00:00:50.757
+Kunihiko Fukushima's neocognitron
+stacks two kinds of cells.
+
+00:00:51.057 --> 00:00:53.200
+S-cells detect a small feature.
+
+00:00:53.200 --> 00:00:56.244
+C-cells respond wherever
+it appears nearby.
+
+00:00:56.544 --> 00:01:00.419
+Convolutional networks, which later
+read images, have their roots here.
+
+00:01:04.300 --> 00:01:09.360
+1982. Japan's trade ministry
+launches a ten-year project:
+
+00:01:09.360 --> 00:01:11.222
+Fifth Generation computers.
+
+00:01:11.522 --> 00:01:16.016
+They should reason in logic over stored
+knowledge, on many processors at once.
+
+00:01:16.316 --> 00:01:18.110
+Abroad it reads as a threat.
+
+00:01:18.110 --> 00:01:21.628
+America, Britain and Europe answer
+with programmes of their own.
+
+00:01:25.800 --> 00:01:31.919
+March 1982. A Bell Labs manuscript
+from 1957 is finally printed.
+
+00:01:32.219 --> 00:01:37.010
+Stuart Lloyd repeats two steps:
+assign each value to its nearest level,
+
+00:01:37.010 --> 00:01:39.472
+then move each level
+to its group's average.
+
+00:01:39.772 --> 00:01:41.882
+Today that loop is k-means clustering.
+
+00:01:45.300 --> 00:01:51.042
+April 1982. The physicist John Hopfield
+links simple on-off units to one another.
+
+00:01:51.342 --> 00:01:53.410
+He gives the whole network an energy,
+
+00:01:53.410 --> 00:01:56.248
+as in a magnet,
+and every update lowers it.
+
+00:01:56.548 --> 00:01:59.020
+So the network rolls
+downhill into a valley,
+
+00:01:59.020 --> 00:02:00.979
+and each valley is a stored pattern.
+
+00:02:01.279 --> 00:02:03.533
+Give it a fragment,
+and it recalls the whole.
+
+00:02:09.800 --> 00:02:11.720
+October 1983.
+
+00:02:11.720 --> 00:02:16.605
+America's defence research agency,
+DARPA, answers with Strategic Computing.
+
+00:02:16.905 --> 00:02:21.730
+It promises a self-driving vehicle,
+a pilot's associate and a battle manager.
+
+00:02:22.030 --> 00:02:23.990
+About a billion dollars follow.
+
+00:02:23.990 --> 00:02:27.681
+The showcases find no buyers,
+but the money feeds research.
+
+00:02:30.800 --> 00:02:36.198
+1985. Ackley, Hinton and Sejnowski
+add chance to Hopfield's network.
+
+00:02:36.498 --> 00:02:40.159
+Units switch at random,
+wildly when hot, calmly once cooled.
+
+00:02:40.459 --> 00:02:44.278
+Now hidden units, which no example
+shows directly, can learn.
+
+00:02:48.800 --> 00:02:53.831
+Seven events, seen. Next, episode ten:
+networks return, the market falls.

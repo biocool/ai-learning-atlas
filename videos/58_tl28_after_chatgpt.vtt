@@ -1,0 +1,156 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/58_tl28_after_chatgpt.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:04.866
+The AI timeline, episode 28:
+after ChatGPT.
+
+00:00:06.300 --> 00:00:09.117
+We are in the ninth era:
+assistants and agents.
+
+00:00:09.417 --> 00:00:12.117
+Seven events in three months of 2023.
+
+00:00:17.300 --> 00:00:19.110
+February 2023.
+
+00:00:19.110 --> 00:00:22.819
+Assistants now read web pages
+and emails for their users.
+
+00:00:23.600 --> 00:00:25.370
+Researchers show the catch:
+
+00:00:25.370 --> 00:00:29.557
+an attacker hides instructions in a page,
+and the assistant obeys them.
+
+00:00:30.300 --> 00:00:33.514
+The attacker never talks
+to the assistant. The page does.
+
+00:00:34.900 --> 00:00:37.807 line:10.4% position:5% align:start
+Anything an assistant                                                                                                                                 
+reads can act as a command.                                                                                                                           
+
+00:00:40.800 --> 00:00:43.260
+The next day, Meta announces LLaMA:
+
+00:00:43.260 --> 00:00:46.880
+language models
+of 7 to 65 billion parameters.
+
+00:00:47.500 --> 00:00:51.214
+Researchers can apply for the weights,
+the numbers a model has learned.
+
+00:00:52.400 --> 00:00:56.636 line:10.4% position:5% align:start
+Open weights are not open source:                                                                                                                     
+the licence allows research only.                                                                                                                     
+
+00:00:59.300 --> 00:01:02.930
+March. OpenAI releases GPT-4,
+
+00:01:02.930 --> 00:01:05.792
+which takes text and images
+and answers in text.
+
+00:01:06.500 --> 00:01:10.240
+On a simulated bar exam it scores
+near the top 10 per cent,
+
+00:01:10.240 --> 00:01:11.444
+the company reports.
+
+00:01:11.900 --> 00:01:14.115
+Its predecessor scored near the bottom 10.
+
+00:01:14.900 --> 00:01:17.673
+OpenAI also says it still makes up facts.
+
+00:01:18.500 --> 00:01:24.085 line:10.4% position:5% align:start
+Much stronger by OpenAI's own tests,                                                                                                                  
+and by its own account still not fully reliable.                                                                                                      
+
+00:01:26.300 --> 00:01:28.640
+Also in March: Reflexion.
+
+00:01:28.640 --> 00:01:32.397
+An agent is a language model
+that works on a task step by step.
+
+00:01:33.000 --> 00:01:34.480
+After a failed attempt,
+
+00:01:34.480 --> 00:01:37.838
+the agent writes a note on what went
+wrong and reads it next time.
+
+00:01:39.000 --> 00:01:43.048 line:10.4% position:5% align:start
+Lessons are carried forward as text;                                                                                                                  
+the model itself never changes.                                                                                                                       
+
+00:01:45.300 --> 00:01:46.100
+April.
+
+00:01:46.100 --> 00:01:49.900
+Twenty-five characters in a game town,
+each run by a language model.
+
+00:01:50.600 --> 00:01:55.236
+Each records what it sees, sums it up,
+and retrieves memories to plan its day.
+
+00:01:55.900 --> 00:01:58.900
+Given one idea, a Valentine's Day party,
+
+00:01:58.900 --> 00:02:01.496
+the characters spread
+the invitations themselves.
+
+00:02:02.400 --> 00:02:05.289 line:10.4% position:5% align:start
+A worked example                                                                                                                                      
+of long-term memory for agents.                                                                                                                       
+
+00:02:07.300 --> 00:02:10.811
+May. Fine-tuning means training
+a model further on your own data.
+
+00:02:11.500 --> 00:02:16.962
+A 65 billion parameter model needed
+over 780 gigabytes of memory.
+
+00:02:17.400 --> 00:02:22.797
+QLoRA stores the frozen weights in 4 bits
+each and trains only small added layers.
+
+00:02:24.000 --> 00:02:28.105 line:10.4% position:5% align:start
+Fine-tuning a large open model                                                                                                                        
+now fits on one graphics card.                                                                                                                        
+
+00:02:30.300 --> 00:02:32.740
+The same day, a security audit.
+
+00:02:32.740 --> 00:02:36.407
+Many model files used a format
+that can run code when loaded.
+
+00:02:37.100 --> 00:02:41.457
+Safetensors holds only numbers,
+and the audit finds no critical flaw.
+
+00:02:42.700 --> 00:02:45.954 line:10.4% position:5% align:start
+Model files that hold only                                                                                                                            
+numbers are safer to share.                                                                                                                           
+
+00:02:48.300 --> 00:02:51.444
+An attack, two models,
+two agent designs, two tools.
+
+00:02:51.744 --> 00:02:55.036
+Next, episode 29: tools, tests and rules.

@@ -1,0 +1,148 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/53_tl23_learning_by_playing_and_first_audits.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:04.356
+Episode 23: learning by playing,
+and first audits.
+
+00:00:06.300 --> 00:00:08.582
+We are in the eighth era,
+the transformers.
+
+00:00:08.882 --> 00:00:12.904
+Seven events,
+from July 2017 to October 2018.
+
+00:00:16.800 --> 00:00:22.405
+July 2017. In reinforcement learning,
+a program learns by trial and error.
+
+00:00:22.705 --> 00:00:25.450
+One oversized update can wreck
+what it has learned.
+
+00:00:25.750 --> 00:00:28.767
+A team at OpenAI caps the gain
+from each update.
+
+00:00:29.067 --> 00:00:31.332 line:10.4% position:5% align:start
+Small, capped steps keep                                                                                                                              
+the learning stable.                                                                                                                                  
+
+00:00:35.300 --> 00:00:37.230
+October 2017.
+
+00:00:37.230 --> 00:00:40.419
+The first AlphaGo began
+by copying human experts.
+
+00:00:40.719 --> 00:00:43.297
+AlphaGo Zero is given only the rules.
+
+00:00:43.597 --> 00:00:46.861
+It plays itself, and one network
+learns from those games.
+
+00:00:47.161 --> 00:00:51.629
+After three days it beats the earlier
+AlphaGo by 100 games to 0.
+
+00:00:51.929 --> 00:00:55.430 line:10.4% position:5% align:start
+Where the rules are exact,                                                                                                                            
+a program can become its own teacher.                                                                                                                 
+
+00:00:59.300 --> 00:01:00.960
+December 2017.
+
+00:01:00.960 --> 00:01:04.993
+One program, told only the rules,
+learns chess, shogi and Go.
+
+00:01:05.293 --> 00:01:07.270
+In chess it passes Stockfish,
+
+00:01:07.270 --> 00:01:10.236
+a champion program,
+after four hours of training.
+
+00:01:10.536 --> 00:01:13.476 line:10.4% position:5% align:start
+The self-play recipe                                                                                                                                  
+was not tied to one game.                                                                                                                             
+
+00:01:18.300 --> 00:01:22.494
+2018. Companies sell software
+that reads a gender from a face.
+
+00:01:22.794 --> 00:01:29.287
+Joy Buolamwini and Timnit Gebru test three
+such systems on a balanced set of faces.
+
+00:01:29.587 --> 00:01:33.840
+For lighter-skinned men,
+the error is at most 0.8 per cent.
+
+00:01:33.840 --> 00:01:37.348
+For darker-skinned women, it reaches 34.7.
+
+00:01:37.648 --> 00:01:41.709 line:10.4% position:5% align:start
+One overall accuracy figure                                                                                                                           
+can hide large gaps between groups.                                                                                                                   
+
+00:01:45.300 --> 00:01:50.036
+April 2018. Most language systems
+are built for one particular task.
+
+00:01:50.336 --> 00:01:53.640
+GLUE bundles nine English tasks
+into one averaged score.
+
+00:01:53.940 --> 00:01:58.051
+By July 2019, the best system
+scores above the human estimate.
+
+00:01:58.351 --> 00:02:01.720 line:10.4% position:5% align:start
+A shared scoreboard focuses a field,                                                                                                                  
+and can fill up fast.                                                                                                                                 
+
+00:02:05.800 --> 00:02:10.697
+June 2018. Labelled examples are scarce,
+but plain text is plentiful.
+
+00:02:10.997 --> 00:02:15.733
+OpenAI trains a transformer
+to predict the next word in 7,000 books.
+
+00:02:16.033 --> 00:02:20.153
+Then the same model is fine-tuned,
+briefly retrained, for each task.
+
+00:02:20.453 --> 00:02:25.288 line:10.4% position:5% align:start
+Pretrain on plain text, then adapt:                                                                                                                   
+the pattern later GPT models follow.                                                                                                                  
+
+00:02:28.300 --> 00:02:33.632
+October 2018. Models are often released
+with no statement of what they are for.
+
+00:02:33.932 --> 00:02:37.933
+Margaret Mitchell and colleagues propose
+a short document, the model card.
+
+00:02:38.233 --> 00:02:42.625 line:10.4% position:5% align:start
+A model card says what a model is for,                                                                                                                
+how it was tested and where it fails.                                                                                                                 
+
+00:02:47.300 --> 00:02:49.240
+Self-play mastered three games,
+
+00:02:49.240 --> 00:02:51.702
+and audits began to ask
+who a system fails.
+
+00:02:52.002 --> 00:02:55.434
+Next, episode 24:
+BERT and the pretrained model.

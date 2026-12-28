@@ -1,0 +1,259 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/02_agentic_ai.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:03.980
+Agentic AI, from one call to agents.
+
+00:00:03.980 --> 00:00:06.222
+How much of the path
+does the model decide?
+
+00:00:07.100 --> 00:00:10.830
+On its own, a language model
+maps text in to text out.
+
+00:00:10.830 --> 00:00:12.439
+Nothing happens in the world.
+
+00:00:12.900 --> 00:00:17.370
+It becomes part of an agent only
+when a program runs the actions it picks,
+
+00:00:17.370 --> 00:00:19.039
+and feeds back the results.
+
+00:00:19.500 --> 00:00:25.983 line:10.4% position:5% align:start
+What makes a system agentic is the program around the model:                                                                                          
+the loop, the tools, the state and the permissions.                                                                                                   
+
+00:00:27.700 --> 00:00:29.500
+First, tool calling.
+
+00:00:29.500 --> 00:00:33.230
+The application sends the model
+the conversation and a list of tools.
+
+00:00:33.600 --> 00:00:34.850
+Instead of an answer,
+
+00:00:34.850 --> 00:00:39.150
+the model can return a structured request:
+get_current_weather, for Boston.
+
+00:00:39.500 --> 00:00:43.754
+The application runs it and sends
+the result back, so the model can answer.
+
+00:00:44.200 --> 00:00:50.864 line:10.4% position:5% align:start
+The model only proposes a call. The application decides                                                                                               
+and runs it, so checks and permissions belong there.                                                                                                  
+
+00:00:52.700 --> 00:00:56.320
+Agentic is a spectrum.
+Ask who decides the next step,
+
+00:00:56.320 --> 00:00:58.778
+the tool to call,
+and when the task is done.
+
+00:00:59.150 --> 00:01:02.130
+In a fixed workflow,
+code decides all three.
+
+00:01:02.130 --> 00:01:04.414
+In an agent, the model does,
+within limits.
+
+00:01:04.800 --> 00:01:08.880 line:10.4% position:5% align:start
+Each step the model chooses                                                                                                                           
+is a step nobody fixed in advance:                                                                                                                    
+
+00:01:08.880 --> 00:01:12.287 line:10.4% position:5% align:start
+more ways to fail,                                                                                                                                    
+more need for evaluation and approval.                                                                                                                
+
+00:01:14.100 --> 00:01:16.350
+When the steps are known,
+write them in code.
+
+00:01:16.800 --> 00:01:21.143
+Prompt chaining passes each call's output
+to the next, with checks in between.
+
+00:01:21.500 --> 00:01:25.018
+Routing classifies the input
+and sends it down the right branch.
+
+00:01:25.400 --> 00:01:29.205
+Parallelisation runs calls
+side by side and combines them.
+
+00:01:29.600 --> 00:01:35.700 line:10.4% position:5% align:start
+A fixed workflow is more predictable, easier to test                                                                                                  
+and cheaper than letting the model choose the steps.                                                                                                  
+
+00:01:37.500 --> 00:01:42.430
+In orchestrator-workers, a central model
+decides the subtasks for each input,
+
+00:01:42.430 --> 00:01:43.878
+and hands them to workers.
+
+00:01:44.250 --> 00:01:47.040
+In evaluator-optimizer, one call writes,
+
+00:01:47.040 --> 00:01:50.879
+another critiques, and they loop
+until it passes or hits a limit.
+
+00:01:51.300 --> 00:01:54.970 line:10.4% position:5% align:start
+Most useful systems are built                                                                                                                         
+from a few simple patterns.                                                                                                                           
+
+00:01:54.970 --> 00:01:58.782 line:10.4% position:5% align:start
+Reach for a free-running agent only                                                                                                                   
+when the steps cannot be fixed.                                                                                                                       
+
+00:02:00.500 --> 00:02:03.731
+An agent lets the model choose
+its own next step, in a loop.
+
+00:02:04.200 --> 00:02:09.141
+The application checks each tool request,
+asks a person if it's risky, runs it,
+
+00:02:09.141 --> 00:02:10.672
+and feeds back the result.
+
+00:02:11.050 --> 00:02:12.130
+This loop of thought,
+
+00:02:12.130 --> 00:02:16.263
+action and observation
+is the ReAct pattern, from 2022.
+
+00:02:16.700 --> 00:02:23.777 line:10.4% position:5% align:start
+The agent is the whole system: goal, tools, loop, state,                                                                                              
+permissions, approval points and rules for when to stop.                                                                                              
+
+00:02:25.500 --> 00:02:27.610
+An agent needs three more parts.
+
+00:02:27.610 --> 00:02:30.439
+Memory, kept by the program
+outside the model.
+
+00:02:30.800 --> 00:02:35.678
+A stopping condition: the task is done,
+or a step, time or cost limit is hit.
+
+00:02:36.050 --> 00:02:40.657
+And a person who approves risky actions,
+like sending, paying or deleting.
+
+00:02:41.100 --> 00:02:46.722 line:10.4% position:5% align:start
+Set limits on steps, time and cost,                                                                                                                   
+and ask a person before actions that are hard to undo.                                                                                                
+
+00:02:48.500 --> 00:02:52.333
+Without a standard, every app needs
+its own connector for every tool.
+
+00:02:52.700 --> 00:02:57.669
+The Model Context Protocol,
+from November 2024, is one shared plug.
+
+00:02:58.020 --> 00:03:00.380
+A host runs one client per server;
+
+00:03:00.380 --> 00:03:03.352
+servers offer tools,
+resources and prompts.
+
+00:03:03.702 --> 00:03:10.639 line:10.4% position:5% align:start
+MCP is a protocol, not a model and not an agent:                                                                                                      
+it carries requests and results between programs.                                                                                                     
+
+00:03:12.400 --> 00:03:15.560
+Every tool widens
+what a manipulated model could do,
+
+00:03:15.560 --> 00:03:18.662
+so sending or deleting
+needs the user's consent.
+
+00:03:19.050 --> 00:03:21.200
+And tool results are untrusted.
+
+00:03:21.200 --> 00:03:25.588
+Text hidden in a document can try
+to give orders. That's prompt injection.
+
+00:03:26.000 --> 00:03:30.560 line:10.4% position:5% align:start
+Limit what tools can do and keep                                                                                                                      
+a person approving consequential actions,                                                                                                             
+
+00:03:30.560 --> 00:03:33.148 line:10.4% position:5% align:start
+because injected text                                                                                                                                 
+can steer an agent.                                                                                                                                   
+
+00:03:34.900 --> 00:03:38.965
+Judge agents on whole runs:
+was the task done, at what cost,
+
+00:03:38.965 --> 00:03:42.264
+with any unapproved action,
+and how often do runs fail?
+
+00:03:42.650 --> 00:03:48.517
+On SWE-bench, in 2023, the best model
+fixed under two percent of the issues.
+
+00:03:48.950 --> 00:03:54.858 line:10.4% position:5% align:start
+A benchmark score is a starting point, not a guarantee.                                                                                               
+The better test is a set of your own tasks.                                                                                                           
+
+00:03:56.600 --> 00:03:59.070
+Some judgments need no text at all.
+
+00:03:59.070 --> 00:04:02.110
+A decision model returns one
+of the answers you allow,
+
+00:04:02.110 --> 00:04:03.207
+with a probability.
+
+00:04:03.600 --> 00:04:09.842
+Jev came first, in September 2026.
+OpenAI, Amazon and Google soon followed.
+
+00:04:10.200 --> 00:04:14.164
+TypeSafe's slogan: Jev makes judgments,
+code makes decisions.
+
+00:04:14.600 --> 00:04:16.880 line:10.4% position:5% align:start
+Ask narrow,                                                                                                                                           
+typed questions.                                                                                                                                      
+
+00:04:16.880 --> 00:04:21.200 line:10.4% position:5% align:start
+Act on confident answers in code,                                                                                                                     
+and send the unsure ones to a person.                                                                                                                 
+
+00:04:23.000 --> 00:04:27.080
+So: one call writes text.
+Tools let it act through your program.
+
+00:04:27.080 --> 00:04:29.761
+Workflows fix the steps;
+agents choose them.
+
+00:04:30.300 --> 00:04:31.380
+Start simple.
+
+00:04:31.380 --> 00:04:34.789
+Add autonomy only with limits,
+approval and evaluation.

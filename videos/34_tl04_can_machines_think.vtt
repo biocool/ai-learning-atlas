@@ -1,0 +1,152 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/34_tl04_can_machines_think.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:03.876
+The AI timeline, episode four:
+can machines think?
+
+00:00:06.800 --> 00:00:09.595
+We are still in the second era,
+the first computers.
+
+00:00:09.895 --> 00:00:13.520
+Five events between 1950 and 1955:
+
+00:00:13.520 --> 00:00:18.399
+a chess plan, a test, a recipe,
+a demonstration and a proposal.
+
+00:00:20.300 --> 00:00:24.512
+1950. Claude Shannon describes
+how a computer could play chess.
+
+00:00:24.812 --> 00:00:28.720
+Look ahead through moves and replies,
+score the positions reached,
+
+00:00:28.720 --> 00:00:30.649
+and assume the opponent answers well.
+
+00:00:30.949 --> 00:00:33.130
+Trying every line is impossible,
+
+00:00:33.130 --> 00:00:35.667
+so a program must choose
+which lines to follow.
+
+00:00:35.967 --> 00:00:38.682 line:10.4% position:5% align:start
+Game playing becomes search,                                                                                                                          
+guided by a score.                                                                                                                                    
+
+00:00:43.300 --> 00:00:47.553
+The same year, Alan Turing takes up
+an old argument: can machines think?
+
+00:00:47.853 --> 00:00:51.629
+The words are too vague, he says,
+so he swaps the question for a game.
+
+00:00:51.929 --> 00:00:56.729
+By typed messages alone, a judge must tell
+a hidden machine from a hidden person.
+
+00:00:57.029 --> 00:01:00.500
+Turing's own sample question:
+please write me a sonnet.
+
+00:01:00.500 --> 00:01:03.530
+The answer: count me out,
+I never could write poetry.
+
+00:01:03.830 --> 00:01:07.120 line:10.4% position:5% align:start
+Judge a machine by its behaviour:                                                                                                                     
+this is the Turing test.                                                                                                                              
+
+00:01:09.800 --> 00:01:12.746
+Turing adds a forecast,
+for about fifty years ahead.
+
+00:01:13.046 --> 00:01:15.000
+After five minutes of questions,
+
+00:01:15.000 --> 00:01:18.031
+a judge would be right
+at most 70 per cent of the time.
+
+00:01:18.331 --> 00:01:20.271
+Fifty per cent would be pure guessing.
+
+00:01:20.571 --> 00:01:23.257
+Doubters said a machine
+only does what it is told.
+
+00:01:23.557 --> 00:01:26.840 line:10.4% position:5% align:start
+Turing's answer: build a machine                                                                                                                      
+that learns, like a child.                                                                                                                            
+
+00:01:32.800 --> 00:01:37.160
+1951.
+Two statisticians, Robbins and Monro,
+
+00:01:37.160 --> 00:01:39.375
+look for the right setting
+of an experiment
+
+00:01:39.375 --> 00:01:40.975
+when every measurement is noisy.
+
+00:01:41.262 --> 00:01:45.340
+Measure once, correct a little,
+and repeat with smaller and smaller steps.
+
+00:01:45.640 --> 00:01:50.739 line:10.4% position:5% align:start
+This is the root of stochastic gradient descent,                                                                                                      
+which trains today's neural networks.                                                                                                                 
+
+00:01:55.300 --> 00:02:02.100
+1954. In New York, an IBM computer turns
+Russian sentences into English, in public.
+
+00:02:02.400 --> 00:02:08.222
+It knows 250 words and six grammar rules,
+and the sentences were chosen in advance.
+
+00:02:08.522 --> 00:02:11.737
+The forecast in the press:
+five, perhaps three, years.
+
+00:02:12.037 --> 00:02:15.485 line:10.4% position:5% align:start
+A showcase, not a solution:                                                                                                                           
+hopes ran ahead of the method.                                                                                                                        
+
+00:02:20.300 --> 00:02:21.840
+1955.
+
+00:02:21.840 --> 00:02:26.733
+McCarthy, Minsky, Rochester and Shannon
+ask for funds for a summer study of,
+
+00:02:26.733 --> 00:02:29.285
+in their words, artificial intelligence.
+
+00:02:29.585 --> 00:02:30.840
+Their conjecture:
+
+00:02:30.840 --> 00:02:35.628
+intelligence can be described so precisely
+that a machine can be made to simulate it.
+
+00:02:35.928 --> 00:02:39.832 line:10.4% position:5% align:start
+The proposal gives the work a name,                                                                                                                   
+a year before the workshop itself.                                                                                                                    
+
+00:02:45.300 --> 00:02:49.734
+Search, a test, a learning recipe,
+a public demonstration, and a proposal.
+
+00:02:50.034 --> 00:02:52.659
+Next, episode five: the field gets a name.

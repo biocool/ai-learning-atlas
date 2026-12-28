@@ -1,0 +1,136 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/32_tl02_statistics_and_the_idea_of_a_computing_m.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:06.087
+The AI timeline, episode two: statistics,
+and the idea of a computing machine.
+
+00:00:06.900 --> 00:00:10.164
+We are still in the first era,
+before electronic computers.
+
+00:00:10.464 --> 00:00:14.469
+Four papers: two from statistics,
+two about machines that compute.
+
+00:00:18.900 --> 00:00:22.950
+In 1901, Karl Pearson measured
+two things about many people,
+
+00:00:22.950 --> 00:00:24.828
+and drew them as a cloud of points.
+
+00:00:25.128 --> 00:00:27.840
+Which straight line runs
+closest to all of them?
+
+00:00:27.840 --> 00:00:30.287
+The one along which the cloud
+is most stretched.
+
+00:00:30.587 --> 00:00:33.080
+Keep each point's place along that line,
+
+00:00:33.080 --> 00:00:35.280
+and one number does most
+of the work of two.
+
+00:00:39.650 --> 00:00:45.023 line:10.4% position:5% align:start
+This became principal component analysis:                                                                                                             
+fewer numbers that keep most of the variation.                                                                                                        
+
+00:00:47.400 --> 00:00:53.350
+In 1913, Andrey Markov took 20,000 letters
+of Pushkin's Eugene Onegin,
+
+00:00:53.350 --> 00:00:55.799
+and marked each as vowel or consonant.
+
+00:00:56.099 --> 00:01:01.220
+Overall, 43% were vowels.
+But after a vowel, only 13%.
+
+00:01:01.220 --> 00:01:03.672
+After a consonant, 66%.
+
+00:01:08.150 --> 00:01:12.886 line:10.4% position:5% align:start
+Predicting the next symbol from the one                                                                                                               
+before is the idea behind language models.                                                                                                            
+
+00:01:15.900 --> 00:01:18.228
+Meanwhile: the first Nobel Prizes,
+
+00:01:18.228 --> 00:01:22.900
+the First World War, a play that gave us
+the word robot, and the Wall Street crash.
+
+00:01:27.400 --> 00:01:31.436
+In 1936, Alan Turing asked
+what it means to compute.
+
+00:01:31.736 --> 00:01:35.210
+He imagined a tape of squares,
+a head that reads and writes,
+
+00:01:35.210 --> 00:01:36.465
+and a table of rules.
+
+00:01:36.765 --> 00:01:40.796
+His first example prints 0
+and 1 on alternate squares, forever.
+
+00:01:49.650 --> 00:01:55.666 line:10.4% position:5% align:start
+Turing argued that anything a person can calculate                                                                                                    
+by following rules, such a machine can calculate.                                                                                                     
+
+00:01:56.900 --> 00:01:58.220
+Then the surprise.
+
+00:01:58.220 --> 00:02:02.932
+Write another machine's rules on the tape,
+and one universal machine can do its work.
+
+00:02:03.232 --> 00:02:07.287
+Turing also proved that some problems
+have no mechanical solution.
+
+00:02:07.587 --> 00:02:12.480
+Some historians argue that this idea
+shaped the first stored-program computers.
+
+00:02:13.650 --> 00:02:18.425 line:10.4% position:5% align:start
+One machine, any task,                                                                                                                                
+depending on its instructions: the idea of software.                                                                                                  
+
+00:02:20.400 --> 00:02:25.563
+In 1938, Claude Shannon studied relays:
+switches worked by electricity.
+
+00:02:25.863 --> 00:02:29.745
+Two in a row pass current only
+if both are closed. That is AND.
+
+00:02:30.045 --> 00:02:32.629
+Side by side, one is enough. That is OR.
+
+00:02:32.929 --> 00:02:35.330
+So a circuit can be written
+as an equation,
+
+00:02:35.330 --> 00:02:36.940
+and simplified with algebra.
+
+00:02:41.150 --> 00:02:47.082 line:10.4% position:5% align:start
+Circuits of switches obey the algebra of logic,                                                                                                       
+so hardware can be designed by calculation.                                                                                                           
+
+00:02:48.400 --> 00:02:50.164
+Four papers, still on paper.
+
+00:02:50.464 --> 00:02:55.989
+Next: neurons,
+computers and information, 1943 to 1949.

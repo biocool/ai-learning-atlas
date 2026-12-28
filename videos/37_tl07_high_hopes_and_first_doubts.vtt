@@ -1,0 +1,151 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/37_tl07_high_hopes_and_first_doubts.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:03.301
+Episode seven.
+High hopes and first doubts.
+
+00:00:05.800 --> 00:00:08.010
+The third era, the birth of AI.
+
+00:00:08.010 --> 00:00:13.213
+Seven events in four years: bold programs,
+a robot, and a hard look at results.
+
+00:00:17.300 --> 00:00:23.423
+1965. Alan Robinson gives computers
+one rule for logical proof: resolution.
+
+00:00:23.723 --> 00:00:27.060
+If one statement says raining
+and another says not raining,
+
+00:00:27.060 --> 00:00:28.971
+cancel the pair and keep the rest.
+
+00:00:29.271 --> 00:00:32.252
+One mechanical rule let
+machines prove theorems.
+
+00:00:36.800 --> 00:00:40.763
+April 1965.
+Gordon Moore sees the components
+
+00:00:40.763 --> 00:00:43.817
+on the most economical chip
+doubling about every year.
+
+00:00:44.117 --> 00:00:48.478
+He extends the line ten years:
+from about fifty to sixty-five thousand.
+
+00:00:48.778 --> 00:00:51.740
+An observation about cost,
+not a law of nature,
+
+00:00:51.740 --> 00:00:53.925
+and the ground later AI stands on.
+
+00:00:54.225 --> 00:00:57.616
+In 1975, he slows it to every two years.
+
+00:01:02.300 --> 00:01:07.548
+1966. Joseph Weizenbaum's ELIZA
+holds a typed conversation.
+
+00:01:07.848 --> 00:01:10.910
+It spots a key word,
+cuts your sentence apart,
+
+00:01:10.910 --> 00:01:13.329
+and rearranges the pieces into a reply.
+
+00:01:13.629 --> 00:01:17.882
+Once that is explained, Weizenbaum wrote,
+its magic crumbles away.
+
+00:01:18.182 --> 00:01:21.404
+Fluent conversation is not evidence
+of understanding.
+
+00:01:21.704 --> 00:01:24.382
+The same doubt is raised
+about chatbots today.
+
+00:01:28.800 --> 00:01:33.040
+November 1966.
+After ten years of government money,
+
+00:01:33.040 --> 00:01:36.864
+a US committee, ALPAC,
+reviews machine translation.
+
+00:01:37.164 --> 00:01:42.027
+It finds no immediate or predictable
+prospect of useful machine translation.
+
+00:01:42.327 --> 00:01:47.137
+It recommends evaluating translations
+and aiding human translators instead.
+
+00:01:47.437 --> 00:01:49.429
+Substantial American funding ends.
+
+00:01:49.729 --> 00:01:51.905
+Promises had been checked against results.
+
+00:01:54.300 --> 00:01:58.850
+1967. Cover and Hart analyse
+the simplest learner:
+
+00:01:58.850 --> 00:02:01.323
+copy the label
+of the nearest known example.
+
+00:02:01.623 --> 00:02:02.550
+With enough data,
+
+00:02:02.550 --> 00:02:06.771
+they prove, it errs at most twice
+as often as the best possible rule.
+
+00:02:07.071 --> 00:02:09.600
+Remembering examples
+comes close to the best.
+
+00:02:15.300 --> 00:02:19.177
+From 1966, the robot Shakey
+must plan its own routes.
+
+00:02:19.477 --> 00:02:22.739
+It has a camera, wheels,
+and a radio link to a computer.
+
+00:02:23.039 --> 00:02:26.130
+Hart, Nilsson and Raphael score each path:
+
+00:02:26.130 --> 00:02:29.817
+distance travelled, plus a straight-line
+estimate of what is left.
+
+00:02:30.117 --> 00:02:34.110
+In 1968 they prove
+that if the estimate never overshoots,
+
+00:02:34.110 --> 00:02:35.855
+the path found is shortest.
+
+00:02:36.155 --> 00:02:38.515
+That year, cinemas meet HAL 9000.
+
+00:02:38.815 --> 00:02:42.591
+A* still computes driving directions
+and paths in games.
+
+00:02:49.300 --> 00:02:53.664
+Seven events, seen. Next, episode eight:
+limits and the first winter.

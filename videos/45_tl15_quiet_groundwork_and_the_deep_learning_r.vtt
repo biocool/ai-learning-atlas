@@ -1,0 +1,162 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/45_tl15_quiet_groundwork_and_the_deep_learning_r.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:01.980
+Episode fifteen.
+
+00:00:01.980 --> 00:00:04.340
+Quiet groundwork and the deep
+learning revival.
+
+00:00:05.800 --> 00:00:08.750
+The sixth era,
+statistical machine learning.
+
+00:00:08.750 --> 00:00:12.583
+Seven events in six years,
+and deep networks begin their return.
+
+00:00:17.300 --> 00:00:20.740
+2003. Sixteen systems mark the people,
+
+00:00:20.740 --> 00:00:23.764
+places and organisations
+in the same news text.
+
+00:00:24.064 --> 00:00:25.666
+Only exact matches count.
+
+00:00:25.966 --> 00:00:29.321
+Same data, same scoring:
+now methods can be compared.
+
+00:00:33.800 --> 00:00:38.060
+Also 2003.
+Language models counted word sequences,
+
+00:00:38.060 --> 00:00:40.571
+so a sentence never
+seen got little credit.
+
+00:00:40.871 --> 00:00:45.484
+Yoshua Bengio's team has a network
+learn a list of numbers for each word.
+
+00:00:45.784 --> 00:00:47.990
+Similar words get similar numbers,
+
+00:00:47.990 --> 00:00:50.509
+so a new sentence resembles
+ones already seen.
+
+00:00:50.809 --> 00:00:52.791
+Language models still start this way.
+
+00:00:57.300 --> 00:00:59.210
+October 2005.
+
+00:00:59.210 --> 00:01:04.032
+Driverless cars race across the Mojave
+desert for a US defence agency.
+
+00:01:04.332 --> 00:01:06.985
+A year earlier, none got far.
+Now five finish.
+
+00:01:07.285 --> 00:01:10.364
+Stanford's Stanley wins
+in six hours fifty-three minutes.
+
+00:01:10.664 --> 00:01:15.180
+Its software relied mainly on machine
+learning and reasoning with probabilities.
+
+00:01:17.800 --> 00:01:22.600
+2006. Networks with many layers
+were widely thought too hard to train.
+
+00:01:22.900 --> 00:01:26.113
+Geoffrey Hinton and two colleagues
+train one layer at a time.
+
+00:01:26.413 --> 00:01:30.089
+Each layer learns the patterns
+in the layer below, without labels.
+
+00:01:30.389 --> 00:01:32.139
+Then the whole stack is fine-tuned.
+
+00:01:32.383 --> 00:01:35.427
+On handwritten digits it
+beats the standard networks.
+
+00:01:35.727 --> 00:01:37.761
+Interest in deep networks returns.
+
+00:01:38.061 --> 00:01:42.555
+Learning from unlabelled data first
+is still how large models are pretrained.
+
+00:01:46.300 --> 00:01:48.190
+Also 2006.
+
+00:01:48.190 --> 00:01:52.499
+Cynthia Dwork and colleagues define
+what is now called differential privacy.
+
+00:01:52.799 --> 00:01:55.760
+A published answer
+must be almost equally likely
+
+00:01:55.760 --> 00:01:58.348
+with or without any one person's record.
+
+00:01:58.648 --> 00:02:01.440
+Random noise,
+sized to the question, achieves it.
+
+00:02:01.740 --> 00:02:04.599
+Privacy becomes a guarantee
+that can be proved.
+
+00:02:09.300 --> 00:02:11.290
+October 2006.
+
+00:02:11.290 --> 00:02:14.550
+Netflix releases a hundred
+million film ratings,
+
+00:02:14.550 --> 00:02:17.956
+and offers a million dollars
+for predictions ten percent better.
+
+00:02:18.256 --> 00:02:20.127
+A team wins in 2009.
+
+00:02:20.427 --> 00:02:24.569
+Meanwhile, researchers show the anonymous
+records can be traced to people.
+
+00:02:24.869 --> 00:02:28.213
+Open data speeds research,
+and anonymity is fragile.
+
+00:02:32.800 --> 00:02:37.736
+2008. Laurens van der Maaten
+and Geoffrey Hinton publish t-SNE.
+
+00:02:38.036 --> 00:02:41.243
+It draws data with hundreds
+of measurements as a flat map.
+
+00:02:41.543 --> 00:02:44.391
+Neighbours stay together,
+but distances can mislead.
+
+00:02:49.300 --> 00:02:55.086
+Seven events, seen. Next, episode sixteen:
+data, graphics processors and a quiz show.

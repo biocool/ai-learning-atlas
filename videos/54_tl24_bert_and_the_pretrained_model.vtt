@@ -1,0 +1,167 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/54_tl24_bert_and_the_pretrained_model.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:05.150
+The AI timeline, episode 24:
+BERT and the pretrained model.
+
+00:00:06.300 --> 00:00:08.412
+We are in the eighth era, transformers.
+
+00:00:08.712 --> 00:00:12.150
+Seven events in twelve months,
+and one idea behind them:
+
+00:00:12.150 --> 00:00:14.299
+train a model once, then reuse it.
+
+00:00:17.800 --> 00:00:19.490
+October 2018.
+
+00:00:19.490 --> 00:00:23.688
+Google researchers train a transformer
+on plain text, with no labels.
+
+00:00:23.988 --> 00:00:28.212
+Some words are hidden, and the model fills
+them in from the words on both sides.
+
+00:00:28.512 --> 00:00:29.660
+That is pretraining.
+
+00:00:29.960 --> 00:00:33.840
+Then one small output layer adapts
+the same model to each task.
+
+00:00:33.840 --> 00:00:35.022
+That is fine-tuning.
+
+00:00:35.322 --> 00:00:37.866
+BERT sets records
+on eleven language tasks.
+
+00:00:38.760 --> 00:00:41.950 line:10.4% position:5% align:start
+Pretrain once,                                                                                                                                        
+then fine-tune cheaply for each task.                                                                                                                 
+
+00:00:46.300 --> 00:00:50.971
+January 2019. Keyword search is fast,
+but it only matches words.
+
+00:00:51.271 --> 00:00:52.890
+So it fetches a shortlist,
+
+00:00:52.890 --> 00:00:56.457
+and BERT reads the question
+with each passage and re-orders them.
+
+00:00:57.360 --> 00:00:59.582 line:10.4% position:5% align:start
+Retrieve fast,                                                                                                                                        
+then re-rank carefully.                                                                                                                               
+
+00:01:03.300 --> 00:01:04.950
+February 2019.
+
+00:01:04.950 --> 00:01:09.152
+OpenAI's GPT-2 has 1.5 billion parameters.
+
+00:01:09.452 --> 00:01:13.586
+Its only goal: predict the next word.
+It writes long, coherent text.
+
+00:01:13.886 --> 00:01:18.090
+Fearing misuse, OpenAI first releases
+only a small version,
+
+00:01:18.090 --> 00:01:20.042
+and the full model nine months later.
+
+00:01:20.940 --> 00:01:25.232 line:10.4% position:5% align:start
+Releasing a model becomes a safety question,                                                                                                          
+not only a scientific one.                                                                                                                            
+
+00:01:28.300 --> 00:01:30.822
+March 2019. The Turing Award,
+
+00:01:30.822 --> 00:01:36.055
+often called the Nobel Prize of computing,
+goes to Bengio, Hinton and LeCun.
+
+00:01:36.355 --> 00:01:39.569
+Their work on neural networks
+goes back to the 1980s.
+
+00:01:40.470 --> 00:01:44.011 line:10.4% position:5% align:start
+The prize marks deep learning                                                                                                                         
+as mainstream computer science.                                                                                                                       
+
+00:01:47.800 --> 00:01:49.290
+August 2019.
+
+00:01:49.290 --> 00:01:52.540
+To find the closest pair
+among 10,000 sentences,
+
+00:01:52.540 --> 00:01:54.980
+BERT needs about 65 hours.
+
+00:01:55.280 --> 00:01:59.640
+Sentence-BERT turns each sentence
+into one vector, a list of numbers,
+
+00:01:59.640 --> 00:02:01.411
+and needs about 5 seconds.
+
+00:02:02.310 --> 00:02:05.034 line:10.4% position:5% align:start
+Sentence vectors make search                                                                                                                          
+by meaning practical.                                                                                                                                 
+
+00:02:08.300 --> 00:02:09.880
+October 2019.
+
+00:02:09.880 --> 00:02:12.242
+Each new model arrives with its own code.
+
+00:02:12.542 --> 00:02:16.860
+The Hugging Face Transformers library
+puts them behind one interface,
+
+00:02:16.860 --> 00:02:19.326
+with a shared collection
+of pretrained models.
+
+00:02:19.626 --> 00:02:21.288
+Loading one takes two lines.
+
+00:02:22.180 --> 00:02:25.806 line:10.4% position:5% align:start
+Downloading a pretrained model                                                                                                                        
+becomes the routine first step.                                                                                                                       
+
+00:02:29.300 --> 00:02:34.300
+Two weeks later, Google's T5 writes
+every language task as text in, text out.
+
+00:02:34.600 --> 00:02:35.740
+A translation,
+
+00:02:35.740 --> 00:02:38.986
+a grammar check and a summary
+all look the same to the model.
+
+00:02:39.890 --> 00:02:42.200 line:10.4% position:5% align:start
+One model, one format,                                                                                                                                
+many tasks.                                                                                                                                           
+
+00:02:45.800 --> 00:02:48.330
+Pretraining, re-ranking, a staged release,
+
+00:02:48.330 --> 00:02:51.723
+a prize, sentence vectors,
+a library and one format.
+
+00:02:52.023 --> 00:02:55.013
+Next, episode 25: 2020, scale.

@@ -1,0 +1,163 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/56_tl26_foundation_models.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:04.571
+The AI timeline, episode 26:
+foundation models.
+
+00:00:06.300 --> 00:00:09.173
+We are near the end of the eighth era,
+the transformers.
+
+00:00:09.473 --> 00:00:14.354
+Seven events in thirteen months, about one
+large model adapted to many jobs.
+
+00:00:18.800 --> 00:00:23.586
+February 2021. Image models knew
+only the categories in their labels.
+
+00:00:23.886 --> 00:00:28.240
+OpenAI's CLIP trains
+on 400 million pictures with captions,
+
+00:00:28.240 --> 00:00:30.276
+matching each picture to its caption.
+
+00:00:30.576 --> 00:00:33.967
+Afterwards, a new category
+is simply described in words.
+
+00:00:34.267 --> 00:00:36.224 line:10.4% position:5% align:start
+Captions can stand                                                                                                                                    
+in for labels.                                                                                                                                        
+
+00:00:40.800 --> 00:00:41.600
+June.
+
+00:00:41.600 --> 00:00:46.387
+Fine-tuning, the extra training that fits
+a model to one task, changed every weight.
+
+00:00:46.687 --> 00:00:51.674
+LoRA, from Microsoft, freezes the model
+and trains two thin matrices beside it.
+
+00:00:51.974 --> 00:00:56.175
+For GPT-3, that is 10,000 times
+fewer numbers to train.
+
+00:00:56.475 --> 00:00:58.743 line:10.4% position:5% align:start
+One base model,                                                                                                                                       
+many small add-ons.                                                                                                                                   
+
+00:01:02.300 --> 00:01:05.370
+Twelve days later,
+GitHub previews Copilot,
+
+00:01:05.370 --> 00:01:07.879
+a programming helper
+inside the code editor.
+
+00:01:08.179 --> 00:01:11.529
+It reads the file and suggests
+whole lines or functions.
+
+00:01:11.829 --> 00:01:16.880
+Its model, Codex, solved almost 29
+per cent of a set of test problems.
+
+00:01:16.880 --> 00:01:18.992
+GPT-3 solved none.
+
+00:01:19.292 --> 00:01:22.241 line:10.4% position:5% align:start
+A language model moves                                                                                                                                
+into the programmer's editor.                                                                                                                         
+
+00:01:24.800 --> 00:01:28.680
+August.
+BERT, GPT-3 and others share a pattern:
+
+00:01:28.680 --> 00:01:31.829
+train once on broad data,
+then adapt to many tasks.
+
+00:01:32.129 --> 00:01:36.055
+More than a hundred Stanford
+researchers name them foundation models.
+
+00:01:36.355 --> 00:01:40.523
+They warn that a defect in the base
+is inherited by everything built on it.
+
+00:01:40.823 --> 00:01:43.240 line:10.4% position:5% align:start
+The pattern gets a name,                                                                                                                              
+and a named risk.                                                                                                                                     
+
+00:01:46.300 --> 00:01:50.410
+September. Google's FLAN is fine-tuned
+on over sixty tasks,
+
+00:01:50.410 --> 00:01:52.223
+each written as a plain instruction.
+
+00:01:52.523 --> 00:01:56.236 line:10.4% position:5% align:start
+Instruction tuning helps a model                                                                                                                      
+with kinds of task it never saw.                                                                                                                      
+
+00:02:01.300 --> 00:02:03.080
+January 2022.
+
+00:02:03.080 --> 00:02:06.916
+On problems with several steps,
+models jumped straight to an answer.
+
+00:02:07.216 --> 00:02:10.330
+Google researchers add worked
+examples to the prompt,
+
+00:02:10.330 --> 00:02:11.806
+with every step written out.
+
+00:02:12.106 --> 00:02:15.434
+The model then writes its own steps,
+and accuracy rises.
+
+00:02:15.734 --> 00:02:17.958 line:10.4% position:5% align:start
+The form of a prompt                                                                                                                                  
+can change the answer.                                                                                                                                
+
+00:02:23.300 --> 00:02:28.397
+March. GPT-3 continued text well,
+but often did not do what was asked.
+
+00:02:28.697 --> 00:02:31.830
+OpenAI trains it
+on answers written by people,
+
+00:02:31.830 --> 00:02:34.222
+then on people's rankings
+of its own answers.
+
+00:02:34.522 --> 00:02:38.265
+Judges preferred the tuned model
+to one a hundred times larger.
+
+00:02:38.565 --> 00:02:41.151 line:10.4% position:5% align:start
+Human feedback counted                                                                                                                                
+for more than size.                                                                                                                                   
+
+00:02:45.800 --> 00:02:49.700
+A shared space, cheap add-ons,
+a coding helper, a name,
+
+00:02:49.700 --> 00:02:51.811
+and models tuned to follow instructions.
+
+00:02:52.111 --> 00:02:56.257
+Next, episode 27:
+generative AI reaches the public.

@@ -1,0 +1,161 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/42_tl12_sequences_and_statistics_for_language.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:04.133
+Episode twelve.
+Sequences and statistics for language.
+
+00:00:05.800 --> 00:00:08.040
+The fifth era, expert systems.
+
+00:00:08.040 --> 00:00:11.277
+Four events: machines begin to learn
+language from data.
+
+00:00:17.300 --> 00:00:20.946
+1989.
+Nobody says a word the same way twice.
+
+00:00:21.900 --> 00:00:25.810
+A hidden Markov model treats speech
+as a chain of hidden states,
+
+00:00:25.810 --> 00:00:27.633
+each producing the sounds we hear.
+
+00:00:27.933 --> 00:00:29.280
+The states stay hidden.
+
+00:00:29.280 --> 00:00:31.815
+A slow speaker simply
+stays longer in each.
+
+00:00:32.900 --> 00:00:37.310
+Lawrence Rabiner's tutorial teaches
+it step by step: score a sound,
+
+00:00:37.310 --> 00:00:39.617
+find the states, train from recordings.
+
+00:00:40.500 --> 00:00:43.557
+That year, Tim Berners-Lee invents
+the World Wide Web.
+
+00:00:44.500 --> 00:00:48.840
+In 2012, most speech recognisers
+still used this model for timing.
+
+00:00:50.800 --> 00:00:54.491
+March 1990.
+Language arrives one piece at a time.
+
+00:00:55.400 --> 00:01:00.326
+Jeffrey Elman gives a network a memory:
+a copy of its own previous hidden state.
+
+00:01:00.626 --> 00:01:02.976
+So what it saw before shapes
+what it does next.
+
+00:01:05.000 --> 00:01:08.662
+Its only task: predict the next
+letter in text without spaces.
+
+00:01:08.962 --> 00:01:12.488
+Inside a word the error falls.
+At each new word, it jumps.
+
+00:01:14.200 --> 00:01:17.490
+Trained on whole words,
+it sorts nouns from verbs.
+
+00:01:17.490 --> 00:01:19.131
+Nobody told it what those are.
+
+00:01:21.400 --> 00:01:23.980
+Predicting what comes
+next teaches structure.
+
+00:01:23.980 --> 00:01:26.290
+Today's language models
+train the same way.
+
+00:01:29.800 --> 00:01:31.480
+June 1990.
+
+00:01:31.480 --> 00:01:36.406
+Peter Brown's group at IBM treats
+translation as a problem of probability.
+
+00:01:37.200 --> 00:01:39.880
+Their data:
+the debates of Canada's parliament,
+
+00:01:39.880 --> 00:01:41.739
+kept in both English and French.
+
+00:01:42.800 --> 00:01:45.980
+From matched sentences the model
+learns which words go together:
+
+00:01:45.980 --> 00:01:48.975
+the becomes le, hear becomes bravo.
+
+00:01:49.275 --> 00:01:52.035
+It found that by itself,
+from the sentence pairs.
+
+00:01:53.500 --> 00:01:54.520
+To translate,
+
+00:01:54.520 --> 00:01:58.270
+it picks the sentence that is good English
+and a good match for the French.
+
+00:01:59.200 --> 00:02:02.040
+Outside the lab,
+Nelson Mandela walks free,
+
+00:02:02.040 --> 00:02:03.765
+and the Soviet Union dissolves.
+
+00:02:04.800 --> 00:02:07.700
+Translation became a matter of counting.
+
+00:02:07.700 --> 00:02:11.562
+By 2000, most academic research
+on it was statistical.
+
+00:02:14.300 --> 00:02:18.679
+1993. Learning from text needs text
+with the answers marked.
+
+00:02:19.300 --> 00:02:22.448
+The Penn Treebank holds over four
+and a half million words
+
+00:02:22.448 --> 00:02:25.807
+of American English,
+each tagged with its part of speech.
+
+00:02:26.107 --> 00:02:29.086
+Noun, verb, adjective: 36 tags in all.
+
+00:02:29.900 --> 00:02:32.840
+A program tags first,
+then people correct it.
+
+00:02:32.840 --> 00:02:34.975
+Over half also gets a sentence tree.
+
+00:02:36.300 --> 00:02:40.335
+Shared labelled data let every group
+test on the same sentences.
+
+00:02:43.600 --> 00:02:49.019
+Four events, seen. Next, episode thirteen:
+after the winter, statistics and search.

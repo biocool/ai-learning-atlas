@@ -1,0 +1,155 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/52_tl22_the_transformer_arrives.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:04.763
+The AI timeline, episode twenty-two:
+the transformer arrives.
+
+00:00:06.800 --> 00:00:09.120
+We enter the seventh era: transformers.
+
+00:00:09.420 --> 00:00:12.520
+Six papers from the first half of 2017.
+
+00:00:12.520 --> 00:00:15.842
+Five are lasting tools,
+and one reshapes the field.
+
+00:00:18.800 --> 00:00:20.720
+January 2017.
+
+00:00:20.720 --> 00:00:25.343
+A Google team builds a layer of thousands
+of small networks, called experts.
+
+00:00:25.643 --> 00:00:29.437
+A trained gate sends each input
+to just a few. The rest stay idle.
+
+00:00:29.737 --> 00:00:33.374 line:10.4% position:5% align:start
+A model can hold far more,                                                                                                                            
+while each answer costs little extra.                                                                                                                 
+
+00:00:39.300 --> 00:00:45.050
+February. To find similar images or texts,
+a computer compares long lists of numbers,
+
+00:00:45.050 --> 00:00:46.054
+called vectors.
+
+00:00:46.354 --> 00:00:50.365
+Three Facebook researchers make
+graphics chips search a billion of them.
+
+00:00:50.665 --> 00:00:55.132 line:10.4% position:5% align:start
+Their open library, FAISS, makes                                                                                                                      
+similarity search practical at that scale.                                                                                                            
+
+00:00:59.800 --> 00:01:02.600
+March.
+Meta-learning means learning to learn:
+
+00:01:02.600 --> 00:01:05.861
+preparing for new tasks
+that bring only a few examples.
+
+00:01:06.161 --> 00:01:10.906
+Finn, Abbeel and Levine train a starting
+point from which a few small steps fit
+
+00:01:10.906 --> 00:01:11.706
+each new task.
+
+00:01:12.006 --> 00:01:14.843 line:10.4% position:5% align:start
+MAML trains a model                                                                                                                                   
+to be easy to fine-tune.                                                                                                                              
+
+00:01:20.800 --> 00:01:22.030
+June the twelfth.
+
+00:01:22.030 --> 00:01:26.762
+Reinforcement learning needs a reward:
+a score for how well an agent is doing.
+
+00:01:27.062 --> 00:01:29.708
+For a backflip,
+nobody can write that score down.
+
+00:01:30.008 --> 00:01:32.430
+So people compare pairs of short clips,
+
+00:01:32.430 --> 00:01:34.701
+and a reward model learns
+from their choices.
+
+00:01:35.001 --> 00:01:36.410
+Nine hundred answers,
+
+00:01:36.410 --> 00:01:40.419
+under an hour of human time,
+teach a simulated robot to flip.
+
+00:01:40.719 --> 00:01:46.598 line:10.4% position:5% align:start
+Human comparisons can replace a hand-written reward.                                                                                                  
+Language models are later tuned this way.                                                                                                             
+
+00:01:49.300 --> 00:01:52.917
+The same day, eight researchers post
+Attention Is All You Need.
+
+00:01:53.217 --> 00:01:57.090
+Earlier networks read a sentence word
+by word, which is slow to train.
+
+00:01:57.390 --> 00:01:59.230
+The transformer drops that.
+
+00:01:59.230 --> 00:02:02.904
+With self-attention, every word looks
+at every other word at once.
+
+00:02:03.204 --> 00:02:07.016
+So training can be spread
+over many processors, and models can grow.
+
+00:02:07.316 --> 00:02:12.050
+It sets translation records after three
+and a half days on eight graphics chips.
+
+00:02:12.350 --> 00:02:18.793 line:10.4% position:5% align:start
+Attention alone, computed in parallel: BERT,                                                                                                          
+GPT and most later language models build on it.                                                                                                       
+
+00:02:24.800 --> 00:02:25.950
+Two days later.
+
+00:02:25.950 --> 00:02:30.155
+A network that says ninety per cent
+sure should be right nine times in ten.
+
+00:02:30.455 --> 00:02:33.900
+Modern deep networks are not:
+they are overconfident.
+
+00:02:33.900 --> 00:02:37.082
+One learned number,
+the temperature, largely repairs it.
+
+00:02:37.382 --> 00:02:39.858 line:10.4% position:5% align:start
+Accurate is not the same                                                                                                                              
+as well calibrated.                                                                                                                                   
+
+00:02:46.800 --> 00:02:51.468
+Experts, vector search, learning to learn,
+human preferences, the transformer,
+
+00:02:51.468 --> 00:02:52.337
+and calibration.
+
+00:02:52.637 --> 00:02:56.633
+Next, episode twenty-three:
+learning by playing, and first audits.

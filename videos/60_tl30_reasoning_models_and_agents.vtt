@@ -1,0 +1,151 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/60_tl30_reasoning_models_and_agents.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:04.977
+The AI timeline, episode 30:
+reasoning models and agents.
+
+00:00:06.800 --> 00:00:09.568
+We are in the last era:
+assistants and agents.
+
+00:00:09.868 --> 00:00:13.376
+Six events in five months,
+from September 2024.
+
+00:00:17.800 --> 00:00:19.730
+September 2024.
+
+00:00:19.730 --> 00:00:24.045
+OpenAI releases o1, a model trained
+to think before it answers.
+
+00:00:24.345 --> 00:00:27.900
+Until then, step-by-step reasoning was
+a trick of the prompt:
+
+00:00:27.900 --> 00:00:29.955
+you asked the model to show its steps.
+
+00:00:30.255 --> 00:00:34.720
+OpenAI reports 83 per cent
+on a maths exam, up from 13.
+
+00:00:35.020 --> 00:00:38.164 line:10.4% position:5% align:start
+Reasoning becomes a trained behaviour,                                                                                                                
+paid for in time.                                                                                                                                     
+
+00:00:42.300 --> 00:00:47.950
+October. The Nobel Prize in Physics goes
+to John Hopfield and Geoffrey Hinton,
+
+00:00:47.950 --> 00:00:51.580
+for discoveries that enable machine
+learning with neural networks.
+
+00:00:51.880 --> 00:00:55.614
+Hopfield's network recalls a saved
+pattern from a damaged one.
+
+00:00:55.914 --> 00:01:00.160
+A day later, half the chemistry
+prize honours Hassabis and Jumper,
+
+00:01:00.160 --> 00:01:02.007
+for predicting protein structures.
+
+00:01:02.307 --> 00:01:06.211 line:10.4% position:5% align:start
+The best-known prizes in science                                                                                                                      
+now recognise neural networks.                                                                                                                        
+
+00:01:10.800 --> 00:01:16.039
+Two weeks later, Anthropic lets developers
+direct its model Claude to use a computer.
+
+00:01:16.339 --> 00:01:20.684
+Until then, agents mostly worked
+through interfaces made for programs.
+
+00:01:20.984 --> 00:01:24.203
+It looks at a screenshot,
+moves the cursor, clicks and types.
+
+00:01:24.503 --> 00:01:27.597
+Still experimental,
+the company says, and error-prone.
+
+00:01:27.897 --> 00:01:30.627 line:10.4% position:5% align:start
+Agents can now work                                                                                                                                   
+in software built for people.                                                                                                                         
+
+00:01:34.300 --> 00:01:38.895
+November. Every link between an assistant
+and a data source is custom built.
+
+00:01:39.195 --> 00:01:43.265
+Anthropic open-sources
+the Model Context Protocol, MCP.
+
+00:01:43.565 --> 00:01:46.400
+Expose a data source once, as a server,
+
+00:01:46.400 --> 00:01:49.233
+and any application that speaks
+the protocol can use it.
+
+00:01:49.533 --> 00:01:53.469 line:10.4% position:5% align:start
+One open standard replaces                                                                                                                            
+a custom connector for every pair.                                                                                                                    
+
+00:01:58.800 --> 00:02:02.168
+December. Anthropic publishes a guide
+that draws a line.
+
+00:02:02.468 --> 00:02:04.707
+In a workflow, the code fixes the steps.
+
+00:02:05.007 --> 00:02:08.181
+In an agent, the model chooses
+its own steps and tools.
+
+00:02:08.481 --> 00:02:11.185
+The advice: use the simplest
+design that works.
+
+00:02:11.485 --> 00:02:15.347 line:10.4% position:5% align:start
+Workflow or agent:                                                                                                                                    
+who chooses the next step, code or model?                                                                                                             
+
+00:02:19.800 --> 00:02:21.730
+January 2025.
+
+00:02:21.730 --> 00:02:27.492
+DeepSeek releases R1, a reasoning model
+with open weights: anyone can download it.
+
+00:02:27.792 --> 00:02:29.670
+In the paper's first experiment,
+
+00:02:29.670 --> 00:02:34.399
+a model learns to reason by trial
+and error, rewarded for correct answers.
+
+00:02:34.699 --> 00:02:39.763
+On a set of maths problems,
+its score rose from 15.6 to 71 per cent.
+
+00:02:40.063 --> 00:02:43.681 line:10.4% position:5% align:start
+A reasoning model is now open                                                                                                                         
+to download, study and build on.                                                                                                                      
+
+00:02:46.300 --> 00:02:50.403
+Models that reason, models that act,
+and a protocol to connect them.
+
+00:02:50.703 --> 00:02:54.245
+Next, episode 31:
+a protocol becomes a standard.

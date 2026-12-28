@@ -1,0 +1,161 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/49_tl19_deeper_networks_open_tools_new_laborator.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:01.950
+Episode nineteen.
+
+00:00:01.950 --> 00:00:04.836
+Deeper networks, open tools,
+new laboratories.
+
+00:00:05.800 --> 00:00:07.980
+The seventh era, deep learning.
+
+00:00:07.980 --> 00:00:13.015
+Six events, all from 2015: new ideas,
+a free tool, and a new laboratory.
+
+00:00:17.300 --> 00:00:22.277
+March 2015. The best models are too big
+and slow to serve many users.
+
+00:00:22.577 --> 00:00:27.199
+Hinton, Vinyals and Dean train
+a small student network to copy all
+
+00:00:27.199 --> 00:00:29.038
+of a big teacher's probabilities.
+
+00:00:29.338 --> 00:00:31.772
+Those show which wrong
+answers are nearly right.
+
+00:00:32.072 --> 00:00:36.087
+This is distillation:
+a large model teaches a small, cheap one.
+
+00:00:38.800 --> 00:00:39.850
+Three days later,
+
+00:00:39.850 --> 00:00:43.697
+Jascha Sohl-Dickstein and colleagues
+borrow an idea from physics.
+
+00:00:43.997 --> 00:00:48.307
+Add a little noise to the data,
+step by step, until only noise is left.
+
+00:00:48.607 --> 00:00:51.578
+Then train a network
+to undo one small step at a time.
+
+00:00:51.878 --> 00:00:54.629
+Run backwards from pure noise,
+it makes new data.
+
+00:00:54.929 --> 00:00:57.646
+Later image generators build
+on this framework.
+
+00:01:03.300 --> 00:01:06.720
+August. Translation networks know
+a fixed list of words.
+
+00:01:06.720 --> 00:01:08.540
+A rare name is simply unknown.
+
+00:01:08.840 --> 00:01:12.060
+Sennrich, Haddow and Birch start
+from single letters,
+
+00:01:12.060 --> 00:01:14.060
+and keep merging the most frequent pair.
+
+00:01:14.334 --> 00:01:16.731
+Now any word can be spelled
+from known pieces.
+
+00:01:17.031 --> 00:01:21.283
+Two weeks later, detectors record
+gravitational waves for the first time.
+
+00:01:25.800 --> 00:01:30.333
+November. The code that spreads training
+over many processors is hard to write.
+
+00:01:30.633 --> 00:01:34.611
+Google releases its own system,
+TensorFlow, as open source.
+
+00:01:34.911 --> 00:01:37.900
+You describe a model
+as a graph of operations.
+
+00:01:37.900 --> 00:01:40.226
+The software works out
+the gradients itself.
+
+00:01:40.526 --> 00:01:44.429
+A student can now build
+on the same tool as a large laboratory.
+
+00:01:50.300 --> 00:01:52.940
+December.
+Deeper networks should be better.
+
+00:01:52.940 --> 00:01:56.850
+Yet a plain network of 34 layers
+scores worse than one of 18.
+
+00:01:57.150 --> 00:01:59.810
+Kaiming He and colleagues add a shortcut:
+
+00:01:59.810 --> 00:02:03.060
+a block's input skips ahead
+and is added to its output.
+
+00:02:03.360 --> 00:02:07.001
+So each block learns only a change,
+and can safely add nothing.
+
+00:02:07.301 --> 00:02:12.349
+They train 152 layers
+and win the 2015 ImageNet contest.
+
+00:02:12.649 --> 00:02:16.364
+That is eight times deeper
+than the VGG networks before them.
+
+00:02:16.664 --> 00:02:19.942
+Two years later,
+the transformer uses the same shortcut.
+
+00:02:22.800 --> 00:02:25.450
+One day later, OpenAI is announced:
+
+00:02:25.450 --> 00:02:29.444
+a non-profit research company,
+with one billion dollars committed.
+
+00:02:29.744 --> 00:02:34.140
+Its founding post says human-level
+AI could greatly benefit society,
+
+00:02:34.140 --> 00:02:34.959
+or damage it.
+
+00:02:35.259 --> 00:02:38.632
+The next day in Paris,
+countries agree to limit global warming.
+
+00:02:38.932 --> 00:02:42.975
+Large private money and worry
+about AI's effects had both arrived.
+
+00:02:48.300 --> 00:02:53.224
+Six events, seen. Next, episode twenty:
+Go, and the first hard questions.

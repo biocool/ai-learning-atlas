@@ -1,0 +1,161 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/40_tl10_networks_return_the_market_falls.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:03.685
+Episode ten.
+Networks return, the market falls.
+
+00:00:06.300 --> 00:00:10.460
+The fifth era, expert systems.
+Five events in three years:
+
+00:00:10.460 --> 00:00:13.988
+machines that learn from examples,
+and a market that collapses.
+
+00:00:18.300 --> 00:00:23.360
+1986. Ross Quinlan's ID3
+learns rules from examples,
+
+00:00:23.360 --> 00:00:25.178
+here fourteen Saturday mornings.
+
+00:00:25.479 --> 00:00:29.124
+Expert systems got their rules
+from interviews, a few rules a day.
+
+00:00:29.424 --> 00:00:32.480
+ID3 asks the question that tells it most.
+
+00:00:32.480 --> 00:00:35.517
+Here that is the outlook.
+Then it repeats on each branch.
+
+00:00:35.817 --> 00:00:39.342
+The result is a decision tree:
+a flowchart people can read.
+
+00:00:44.300 --> 00:00:50.730
+October 1986. Networks with hidden layers,
+between input and output, can do more.
+
+00:00:50.730 --> 00:00:53.299
+But nobody tells hidden units
+what to output.
+
+00:00:53.599 --> 00:00:57.092
+Rumelhart, Hinton and Williams
+describe backpropagation.
+
+00:00:57.392 --> 00:01:01.968
+Run an example forward, measure the error
+at the output, then pass it backwards,
+
+00:01:01.968 --> 00:01:04.331
+layer by layer, to adjust every weight.
+
+00:01:04.631 --> 00:01:07.028
+The hidden units come
+to represent features
+
+00:01:07.028 --> 00:01:09.154
+of the task that nobody programmed.
+
+00:01:09.454 --> 00:01:13.601
+Earlier that year, a reactor at Chernobyl
+is destroyed in an accident.
+
+00:01:13.901 --> 00:01:17.386
+The calculation was older.
+This paper made it widely known.
+
+00:01:20.800 --> 00:01:23.729
+1984. On a conference panel,
+
+00:01:23.729 --> 00:01:26.960
+Drew McDermott warns
+that expectations are too high.
+
+00:01:26.960 --> 00:01:29.360
+He names the risk: an AI winter.
+
+00:01:29.660 --> 00:01:31.673
+By the late 1980s it arrives.
+
+00:01:31.973 --> 00:01:33.740
+AI companies close.
+
+00:01:33.740 --> 00:01:37.791
+Makers of special Lisp machines
+lose out to ordinary workstations.
+
+00:01:38.091 --> 00:01:39.912
+DARPA's budget for basic AI
+
+00:01:39.912 --> 00:01:44.999
+and Strategic Computing falls
+from 47 million dollars to 31.
+
+00:01:45.299 --> 00:01:47.305
+Promises had run ahead of results.
+
+00:01:53.300 --> 00:01:57.530
+1988. Judea Pearl's book
+sets out Bayesian networks:
+
+00:01:57.530 --> 00:01:59.413
+arrows mark direct causes.
+
+00:01:59.713 --> 00:02:04.016
+Before it, expert systems handled
+uncertainty with ad hoc numbers.
+
+00:02:04.316 --> 00:02:07.260
+An alarm rings: burglary looks likely.
+
+00:02:07.260 --> 00:02:11.833
+Then news of an earthquake explains
+the alarm, and belief in burglary drops.
+
+00:02:12.133 --> 00:02:15.038
+Uncertainty now had sound rules:
+probability.
+
+00:02:19.800 --> 00:02:21.760
+August 1988.
+
+00:02:21.760 --> 00:02:24.189
+Richard Sutton asks
+how to learn a prediction
+
+00:02:24.189 --> 00:02:25.860
+without waiting for the outcome.
+
+00:02:26.160 --> 00:02:29.570
+Monday's forecast says fifty
+percent rain on Saturday.
+
+00:02:29.570 --> 00:02:31.238
+Tuesday's says seventy-five.
+
+00:02:31.538 --> 00:02:34.850
+Temporal-difference learning corrects
+Monday's forecast right away,
+
+00:02:34.850 --> 00:02:35.946
+towards Tuesday's.
+
+00:02:36.246 --> 00:02:38.380
+Each guess learns from the next guess.
+
+00:02:38.380 --> 00:02:42.018
+Reinforcement learning,
+learning from rewards, is built on this.
+
+00:02:46.800 --> 00:02:50.910
+Five events, seen. Next, episode eleven:
+what networks can do.

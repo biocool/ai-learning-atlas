@@ -1,0 +1,241 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/03_agentic_coding.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.800 --> 00:00:05.635
+Building software with coding agents:
+the life cycle, where people must decide,
+
+00:00:05.635 --> 00:00:06.682
+and what it costs.
+
+00:00:07.200 --> 00:00:11.610
+The atlas maps the life cycle as a loop
+of six phases and twelve stages:
+
+00:00:11.610 --> 00:00:15.549
+plan, build, verify,
+release, operate and improve.
+
+00:00:15.900 --> 00:00:20.106
+The twelve stages hold 85 steps,
+and each step cites its sources.
+
+00:00:20.600 --> 00:00:24.698 line:10.4% position:5% align:start
+Every step says what agents do                                                                                                                        
+and how much a person must be involved.                                                                                                               
+
+00:00:26.500 --> 00:00:30.880
+There are four levels.
+A person decides, reviews or spot-checks,
+
+00:00:30.880 --> 00:00:33.684
+or the step runs alone
+behind automated checks.
+
+00:00:34.050 --> 00:00:38.030
+Counted from the files:
+22 steps where a person decides,
+
+00:00:38.030 --> 00:00:42.422
+39 reviews, 20 spot-checks,
+and only 4 fully automated.
+
+00:00:42.900 --> 00:00:48.015 line:10.4% position:5% align:start
+Levels follow what the sources say and the cost                                                                                                       
+of an error, not how capable agents seem.                                                                                                             
+
+00:00:49.800 --> 00:00:53.273
+Stage by stage:
+one square per step, sorted by level.
+
+00:00:53.650 --> 00:00:57.130
+Only four steps run alone:
+the checks before review,
+
+00:00:57.130 --> 00:01:00.340
+unit tests and static analysis,
+signed builds,
+
+00:01:00.340 --> 00:01:02.119
+and opening dependency updates.
+
+00:01:02.650 --> 00:01:06.234 line:10.4% position:5% align:start
+11 of the 12 stages have a step                                                                                                                       
+where a person decides.                                                                                                                               
+
+00:01:08.000 --> 00:01:12.560
+Nine agent roles do the work.
+A role is a job, not a product:
+
+00:01:12.560 --> 00:01:15.323
+one model can fill several,
+in separate sessions.
+
+00:01:15.850 --> 00:01:22.101 line:10.4% position:5% align:start
+The reviewer must be independent and at least as capable,                                                                                             
+so it does not repeat the implementer's blind spots.                                                                                                  
+
+00:01:23.900 --> 00:01:27.980
+Follow one change.
+A person approves the specification.
+
+00:01:27.980 --> 00:01:32.499
+The acceptance tests are written first,
+and a developer approves the agent's plan.
+
+00:01:32.850 --> 00:01:37.200
+The agent then codes and tests
+in a loop, opens a pull request,
+
+00:01:37.200 --> 00:01:41.101
+the automated checks run,
+and a reviewer agent takes a first pass.
+
+00:01:41.451 --> 00:01:46.300
+Then a named person approves the merge,
+a person approves the production release,
+
+00:01:46.300 --> 00:01:48.926
+and it rolls out in steps
+that can be undone.
+
+00:01:49.450 --> 00:01:55.558 line:10.4% position:5% align:start
+Agents write and check the change; named people approve                                                                                               
+the specification, the merge and the release.                                                                                                         
+
+00:01:57.400 --> 00:01:58.200
+And back.
+
+00:01:58.200 --> 00:02:02.897
+In production, agents read the telemetry,
+but a person commands every incident.
+
+00:02:03.300 --> 00:02:06.740
+Agents sort the issues;
+people set the priorities.
+
+00:02:06.740 --> 00:02:10.733
+Clear issues go to a coding agent,
+and people choose what to build next.
+
+00:02:11.250 --> 00:02:14.815 line:10.4% position:5% align:start
+Production signals become issues,                                                                                                                     
+fixes and the next plan.                                                                                                                              
+
+00:02:16.600 --> 00:02:20.950
+The atlas also records twenty practices,
+with who makes each claim:
+
+00:02:20.950 --> 00:02:22.931
+most are the companies' own reports.
+
+00:02:23.450 --> 00:02:27.765 line:10.4% position:5% align:start
+A company's report on its own success                                                                                                                 
+is not independently verified.                                                                                                                        
+
+00:02:29.600 --> 00:02:32.870
+Atlassian has an engineer
+approve the agent's plan
+
+00:02:32.870 --> 00:02:34.248
+before any code is written.
+
+00:02:34.600 --> 00:02:37.410
+In its own report,
+most plans were approved,
+
+00:02:37.410 --> 00:02:41.145
+but only a quarter of the generated
+code reached a pull request.
+
+00:02:41.500 --> 00:02:43.040
+The small-team version:
+
+00:02:43.040 --> 00:02:46.414
+ask for the plan on any ticket
+that touches more than one file.
+
+00:02:47.600 --> 00:02:50.690
+GitHub's own documentation adds a rule:
+
+00:02:50.690 --> 00:02:54.265
+the person who started the agent
+cannot approve its pull request.
+
+00:02:54.650 --> 00:02:57.360
+For a small team: protect the main branch,
+
+00:02:57.360 --> 00:03:00.344
+and have a second person
+approve every agent change.
+
+00:03:02.100 --> 00:03:04.440
+A cautionary study from Stanford:
+
+00:03:04.440 --> 00:03:07.700
+people with an AI assistant
+wrote less secure code,
+
+00:03:07.700 --> 00:03:09.350
+and were more sure it was secure.
+
+00:03:10.000 --> 00:03:12.130
+So make the scanners required checks,
+
+00:03:12.130 --> 00:03:16.924
+and have a named person review sign-in,
+payments and other risky code by hand.
+
+00:03:17.600 --> 00:03:22.090
+And METR's randomised trial:
+with early-2025 tools,
+
+00:03:22.090 --> 00:03:26.669
+developers took 19% longer,
+while believing they were 20% faster.
+
+00:03:27.050 --> 00:03:32.230
+METR now marks that result as out of date.
+The atlas's advice: each sprint,
+
+00:03:32.230 --> 00:03:36.091
+record three numbers you already have,
+and believe them over the feeling.
+
+00:03:37.100 --> 00:03:39.080
+Last, the cost planner.
+
+00:03:39.080 --> 00:03:42.360
+Each of its three plans puts
+every role on a model tier,
+
+00:03:42.360 --> 00:03:45.060
+and the reviewer is never weaker
+than the implementer.
+
+00:03:45.300 --> 00:03:48.570
+For the medium project
+on Anthropic's list prices,
+
+00:03:48.570 --> 00:03:54.834
+it estimates about $490,
+$870 or $1,300 of tokens.
+
+00:03:55.350 --> 00:04:00.406 line:10.4% position:5% align:start
+Cheaper plans put fast models on volume work,                                                                                                         
+but never remove a person from a gate.                                                                                                                
+
+00:04:02.200 --> 00:04:06.310
+So: people decide where an error
+is serious or hard to undo.
+
+00:04:06.310 --> 00:04:10.270
+Agents do the volume,
+behind checks and an independent reviewer.
+
+00:04:10.650 --> 00:04:12.450
+And measure what they really change.

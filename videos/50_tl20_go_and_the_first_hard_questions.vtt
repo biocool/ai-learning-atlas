@@ -1,0 +1,167 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/50_tl20_go_and_the_first_hard_questions.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:03.920
+Episode twenty.
+Go, and the first hard questions.
+
+00:00:05.800 --> 00:00:08.550
+The deep learning era, early 2016.
+
+00:00:08.550 --> 00:00:12.507
+Seven events: a famous match,
+and some uncomfortable questions.
+
+00:00:17.300 --> 00:00:19.090
+January 2016.
+
+00:00:19.090 --> 00:00:22.504
+The board game Go has too many
+positions to search one by one.
+
+00:00:22.804 --> 00:00:26.550
+DeepMind's AlphaGo guides its search
+with two neural networks:
+
+00:00:26.550 --> 00:00:29.762
+one proposes moves,
+one judges who is winning.
+
+00:00:30.062 --> 00:00:33.086
+It beats the European champion,
+five games to nil.
+
+00:00:33.386 --> 00:00:35.082
+Learned judgement, plus search.
+
+00:00:39.300 --> 00:00:43.494
+February. Training usually means
+copying everyone's data to one place.
+
+00:00:43.794 --> 00:00:45.988
+Google researchers leave it on the phones.
+
+00:00:46.288 --> 00:00:51.120
+Each phone sends back only its change
+to the model, and a server averages them:
+
+00:00:51.120 --> 00:00:52.256
+federated learning.
+
+00:00:56.300 --> 00:00:57.730
+March, in Seoul.
+
+00:00:57.730 --> 00:01:01.585
+Five games against Lee Sedol,
+holder of eighteen world titles.
+
+00:01:01.885 --> 00:01:03.544
+AlphaGo wins the first three.
+
+00:01:03.844 --> 00:01:09.200
+Its move 37 in game two is one a human
+would play once in ten thousand times,
+
+00:01:09.200 --> 00:01:10.518
+by DeepMind's count.
+
+00:01:10.818 --> 00:01:14.377
+In game four, Lee answers with a move
+just as rare, and wins.
+
+00:01:14.677 --> 00:01:16.680
+Final score: four to one.
+
+00:01:16.680 --> 00:01:20.120
+DeepMind called it one small,
+albeit significant, step.
+
+00:01:24.800 --> 00:01:27.540
+Also in March: XGBoost.
+
+00:01:27.540 --> 00:01:30.550
+Boosting adds small decision
+trees one after another,
+
+00:01:30.550 --> 00:01:32.781
+each correcting the errors left so far.
+
+00:01:33.081 --> 00:01:38.511
+XGBoost makes that fast on very large
+tables of data, even with missing values.
+
+00:01:41.300 --> 00:01:42.370
+Late March.
+
+00:01:42.370 --> 00:01:46.370
+How do you find the most similar item
+among millions, without checking each one?
+
+00:01:46.639 --> 00:01:49.438
+Malkov and Yashunin
+stack graphs in layers.
+
+00:01:49.738 --> 00:01:52.930
+A search starts on the sparse
+top layer with long jumps,
+
+00:01:52.930 --> 00:01:54.438
+then drops down to refine.
+
+00:01:58.800 --> 00:02:01.451
+May. American courts use software to score
+
+00:02:01.451 --> 00:02:04.138
+how likely a defendant
+is to commit a new crime.
+
+00:02:04.438 --> 00:02:09.091
+ProPublica checks more than seven
+thousand cases from one Florida county.
+
+00:02:09.391 --> 00:02:11.660
+Among people who did not re-offend,
+
+00:02:11.660 --> 00:02:16.600
+black defendants were labelled higher risk
+almost twice as often as white defendants.
+
+00:02:16.900 --> 00:02:19.895
+The maker disputes this.
+Researchers soon prove
+
+00:02:19.895 --> 00:02:23.393
+that several definitions
+of fairness cannot all hold at once.
+
+00:02:26.300 --> 00:02:31.780
+June. Stanford's SQuAD: over a hundred
+thousand questions on Wikipedia articles,
+
+00:02:31.780 --> 00:02:33.511
+each answered from the passage.
+
+00:02:33.811 --> 00:02:34.710
+A year later,
+
+00:02:34.710 --> 00:02:40.671
+added distracting sentences cut sixteen
+models' average score from 75 to 36.
+
+00:02:40.971 --> 00:02:44.187
+That same month,
+Britain votes to leave the European Union.
+
+00:02:44.487 --> 00:02:46.684
+A high score is not yet understanding.
+
+00:02:49.300 --> 00:02:50.770
+Seven events, seen.
+
+00:02:50.770 --> 00:02:55.287
+Next, episode twenty-one: safety,
+privacy and translation at scale.

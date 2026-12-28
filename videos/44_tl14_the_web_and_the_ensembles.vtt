@@ -1,0 +1,179 @@
+WEBVTT
+
+NOTE
+Captions cut for reading by video_library/_projects/ai_atlas/captions.py from narrate.py's cues (one per
+script line, kept in _projects/voice/audio/ai_atlas/44_tl14_the_web_and_the_ensembles.lines.vtt). After a narration run, run captions.py
+again; ./narrate.sh does both.
+
+00:00:00.600 --> 00:00:03.386
+Episode fourteen.
+The web and the ensembles.
+
+00:00:05.800 --> 00:00:08.680
+The sixth era,
+statistical machine learning.
+
+00:00:08.680 --> 00:00:13.570
+Six events in five years: a textbook,
+a search engine, and models that vote.
+
+00:00:17.300 --> 00:00:18.518
+1998.
+
+00:00:18.818 --> 00:00:22.210
+Reinforcement learning,
+learning by trial and reward,
+
+00:00:22.210 --> 00:00:24.278
+had grown from three separate threads.
+
+00:00:24.578 --> 00:00:27.488
+Sutton and Barto's textbook
+gives it one picture.
+
+00:00:27.788 --> 00:00:29.060
+An agent acts.
+
+00:00:29.060 --> 00:00:31.975
+The environment answers
+with a new state and a reward.
+
+00:00:32.275 --> 00:00:35.484
+The reward is a number it tries
+to maximise over time.
+
+00:00:35.784 --> 00:00:38.037
+The field gets one shared vocabulary.
+
+00:00:41.300 --> 00:00:42.818
+April 1998.
+
+00:00:43.118 --> 00:00:45.695
+Keyword search returns
+too many poor matches.
+
+00:00:45.995 --> 00:00:46.880
+At Stanford,
+
+00:00:46.880 --> 00:00:51.000
+Brin and Page rank pages by their links,
+in a prototype called Google.
+
+00:00:51.300 --> 00:00:53.837
+A link from an important
+page counts for more.
+
+00:00:54.137 --> 00:00:58.510
+The score is the chance that a random
+surfer, clicking links, is on that page.
+
+00:00:58.810 --> 00:01:01.592
+Links, not only words,
+now decide the order.
+
+00:01:06.300 --> 00:01:07.934
+November 1998.
+
+00:01:08.234 --> 00:01:11.090
+LeCun and colleagues publish LeNet-5,
+
+00:01:11.090 --> 00:01:14.376
+a network that slides small
+learned filters over an image.
+
+00:01:14.676 --> 00:01:18.726
+They compare many methods on one shared
+set of handwritten digits, MNIST.
+
+00:01:19.026 --> 00:01:22.749
+60,000 to learn from,
+10,000 held back for testing.
+
+00:01:23.049 --> 00:01:25.560
+LeNet-5 misreads under one percent.
+
+00:01:25.860 --> 00:01:29.697
+A cheque reader built on such
+networks is already in commercial use.
+
+00:01:29.997 --> 00:01:32.295
+A reference design, and a common test.
+
+00:01:36.300 --> 00:01:37.341
+2001.
+
+00:01:37.641 --> 00:01:40.114
+Boosting adds weak models one
+after another.
+
+00:01:40.414 --> 00:01:45.121
+Jerome Friedman recasts it as gradient
+descent, stepping downhill on the error.
+
+00:01:45.421 --> 00:01:48.471
+Each small tree is fitted
+to what the model still gets wrong.
+
+00:01:48.593 --> 00:01:51.429
+It is added in a small step,
+and the round repeats.
+
+00:01:51.729 --> 00:01:55.627
+Gradient-boosted trees are now
+widely used on tables of data.
+
+00:02:00.300 --> 00:02:01.763
+October 2001.
+
+00:02:02.063 --> 00:02:04.240
+A single decision tree is unstable.
+
+00:02:04.540 --> 00:02:07.628
+A small change in the data
+can give a very different tree.
+
+00:02:07.928 --> 00:02:09.870
+Leo Breiman grows many,
+
+00:02:09.870 --> 00:02:14.251
+each on a random sample of the data,
+with random features at each split.
+
+00:02:14.551 --> 00:02:15.703
+Then the trees vote.
+
+00:02:16.003 --> 00:02:19.500
+Adding trees does not overfit:
+the error settles to a limit.
+
+00:02:24.300 --> 00:02:25.716
+July 2002.
+
+00:02:26.016 --> 00:02:28.954
+Judging a translation
+by people can take months.
+
+00:02:29.254 --> 00:02:31.780
+An IBM team proposes BLEU:
+
+00:02:31.780 --> 00:02:35.787
+count the word sequences a machine
+translation shares with human ones.
+
+00:02:36.087 --> 00:02:39.682
+A repeated word counts only
+as often as the reference has it.
+
+00:02:39.982 --> 00:02:42.620
+It is quick and cheap,
+so systems are tuned to it.
+
+00:02:42.920 --> 00:02:44.528
+But overlap is not quality.
+
+00:02:49.300 --> 00:02:52.650
+Six events, seen. Next, episode fifteen:
+
+00:02:52.650 --> 00:02:55.000
+quiet groundwork and the deep
+learning revival.
