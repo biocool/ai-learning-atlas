@@ -38,3 +38,7 @@ Adam and SGD have five network-to-neuron diagrams. The two active weights are co
 The Batch Normalization timeline card has five zoom-in exercises with forward-pass numbers. The first shows a tenfold activation-scale change, then compares the same downstream layer with and without BatchNorm. DNA and protein-letter examples are synthetic feature-extraction lessons, not functional predictions.
 
 The Knowledge Distillation card compares a frozen teacher with a smaller student in five diagrammed examples. The student’s output biases are updated by two explicit soft-target cross-entropy steps; only the student runs in the deployment frame. All inputs and predictions are synthetic.
+
+## Video playback
+
+Previous and Next navigate and start the adjacent video within its sequence: the 32 chronological timeline episodes, the six overview videos, or the two standalone companion videos. Autoplay next is enabled by default for the session and can be turned off on any player. The last video stops instead of wrapping. If a browser blocks autoplay, the selected player remains available for manual playback.

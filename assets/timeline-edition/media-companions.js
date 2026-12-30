@@ -62,6 +62,69 @@
  };
 
  const videoHref=stem=>'#/'+(overviews[stem]?.page||'timeline')+'?atlasVideo='+encodeURIComponent(stem);
+ // Keep episodes in chronological order; cross-topic and standalone videos are separate playlists.
+ const episodes=Object.keys(data.videos).filter(stem=>info(stem).episode).sort((a,b)=>info(a).episode-info(b).episode);
+ const overviewQueue=Object.keys(overviews);
+ const companionEntries=Object.entries(data.companions).map(([event,[title,file]])=>({id:'companion:'+event,event,title,file}));
+ const companionQueue=companionEntries.map(x=>x.id);
+ const entryFor=id=>companionEntries.find(x=>x.id===id);
+ const queueFor=id=>episodes.includes(id)?episodes:overviewQueue.includes(id)?overviewQueue:companionQueue.includes(id)?companionQueue:[];
+ const navTitle=id=>entryFor(id)?.title||titleFor(id);
+ const navHref=id=>entryFor(id)?timelineHref(entryFor(id).event)+'&atlasCompanion=1':videoHref(id);
+ let autoNext=true,pendingPlayback=null;
+ try{autoNext=sessionStorage.getItem('atlas-video-autonext')!=='off';}catch{}
+ const startAdjacent=(target,source)=>{
+  if(!target)return;
+  const hash=navHref(target);
+  pendingPlayback={id:target,hash,muted:source.muted,rate:source.playbackRate};
+  source.pause();
+  handledRoute='';requestedVideo='';
+  if(location.hash!==hash)location.hash=hash;
+  schedule();
+ };
+ const videoNav=(id,v)=>{
+  const list=queueFor(id),index=list.indexOf(id);
+  if(index<0)return make('span');
+  const nav=make('div');nav.className='atlas-video-nav';nav.dataset.videoId=id;
+  nav.setAttribute('role','group');nav.setAttribute('aria-label','Video navigation');
+  const sequence=list===episodes?'Timeline episodes':list===overviewQueue?'Overview videos':'Standalone companions';
+  const status=make('span',sequence+' · '+(index+1)+' / '+list.length);status.className='atlas-video-position';
+  const button=(direction,target)=>{
+   const b=make('button',direction==='Previous'?'← Previous':'Next →');b.type='button';b.className='button';
+   if(!target)b.disabled=true;
+   else{b.title=navTitle(target);b.setAttribute('aria-label',direction+' video: '+navTitle(target));b.addEventListener('click',()=>startAdjacent(target,v));}
+   return b;
+  };
+  const previous=list[index-1],next=list[index+1];
+  const label=make('label');label.className='atlas-autonext';
+  const toggle=make('input');toggle.type='checkbox';toggle.checked=autoNext;toggle.setAttribute('aria-label','Autoplay next video');
+  toggle.addEventListener('change',()=>{autoNext=toggle.checked;try{sessionStorage.setItem('atlas-video-autonext',autoNext?'on':'off');}catch{} document.querySelectorAll('.atlas-autonext input').forEach(x=>{x.checked=autoNext;});});
+  label.append(toggle,document.createTextNode(' Autoplay next'));
+  const notice=make('span');notice.className='atlas-playback-notice';notice.setAttribute('role','status');notice.setAttribute('aria-live','polite');
+  nav.append(status,button('Previous',previous),button('Next',next),label,notice);
+  v.addEventListener('ended',()=>{if(autoNext&&next&&v.isConnected&&v.getClientRects().length)startAdjacent(next,v);});
+  return nav;
+ };
+ const finishPlayback=()=>{
+  const {path,params}=route(),entry=params.get('atlasCompanion')==='1'&&companionEntries.find(x=>x.event===params.get('event'));
+  let v,nav;
+  if(entry&&path==='/timeline'){
+   const d=document.querySelector('#ev-'+entry.event+' .atlas-standalone-video');
+   if(d){d.open=true;v=d.querySelector('video');nav=d.querySelector('.atlas-video-nav');}
+  }else if(params.get('atlasVideo')){
+   const fig=[...document.querySelectorAll('figure.watch-player')].find(f=>videoStem(f.querySelector('video'))===params.get('atlasVideo'));
+   if(fig){v=fig.querySelector('video');nav=fig.querySelector('.atlas-video-nav');}
+  }
+  if(!v||!nav)return;
+  if(entry&&!pendingPlayback&&handledRoute!==location.hash){handledRoute=location.hash;v.scrollIntoView({block:'start'});}
+  if(!pendingPlayback||pendingPlayback.hash!==location.hash||nav.dataset.videoId!==pendingPlayback.id)return;
+  const request=pendingPlayback;pendingPlayback=null;
+  v.muted=request.muted;v.playbackRate=request.rate;
+  v.scrollIntoView({block:'nearest'});
+  const notice=nav.querySelector('.atlas-playback-notice');
+  const fail=()=>{if(v.isConnected&&notice)notice.textContent='Video selected. Press Play if playback did not start automatically.';};
+  try{const playing=v.play();if(playing)playing.catch(fail);}catch{fail();}
+ };
  const quickAccess=(stem,getGraphic,exactEvent)=>{
   const el=make('div');el.className='atlas-quick-access';el.dataset.stem=stem;
   el.setAttribute('role','group');el.setAttribute('aria-label','Quick access for '+info(stem).title);
@@ -133,7 +196,7 @@
  s.src=base+'.mp4';s.type='video/mp4';t.kind='captions';t.srclang='en';t.label='English';t.src=base+'.vtt';
  v.append(s,t);d.append(v);
  const getGraphic=()=>d.parentElement?.querySelector('.atlas-infographic[data-stem="'+stem+'"]');
- d.append(quickAccess(stem,getGraphic,d.closest('.event')?.id?.replace(/^ev-/,'')));
+ d.append(videoNav(stem,v),quickAccess(stem,getGraphic,d.closest('.event')?.id?.replace(/^ev-/,'')));
  });return d;};
  const mapMedia=()=>{
   const page=document.querySelector('.map-page');if(!page)return;
@@ -175,6 +238,8 @@
  const stem=videoStem(fig.querySelector('video')),caption=fig.querySelector('figcaption');if(!info(stem)||!caption)continue;
  let prev=caption.querySelector(':scope > .atlas-infographic');
  if(prev?.dataset.stem!==stem){prev?.remove();prev=graphic(stem);caption.append(prev);}
+ const nav=caption.querySelector(':scope > .atlas-video-nav');
+ if(nav?.dataset.videoId!==stem){nav?.remove();caption.prepend(videoNav(stem,fig.querySelector('video')));}
  const current=route().params.get('event')||'',q=caption.querySelector(':scope > .atlas-quick-access');
  if(q?.dataset.stem!==stem||q?.dataset.event!==current){q?.remove();caption.prepend(quickAccess(stem,()=>caption.querySelector(':scope > .atlas-infographic')));}
  }
@@ -183,11 +248,11 @@
  const id=panel.parentElement?.id?.replace(/^ev-/,''),stem=data.eventMap[id],extra=data.companions[id];if(!stem&&!extra)continue;
  const row=make('section');row.className='atlas-edition-card-media';row.setAttribute('aria-label','Companion media');
  if(stem){const x=info(stem),btn=make('button','Watch episode '+x.episode+': '+x.title); btn.type='button';btn.className='button';btn.addEventListener('click',()=>selectedVideo(stem)); row.append(btn,graphic(stem));}
- if(extra){const [name,file,ed]=extra;const d=make('details');d.className='atlas-infographic';d.append(make('summary',name));d.addEventListener('toggle',()=>{if(!d.open||d.children.length>1)return;const v=make('video');v.src='assets/visual-explainers/'+file;v.controls=true;v.playsInline=true;v.preload='none';v.setAttribute('aria-label',name);d.append(v,quickAccess(ed,()=>row.querySelector('.atlas-infographic[data-stem="'+ed+'"]'),id),make('p','Presented by Javad Zahiri'));});row.append(d,player(ed),graphic(ed));}
+ if(extra){const [name,file,ed]=extra;const d=make('details');d.className='atlas-infographic atlas-standalone-video';d.append(make('summary',name));d.addEventListener('toggle',()=>{if(!d.open||d.children.length>1)return;const v=make('video');v.src='assets/visual-explainers/'+file;v.controls=true;v.playsInline=true;v.preload='none';v.setAttribute('aria-label',name);d.append(v,videoNav('companion:'+id,v),quickAccess(ed,()=>row.querySelector('.atlas-infographic[data-stem="'+ed+'"]'),id),make('p','Presented by Javad Zahiri'));});row.append(d,player(ed),graphic(ed));}
  panel.children[0]?.after(row);}
- mediaRoute();finishTimelineJump();
+ mediaRoute();finishPlayback();finishTimelineJump();
  };
  const schedule=()=>{if(!queued){queued=true;requestAnimationFrame(update);}};
- addEventListener('hashchange',()=>{handledRoute='';requestedVideo='';if(pendingTimeline&&location.hash!==pendingTimeline)pendingTimeline=null;schedule();});
+ addEventListener('hashchange',()=>{handledRoute='';requestedVideo='';if(pendingPlayback&&pendingPlayback.hash!==location.hash)pendingPlayback=null;if(pendingTimeline&&location.hash!==pendingTimeline)pendingTimeline=null;schedule();});
  new MutationObserver(schedule).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['class','src','hidden']});schedule();
 })();
