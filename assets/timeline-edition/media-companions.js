@@ -93,11 +93,96 @@
   // The native player mute control also changes the session choice.
   v.addEventListener('volumechange',()=>{if(v.isConnected&&v.muted!==soundMuted)setSoundMuted(v.muted);});
  };
- const startAdjacent=(target,source)=>{
+ // Fullscreen the stable application main, not the native video element:
+ // this keeps the same fullscreen host alive when React replaces a playlist player.
+ let videoFullscreen=null;
+ const fullHost=()=>document.fullscreenElement||document.webkitFullscreenElement||null;
+ const fullButton=nav=>nav?.querySelector('.atlas-video-fullscreen');
+ const fullLabel=(b,on)=>{
+  if(!b)return;
+  b.textContent=on?'Exit full screen':'⛶ Full screen';
+  b.setAttribute('aria-label',on?'Exit fullscreen with controls':'Enter fullscreen with controls');
+  b.setAttribute('aria-pressed',String(on));
+ };
+ const clearActive=state=>{
+  const wrap=state?.player;
+  if(!wrap)return;
+  wrap.classList.remove('atlas-active-player');
+  if(state.oldRole===null)wrap.removeAttribute('role');else wrap.setAttribute('role',state.oldRole);
+  wrap.removeAttribute('aria-modal');
+  if(wrap.getAttribute('aria-label')==='Fullscreen video'){if(state.oldLabel===null)wrap.removeAttribute('aria-label');else wrap.setAttribute('aria-label',state.oldLabel);}
+  fullLabel(fullButton(wrap.querySelector('.atlas-video-nav')),false);
+ };
+ const activateFullscreenPlayer=(v,nav)=>{
+  if(!videoFullscreen||!v||!nav)return;
+  const state=videoFullscreen,wrap=v.closest('figure.watch-player, details.atlas-infographic');
+  if(!wrap||!state.host.contains(wrap))return;
+  if(state.player!==wrap){
+   clearActive(state);
+   state.player=wrap;state.oldRole=wrap.getAttribute('role');state.oldLabel=wrap.getAttribute('aria-label');
+   wrap.setAttribute('role','dialog');wrap.setAttribute('aria-modal','true');wrap.setAttribute('aria-label','Fullscreen video');
+   wrap.classList.add('atlas-active-player');
+  }
+  state.video=v;state.nav=nav;
+  fullLabel(fullButton(nav),true);
+ };
+ const finishFullscreen=()=>{
+  const state=videoFullscreen;if(!state)return;
+  videoFullscreen=null;
+  clearActive(state);
+  state.host.classList.remove('atlas-fullscreen-mode','atlas-fullscreen-fallback');
+  document.documentElement.classList.remove('atlas-video-overlay');
+  const returnTo=fullButton(state.nav)||state.button;
+  if(returnTo?.isConnected)returnTo.focus({preventScroll:true});
+ };
+ const exitVideoFullscreen=()=>{
+  const state=videoFullscreen;if(!state)return;
+  if(fullHost()===state.host){
+   const end=document.exitFullscreen||document.webkitExitFullscreen;
+   if(end){try{const result=end.call(document);if(result?.catch)result.catch(finishFullscreen);return;}catch{}}
+  }
+  finishFullscreen();
+ };
+ const fullscreenFallback=state=>{
+  if(videoFullscreen!==state)return;
+  state.host.classList.add('atlas-fullscreen-fallback');
+  document.documentElement.classList.add('atlas-video-overlay');
+ };
+ const toggleVideoFullscreen=(v,nav,button)=>{
+  if(videoFullscreen){exitVideoFullscreen();return;}
+  const host=document.getElementById('main');if(!host||!host.contains(v))return;
+  const state={host,button,player:null,video:v,nav,id:nav.dataset.videoId,oldRole:null};
+  videoFullscreen=state;host.classList.add('atlas-fullscreen-mode');activateFullscreenPlayer(v,nav);
+  const request=host.requestFullscreen||host.webkitRequestFullscreen;
+  if(!request){fullscreenFallback(state);return;}
+  try{
+   const result=request.call(host);
+   if(result?.catch)result.catch(()=>fullscreenFallback(state));
+  }catch{fullscreenFallback(state);}
+ };
+ const handleFullscreenChange=()=>{
+  const state=videoFullscreen;if(!state)return;
+  if(fullHost()===state.host){state.native=true;return;}
+  if(state.native)finishFullscreen();
+ };
+ document.addEventListener('fullscreenchange',handleFullscreenChange);
+ document.addEventListener('webkitfullscreenchange',handleFullscreenChange);
+ document.addEventListener('keydown',e=>{
+  const state=videoFullscreen;if(!state)return;
+  if(e.key==='Escape'&&state.host.classList.contains('atlas-fullscreen-fallback')){e.preventDefault();exitVideoFullscreen();return;}
+  if(e.key!=='Tab'||!state.player?.isConnected)return;
+  const items=[...state.player.querySelectorAll('video[controls],button:not([disabled]),input:not([disabled]),a[href]')].filter(el=>el.getClientRects().length&&getComputedStyle(el).visibility==='visible');
+  if(!items.length)return;
+  if(e.shiftKey&&document.activeElement===items[0]){e.preventDefault();items.at(-1).focus();}
+  else if(!e.shiftKey&&document.activeElement===items.at(-1)){e.preventDefault();items[0].focus();}
+  else if(!state.player.contains(document.activeElement)){e.preventDefault();items[0].focus();}
+ });
+ const startAdjacent=(target,source,focusDirection=null)=>{
   if(!target)return;
   const hash=navHref(target);
   if(source.muted!==soundMuted)setSoundMuted(source.muted);
-  pendingPlayback={id:target,hash,rate:source.playbackRate};
+  pendingPlayback={id:target,hash,rate:source.playbackRate,focusDirection};
+  if(videoFullscreen?.video===source)videoFullscreen.id=target;
   source.pause();
   handledRoute='';requestedVideo='';
   if(location.hash!==hash)location.hash=hash;
@@ -112,21 +197,24 @@
   const sequence=list===episodes?'Timeline episodes':list===overviewQueue?'Overview videos':'Standalone companions';
   const status=make('span',sequence+' · '+(index+1)+' / '+list.length);status.className='atlas-video-position';
   const button=(direction,target)=>{
-   const b=make('button',direction==='Previous'?'← Previous':'Next →');b.type='button';b.className='button';
+   const b=make('button',direction==='Previous'?'← Prev':'Next →');b.type='button';b.className='button';b.dataset.direction=direction;
    if(!target)b.disabled=true;
-   else{b.title=navTitle(target);b.setAttribute('aria-label',direction+' video: '+navTitle(target));b.addEventListener('click',()=>startAdjacent(target,v));}
+   else{b.title=navTitle(target);b.setAttribute('aria-label',direction+' video: '+navTitle(target));b.addEventListener('click',()=>startAdjacent(target,v,direction));}
    return b;
   };
   const previous=list[index-1],next=list[index+1];
   const label=make('label');label.className='atlas-autonext';
   const toggle=make('input');toggle.type='checkbox';toggle.checked=autoNext;toggle.setAttribute('aria-label','Autoplay next video');
   toggle.addEventListener('change',()=>{autoNext=toggle.checked;try{sessionStorage.setItem('atlas-video-autonext',autoNext?'on':'off');}catch{} document.querySelectorAll('.atlas-autonext input').forEach(x=>{x.checked=autoNext;});});
-  label.append(toggle,document.createTextNode(' Autoplay next'));
+  label.append(toggle,document.createTextNode(' Auto next'));
   const sound=make('button',soundMuted?'Unmute':'Mute');sound.type='button';sound.className='button atlas-sound-toggle';
   sound.setAttribute('aria-label',soundMuted?'Unmute video sound':'Mute video sound');
   sound.addEventListener('click',()=>setSoundMuted(!soundMuted));
   const notice=make('span');notice.className='atlas-playback-notice';notice.setAttribute('role','status');notice.setAttribute('aria-live','polite');
-  nav.append(status,button('Previous',previous),button('Next',next),sound,label,notice);
+  const fullscreen=make('button','⛶ Full screen');fullscreen.type='button';fullscreen.className='button atlas-video-fullscreen';
+  fullscreen.title='Full screen with playlist controls; the native video full-screen button remains available.';
+  fullLabel(fullscreen,false);fullscreen.addEventListener('click',()=>toggleVideoFullscreen(v,nav,fullscreen));
+  nav.append(button('Previous',previous),button('Next',next),sound,fullscreen,label,status,notice);
   v.addEventListener('ended',()=>{if(autoNext&&next&&v.isConnected&&v.getClientRects().length)startAdjacent(next,v);});
   return nav;
  };
@@ -145,7 +233,10 @@
   if(!pendingPlayback||pendingPlayback.hash!==location.hash||nav.dataset.videoId!==pendingPlayback.id)return;
   const request=pendingPlayback;pendingPlayback=null;
   v.muted=soundMuted;v.playbackRate=request.rate;
-  v.scrollIntoView({block:'nearest'});
+  if(videoFullscreen&&videoFullscreen.id===nav.dataset.videoId){
+   activateFullscreenPlayer(v,nav);
+   if(request.focusDirection){const control=nav.querySelector('[data-direction="'+request.focusDirection+'"]:not([disabled])')||fullButton(nav);control?.focus({preventScroll:true});}
+  }else v.scrollIntoView({block:'nearest'});
   const notice=nav.querySelector('.atlas-playback-notice');
   const fail=()=>{if(v.isConnected&&notice)notice.textContent='Video selected. Press Play if playback did not start automatically.';};
   try{const playing=v.play();if(playing)playing.catch(fail);}catch{fail();}
@@ -207,8 +298,7 @@
    const fig=[...document.querySelectorAll('figure.watch-player')].find(f=>videoStem(f.querySelector('video'))===stem);
    if(fig){
     handledRoute=hash;requestedVideo='';
-    fig.scrollIntoView({block:'start'});
-    const q=fig.querySelector('.atlas-quick-access button');if(q)q.focus({preventScroll:true});
+    if(!videoFullscreen){fig.scrollIntoView({block:'start'});const q=fig.querySelector('.atlas-quick-access button');if(q)q.focus({preventScroll:true});}
    }else if(requestedVideo!==hash&&selectedVideo(stem)){requestedVideo=hash;}
   }else if(path==='/timeline'&&params.get('atlasLibrary')==='1'){
    const section=document.getElementById('atlas-video-library');
@@ -263,10 +353,12 @@
  const stem=videoStem(fig.querySelector('video')),caption=fig.querySelector('figcaption');if(!info(stem)||!caption)continue;
  let prev=caption.querySelector(':scope > .atlas-infographic');
  if(prev?.dataset.stem!==stem){prev?.remove();prev=graphic(stem);caption.append(prev);}
- const nav=caption.querySelector(':scope > .atlas-video-nav');
- if(nav?.dataset.videoId!==stem){nav?.remove();caption.prepend(videoNav(stem,fig.querySelector('video')));}
+ let nav=caption.querySelector(':scope > .atlas-video-nav');
+ if(nav?.dataset.videoId!==stem){nav?.remove();nav=videoNav(stem,fig.querySelector('video'));caption.prepend(nav);}
  const current=route().params.get('event')||'',q=caption.querySelector(':scope > .atlas-quick-access');
- if(q?.dataset.stem!==stem||q?.dataset.event!==current){q?.remove();caption.prepend(quickAccess(stem,()=>caption.querySelector(':scope > .atlas-infographic')));}
+ if(q?.dataset.stem!==stem||q?.dataset.event!==current){q?.remove();nav.after(quickAccess(stem,()=>caption.querySelector(':scope > .atlas-infographic')));}
+ if(caption.firstElementChild!==nav)caption.prepend(nav);
+ if(videoFullscreen?.id===stem&&!pendingPlayback)activateFullscreenPlayer(fig.querySelector('video'),nav);
  }
  for(const panel of document.querySelectorAll('.event.open > .event-panel')){
  if(panel.querySelector(':scope > .atlas-edition-card-media'))continue;
@@ -278,6 +370,6 @@
  mediaRoute();finishPlayback();finishTimelineJump();
  };
  const schedule=()=>{if(!queued){queued=true;requestAnimationFrame(update);}};
- addEventListener('hashchange',()=>{handledRoute='';requestedVideo='';if(pendingPlayback&&pendingPlayback.hash!==location.hash)pendingPlayback=null;if(pendingTimeline&&location.hash!==pendingTimeline)pendingTimeline=null;schedule();});
+ addEventListener('hashchange',()=>{handledRoute='';requestedVideo='';if(videoFullscreen&&(!pendingPlayback||pendingPlayback.hash!==location.hash))exitVideoFullscreen();if(pendingPlayback&&pendingPlayback.hash!==location.hash)pendingPlayback=null;if(pendingTimeline&&location.hash!==pendingTimeline)pendingTimeline=null;schedule();});
  new MutationObserver(schedule).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['class','src','hidden']});schedule();
 })();

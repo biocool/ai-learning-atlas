@@ -6,12 +6,26 @@
 
 .event[id^="ev-"]{scroll-margin-top:6rem}
 
-/* Playlist controls remain visible below each player, independent of captions. */
-.atlas-video-nav{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.6rem 0 .85rem;padding:.65rem;border:1px solid var(--border);border-radius:var(--radius,8px);background:var(--surface);color:var(--text)}
-.atlas-video-position{flex:1 0 100%;font-size:.85rem;color:var(--text-2,var(--text));font-weight:650}
-.atlas-video-nav .button{min-height:44px;flex:1 1 7rem;max-width:13rem}
+/* Compact playlist controls: immediately adjacent to the media, never stretched. */
+.atlas-video-nav{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .4rem;margin:.35rem 0 .45rem;padding:.3rem 0;color:var(--text)}
+.atlas-video-position{font-size:.78rem;color:var(--text-2,var(--text));font-weight:600}
+.atlas-video-nav .button{min-height:34px;flex:0 0 auto;max-width:100%;padding:.22rem .55rem;font-size:.82rem;line-height:1.3;white-space:nowrap}
 .atlas-video-nav .button:disabled{opacity:.5;cursor:not-allowed}
-.atlas-autonext{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;font-size:.88rem;cursor:pointer}
-.atlas-autonext input{accent-color:var(--accent);width:1.15rem;height:1.15rem}
-.atlas-playback-notice{flex-basis:100%;font-size:.88rem}.atlas-playback-notice:empty{display:none}
-@media(max-width:600px){.atlas-video-nav .button{max-width:none}.atlas-autonext{flex-basis:100%}}
+.atlas-autonext{display:inline-flex;align-items:center;gap:.3rem;min-height:34px;font-size:.82rem;cursor:pointer;white-space:nowrap}
+.atlas-autonext input{accent-color:var(--accent);width:1rem;height:1rem;margin:0}
+.atlas-playback-notice{flex-basis:100%;font-size:.82rem}.atlas-playback-notice:empty{display:none}
+@media(pointer:coarse){.atlas-video-nav .button,.atlas-autonext{min-height:42px}}
+@media(max-width:600px){.atlas-video-position{flex-basis:100%}}
+/* Fullscreen a stable main element and expose only the active player, including the compact nav.
+   Native video-only fullscreen remains available through the browser controls. */
+#main.atlas-fullscreen-mode{width:100%;max-width:none;height:100%;margin:0;padding:0;overflow:hidden;background:#0d0a17}
+#main.atlas-fullscreen-mode::backdrop{background:#0d0a17}
+#main.atlas-fullscreen-mode>*{visibility:hidden}
+#main.atlas-fullscreen-mode .atlas-active-player{position:fixed!important;inset:0!important;z-index:2147483644!important;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;padding:max(.4rem,env(safe-area-inset-top)) max(.65rem,env(safe-area-inset-right)) max(.4rem,env(safe-area-inset-bottom)) max(.65rem,env(safe-area-inset-left))!important;box-sizing:border-box;border:0!important;background:#0d0a17!important;visibility:visible!important;--text:#f7f3ec;--text-2:#c5b9cc;--surface:#211832;--surface-2:#39264e;--border:#5c486b;--border-strong:#806897;--accent:#f5c518}
+#main.atlas-fullscreen-mode .atlas-active-player>video{display:block;flex:1 1 auto;min-height:0;max-height:100%;width:100%;height:0;object-fit:contain;aspect-ratio:auto;border:0;border-radius:0;margin:0;background:#0d0a17}
+#main.atlas-fullscreen-mode .atlas-active-player>figcaption{flex:0 0 auto;width:min(100%,76rem);margin:0}
+#main.atlas-fullscreen-mode .atlas-active-player>figcaption>*:not(.atlas-video-nav),#main.atlas-fullscreen-mode .atlas-active-player>summary,#main.atlas-fullscreen-mode .atlas-active-player>.atlas-quick-access,#main.atlas-fullscreen-mode .atlas-active-player>p{display:none!important}
+#main.atlas-fullscreen-mode .atlas-active-player .atlas-video-nav{flex:0 0 auto;max-width:100%;width:min(100%,76rem);justify-content:center;margin:.15rem auto 0;padding:.3rem 0;box-sizing:border-box}
+#main.atlas-fullscreen-mode .atlas-active-player .atlas-video-position{flex-basis:auto}
+#main.atlas-fullscreen-fallback{position:fixed!important;inset:0!important;z-index:2147483643!important}
+html.atlas-video-overlay{overflow:hidden}
