@@ -71,18 +71,40 @@
  const queueFor=id=>episodes.includes(id)?episodes:overviewQueue.includes(id)?overviewQueue:companionQueue.includes(id)?companionQueue:[];
  const navTitle=id=>entryFor(id)?.title||titleFor(id);
  const navHref=id=>entryFor(id)?timelineHref(entryFor(id).event)+'&atlasCompanion=1':videoHref(id);
- let autoNext=true,pendingPlayback=null;
- try{autoNext=sessionStorage.getItem('atlas-video-autonext')!=='off';}catch{}
+ let autoNext=true,pendingPlayback=null,soundMuted=true;
+ try{autoNext=sessionStorage.getItem('atlas-video-autonext')!=='off';soundMuted=sessionStorage.getItem('atlas-video-sound')!=='on';}catch{}
+ const registeredVideo=new WeakSet();
+ const refreshSoundControl=()=>{
+  document.querySelectorAll('.atlas-sound-toggle').forEach(b=>{
+   b.textContent=soundMuted?'Unmute':'Mute';
+   b.setAttribute('aria-label',soundMuted?'Unmute video sound':'Mute video sound');
+  });
+ };
+ const setSoundMuted=muted=>{
+  soundMuted=muted;
+  try{sessionStorage.setItem('atlas-video-sound',muted?'off':'on');}catch{}
+  for(const v of document.querySelectorAll('video'))if(registeredVideo.has(v)&&v.muted!==soundMuted)v.muted=soundMuted;
+  refreshSoundControl();
+ };
+ const setupSound=v=>{
+  if(registeredVideo.has(v))return;
+  registeredVideo.add(v);
+  v.defaultMuted=true;v.muted=soundMuted;
+  // The native player mute control also changes the session choice.
+  v.addEventListener('volumechange',()=>{if(v.isConnected&&v.muted!==soundMuted)setSoundMuted(v.muted);});
+ };
  const startAdjacent=(target,source)=>{
   if(!target)return;
   const hash=navHref(target);
-  pendingPlayback={id:target,hash,muted:source.muted,rate:source.playbackRate};
+  if(source.muted!==soundMuted)setSoundMuted(source.muted);
+  pendingPlayback={id:target,hash,rate:source.playbackRate};
   source.pause();
   handledRoute='';requestedVideo='';
   if(location.hash!==hash)location.hash=hash;
   schedule();
  };
  const videoNav=(id,v)=>{
+  setupSound(v);
   const list=queueFor(id),index=list.indexOf(id);
   if(index<0)return make('span');
   const nav=make('div');nav.className='atlas-video-nav';nav.dataset.videoId=id;
@@ -100,8 +122,11 @@
   const toggle=make('input');toggle.type='checkbox';toggle.checked=autoNext;toggle.setAttribute('aria-label','Autoplay next video');
   toggle.addEventListener('change',()=>{autoNext=toggle.checked;try{sessionStorage.setItem('atlas-video-autonext',autoNext?'on':'off');}catch{} document.querySelectorAll('.atlas-autonext input').forEach(x=>{x.checked=autoNext;});});
   label.append(toggle,document.createTextNode(' Autoplay next'));
+  const sound=make('button',soundMuted?'Unmute':'Mute');sound.type='button';sound.className='button atlas-sound-toggle';
+  sound.setAttribute('aria-label',soundMuted?'Unmute video sound':'Mute video sound');
+  sound.addEventListener('click',()=>setSoundMuted(!soundMuted));
   const notice=make('span');notice.className='atlas-playback-notice';notice.setAttribute('role','status');notice.setAttribute('aria-live','polite');
-  nav.append(status,button('Previous',previous),button('Next',next),label,notice);
+  nav.append(status,button('Previous',previous),button('Next',next),sound,label,notice);
   v.addEventListener('ended',()=>{if(autoNext&&next&&v.isConnected&&v.getClientRects().length)startAdjacent(next,v);});
   return nav;
  };
@@ -119,7 +144,7 @@
   if(entry&&!pendingPlayback&&handledRoute!==location.hash){handledRoute=location.hash;v.scrollIntoView({block:'start'});}
   if(!pendingPlayback||pendingPlayback.hash!==location.hash||nav.dataset.videoId!==pendingPlayback.id)return;
   const request=pendingPlayback;pendingPlayback=null;
-  v.muted=request.muted;v.playbackRate=request.rate;
+  v.muted=soundMuted;v.playbackRate=request.rate;
   v.scrollIntoView({block:'nearest'});
   const notice=nav.querySelector('.atlas-playback-notice');
   const fail=()=>{if(v.isConnected&&notice)notice.textContent='Video selected. Press Play if playback did not start automatically.';};

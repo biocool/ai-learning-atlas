@@ -42,3 +42,5 @@ The Knowledge Distillation card compares a frozen teacher with a smaller student
 ## Video playback
 
 Previous and Next navigate and start the adjacent video within its sequence: the 32 chronological timeline episodes, the six overview videos, or the two standalone companion videos. Autoplay next is enabled by default for the session and can be turned off on any player. The last video stops instead of wrapping. If a browser blocks autoplay, the selected player remains available for manual playback.
+
+Video sound is muted by default in a new browsing session. The player’s Mute/Unmute button and the native player control share the same session preference, so later videos preserve the viewer’s choice.
