@@ -17,7 +17,7 @@
 @media(pointer:coarse){.atlas-video-nav .button,.atlas-autonext{min-height:42px}}
 @media(max-width:600px){.atlas-video-position{flex-basis:100%}}
 /* Fullscreen a stable main element and expose only the active player, including the compact nav.
-   Native video-only fullscreen remains available through the browser controls. */
+   Use the Atlas Full screen button to keep Previous and Next available. */
 #main.atlas-fullscreen-mode{width:100%;max-width:none;height:100%;margin:0;padding:0;overflow:hidden;background:#0d0a17}
 #main.atlas-fullscreen-mode::backdrop{background:#0d0a17}
 #main.atlas-fullscreen-mode>*{visibility:hidden}
@@ -29,3 +29,11 @@
 #main.atlas-fullscreen-mode .atlas-active-player .atlas-video-position{flex-basis:auto}
 #main.atlas-fullscreen-fallback{position:fixed!important;inset:0!important;z-index:2147483643!important}
 html.atlas-video-overlay{overflow:hidden}
+
+/* Preserve playlist navigation in fullscreen on browsers with native media widgets. */
+video.atlas-playlist-video::-webkit-media-controls-fullscreen-button{display:none!important}
+.atlas-video-progress,.atlas-playlist-progress{color:var(--accent);font-size:.78rem;font-weight:650;font-variant-numeric:tabular-nums}
+.atlas-video-progress:empty,.atlas-playlist-progress:empty{display:none}
+.atlas-playlist-progress{display:block;margin-top:.15rem}
+.atlas-video-fullscreen:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+

@@ -73,6 +73,118 @@
  const navHref=id=>entryFor(id)?timelineHref(entryFor(id).event)+'&atlasCompanion=1':videoHref(id);
  let autoNext=true,pendingPlayback=null,soundMuted=true;
  try{autoNext=sessionStorage.getItem('atlas-video-autonext')!=='off';soundMuted=sessionStorage.getItem('atlas-video-sound')!=='on';}catch{}
+
+ // Progress stays on this browser. Store one independent record per media ID,
+ // so navigating between episodes or playlists never erases another position.
+ const progressKey=id=>'atlas:video-progress:v1:'+id;
+ const lastKey=path=>'atlas:video-last:v1:'+path;
+ const progressMemory=new Map(),progressPlayers=new WeakMap();
+ const readProgress=id=>{
+  try{const x=JSON.parse(localStorage.getItem(progressKey(id))||'null');
+   if(x&&Number.isFinite(x.time)&&x.time>=0&&Number.isFinite(x.duration)&&x.duration>0)return x;
+  }catch{}
+  return progressMemory.get(id)||null;
+ };
+ const rememberLast=id=>{
+  const {path}=route();
+  if(queueFor(id).length&&['/timeline','/agentic'].includes(path)){
+   try{localStorage.setItem(lastKey(path),id);}catch{}
+  }
+ };
+ const formatTime=time=>{const n=Math.max(0,Math.floor(time));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');};
+ const progressLabel=x=>x?.done?'Watched · 100%':x?.time>0?'Resume '+formatTime(x.time)+' · '+Math.min(99,Math.floor(100*x.time/x.duration))+'%':'';
+ const updateProgressLabel=(el,id)=>{
+  const label=progressLabel(readProgress(id));
+  if(el.textContent!==label)el.textContent=label;
+ };
+ const refreshProgressLabels=id=>{
+  document.querySelectorAll('.atlas-video-progress,.atlas-playlist-progress').forEach(el=>{
+   if(!id||el.dataset.videoId===id)updateProgressLabel(el,el.dataset.videoId);
+  });
+ };
+ const saveProgress=(v,id,force=false,done=false)=>{
+  const p=progressPlayers.get(v);
+  if(!p||p.id!==id||!p.ready||p.restoring||!p.engaged||!Number.isFinite(v.duration)||v.duration<=0||!Number.isFinite(v.currentTime))return;
+  const now=Date.now();
+  if(!force&&now-p.lastWrite<1000)return;
+  const time=done?v.duration:Math.min(v.duration,Math.max(0,v.currentTime));
+  const record={time,duration:v.duration,done:done||v.ended,updatedAt:now};
+  p.lastWrite=now;
+  progressMemory.set(id,record);
+  try{localStorage.setItem(progressKey(id),JSON.stringify(record));}catch{}
+  refreshProgressLabels(id);
+ };
+ const installProgress=(id,v,badge)=>{
+  const prior=progressPlayers.get(v);
+  if(prior?.id===id){updateProgressLabel(badge,id);return;}
+  const p={id,ready:false,restoring:false,engaged:false,lastWrite:0,record:readProgress(id)};
+  progressPlayers.set(v,p);
+  // A completed video is replayable from the beginning, but remains marked
+  // Watched until a viewer actually starts or seeks it.
+  const restore=()=>{
+   if(progressPlayers.get(v)!==p||p.ready||!Number.isFinite(v.duration)||v.duration<=0)return;
+   p.ready=true;
+   const x=p.record;if(!x||x.done||x.time<=0)return;
+   // Avoid seeking to the end after a video asset gets replaced/shortened.
+   const target=Math.min(x.time,Math.max(0,v.duration-.25));
+   if(Math.abs(v.currentTime-target)<.1)return;
+   p.restoring=true;
+   try{v.currentTime=target;}catch{p.restoring=false;}
+  };
+  v.addEventListener('loadedmetadata',restore);
+  v.addEventListener('durationchange',restore);
+  v.addEventListener('seeked',()=>{
+   if(progressPlayers.get(v)!==p)return;
+   if(p.restoring){p.restoring=false;if(!v.paused)p.engaged=true;return;}
+   p.engaged=true;rememberLast(id);saveProgress(v,id,true);
+  });
+  v.addEventListener('play',()=>{
+   if(progressPlayers.get(v)!==p)return;
+   rememberLast(id);p.engaged=true;restore();
+  });
+  v.addEventListener('timeupdate',()=>saveProgress(v,id));
+  v.addEventListener('pause',()=>saveProgress(v,id,true));
+  v.addEventListener('ended',()=>saveProgress(v,id,true,true));
+  restore();
+  if(p.record?.time>0&&!p.record.done&&v.readyState===0)v.preload='metadata';
+  updateProgressLabel(badge,id);
+ };
+ const flushProgress=()=>{
+  for(const v of document.querySelectorAll('video')){
+   const p=progressPlayers.get(v);if(p)saveProgress(v,p.id,true);
+  }
+ };
+ addEventListener('pagehide',flushProgress);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)flushProgress();});
+ // Record explicit playlist selections, not the incidental first player
+ // inserted by React. On return select the last video without autoplay.
+ let restoredPage='';
+ const listId=b=>Object.keys(data.videos).find(id=>titleFor(id)===b.querySelector('.watch-item-title')?.textContent?.trim());
+ document.addEventListener('click',e=>{
+  const b=e.target.closest?.('.watch-item');if(!b||!e.isTrusted)return;
+  const id=listId(b);if(id)rememberLast(id);
+ },true);
+ const restorePageSelection=()=>{
+  const {path,params}=route();
+  if(!['/timeline','/agentic'].includes(path)){restoredPage='';return;}
+  if(restoredPage===path)return;
+  const boxes=[...document.querySelectorAll('.watch-bundled')];
+  if(!boxes.length)return;
+  restoredPage=path;
+  if(params.has('atlasVideo')||params.has('atlasCompanion'))return;
+  let id;try{id=localStorage.getItem(lastKey(path));}catch{}
+  const b=id&&boxes.flatMap(box=>[...box.querySelectorAll('.watch-item')]).find(button=>listId(button)===id);
+  if(b&&b.getAttribute('aria-pressed')!=='true')b.click();
+ };
+ const decoratePlaylist=()=>{
+  for(const b of document.querySelectorAll('.watch-item')){
+   const id=listId(b);if(!id)continue;
+   let el=b.querySelector('.atlas-playlist-progress');
+   if(!el){el=make('span');el.className='atlas-playlist-progress';b.append(el);}
+   el.dataset.videoId=id;updateProgressLabel(el,id);
+  }
+ };
+
  const registeredVideo=new WeakSet();
  const refreshSoundControl=()=>{
   document.querySelectorAll('.atlas-sound-toggle').forEach(b=>{
@@ -183,13 +295,17 @@
   if(source.muted!==soundMuted)setSoundMuted(source.muted);
   pendingPlayback={id:target,hash,rate:source.playbackRate,focusDirection};
   if(videoFullscreen?.video===source)videoFullscreen.id=target;
+  saveProgress(source,progressPlayers.get(source)?.id,true);
   source.pause();
   handledRoute='';requestedVideo='';
   if(location.hash!==hash)location.hash=hash;
   schedule();
  };
  const videoNav=(id,v)=>{
-  setupSound(v);
+  setupSound(v);v.playsInline=true;
+  // Route fullscreen through the stable playlist host instead of a video-only native UI.
+  v.classList.add('atlas-playlist-video');
+  try{v.controlsList?.add('nofullscreen');}catch{}
   const list=queueFor(id),index=list.indexOf(id);
   if(index<0)return make('span');
   const nav=make('div');nav.className='atlas-video-nav';nav.dataset.videoId=id;
@@ -211,10 +327,12 @@
   sound.setAttribute('aria-label',soundMuted?'Unmute video sound':'Mute video sound');
   sound.addEventListener('click',()=>setSoundMuted(!soundMuted));
   const notice=make('span');notice.className='atlas-playback-notice';notice.setAttribute('role','status');notice.setAttribute('aria-live','polite');
+  const progress=make('span');progress.className='atlas-video-progress';progress.dataset.videoId=id;
+  installProgress(id,v,progress);
   const fullscreen=make('button','⛶ Full screen');fullscreen.type='button';fullscreen.className='button atlas-video-fullscreen';
-  fullscreen.title='Full screen with playlist controls; the native video full-screen button remains available.';
+  fullscreen.title='Full screen with Previous and Next video controls.';
   fullLabel(fullscreen,false);fullscreen.addEventListener('click',()=>toggleVideoFullscreen(v,nav,fullscreen));
-  nav.append(button('Previous',previous),button('Next',next),sound,fullscreen,label,status,notice);
+  nav.append(button('Previous',previous),button('Next',next),sound,fullscreen,label,status,progress,notice);
   v.addEventListener('ended',()=>{if(autoNext&&next&&v.isConnected&&v.getClientRects().length)startAdjacent(next,v);});
   return nav;
  };
@@ -232,6 +350,7 @@
   if(entry&&!pendingPlayback&&handledRoute!==location.hash){handledRoute=location.hash;v.scrollIntoView({block:'start'});}
   if(!pendingPlayback||pendingPlayback.hash!==location.hash||nav.dataset.videoId!==pendingPlayback.id)return;
   const request=pendingPlayback;pendingPlayback=null;
+  rememberLast(nav.dataset.videoId);
   v.muted=soundMuted;v.playbackRate=request.rate;
   if(videoFullscreen&&videoFullscreen.id===nav.dataset.videoId){
    activateFullscreenPlayer(v,nav);
@@ -297,7 +416,7 @@
   if(stem&&info(stem)&&['/timeline','/agentic'].includes(path)){
    const fig=[...document.querySelectorAll('figure.watch-player')].find(f=>videoStem(f.querySelector('video'))===stem);
    if(fig){
-    handledRoute=hash;requestedVideo='';
+    rememberLast(stem);handledRoute=hash;requestedVideo='';
     if(!videoFullscreen){fig.scrollIntoView({block:'start'});const q=fig.querySelector('.atlas-quick-access button');if(q)q.focus({preventScroll:true});}
    }else if(requestedVideo!==hash&&selectedVideo(stem)){requestedVideo=hash;}
   }else if(path==='/timeline'&&params.get('atlasLibrary')==='1'){
@@ -367,7 +486,7 @@
  if(stem){const x=info(stem),btn=make('button','Watch episode '+x.episode+': '+x.title); btn.type='button';btn.className='button';btn.addEventListener('click',()=>selectedVideo(stem)); row.append(btn,graphic(stem));}
  if(extra){const [name,file,ed]=extra;const d=make('details');d.className='atlas-infographic atlas-standalone-video';d.append(make('summary',name));d.addEventListener('toggle',()=>{if(!d.open||d.children.length>1)return;const v=make('video');v.src='assets/visual-explainers/'+file;v.controls=true;v.playsInline=true;v.preload='none';v.setAttribute('aria-label',name);d.append(v,videoNav('companion:'+id,v),quickAccess(ed,()=>row.querySelector('.atlas-infographic[data-stem="'+ed+'"]'),id),make('p','Presented by Javad Zahiri'));});row.append(d,player(ed),graphic(ed));}
  panel.children[0]?.after(row);}
- mediaRoute();finishPlayback();finishTimelineJump();
+ restorePageSelection();decoratePlaylist();mediaRoute();finishPlayback();finishTimelineJump();
  };
  const schedule=()=>{if(!queued){queued=true;requestAnimationFrame(update);}};
  addEventListener('hashchange',()=>{handledRoute='';requestedVideo='';if(videoFullscreen&&(!pendingPlayback||pendingPlayback.hash!==location.hash))exitVideoFullscreen();if(pendingPlayback&&pendingPlayback.hash!==location.hash)pendingPlayback=null;if(pendingTimeline&&location.hash!==pendingTimeline)pendingTimeline=null;schedule();});
